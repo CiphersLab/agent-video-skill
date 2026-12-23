@@ -1,0 +1,68 @@
+{
+  "slug": "berry-rose",
+  "name": "Berry + Rose",
+  "description": "Deep plum backdrop with rose/pink accents and soft cream type.",
+  "logo": null,
+  "palette": {
+    "backdrop": {
+      "stops": [
+        "#3a1f3f",
+        "#24132a",
+        "#150b1a",
+        "#0a050e"
+      ],
+      "scene_overrides": {
+        "problem": [
+          "#16324a",
+          "#0f2233",
+          "#081521",
+          "#040b12"
+        ]
+      }
+    },
+    "primary": "#ff7e9d",
+    "accent": "#ffd166",
+    "highlight": "#ff9db5",
+    "surface": "#150b1a",
+    "ink": "#fff2f6",
+    "caption": {
+      "style": "pill",
+      "bg": "#ffffff",
+      "text": "#2a0f1c",
+      "highlight_bg": "#ff9db5",
+      "highlight_text": "#2a0f1c",
+      "outline": "#0a050e"
+    },
+    "chat": {
+      "header_from": "#5b1f4b",
+      "header_to": "#b03473",
+      "bubble_out": "#e45a94",
+      "bubble_in": "#ffffff",
+      "chat_bg": "#f6edf2",
+      "ink": "#2a0f1c"
+    }
+  },
+  "typography": {
+    "display": "Inter",
+    "display_weight": 800,
+    "ui": "Inter"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_id": null,
+    "model_id": "eleven_multilingual_v2",
+    "speed": 1.0
+  },
+  "audio": {
+    "bed": "playful-synth",
+    "sfx": "soft-pops"
+  },
+  "defaults": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "duration": 60,
+    "channel_skin": "generic",
+    "cta_keyword": "READY",
+    "tone": "playful, bold"
+  }
+}

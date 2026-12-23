@@ -1,0 +1,23 @@
+{
+  "title": "Why Rome Had Traffic Jams 2,000 Years Ago",
+  "voice": "en-US-AriaNeural",
+  "mix": "whimsical",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Ancient Rome had no cars, no trucks, and no red lights. And yet, its streets were absolutely jammed every single day."
+    },
+    {
+      "id": "body",
+      "text": "The problem was carts. Merchants hauling wine, grain, and marble needed the streets to move their goods. But Rome's roads were narrow, and its population had exploded past one million people."
+    },
+    {
+      "id": "body2",
+      "text": "So Caesar passed a simple rule: no wheeled carts allowed inside the city during daylight hours. Which sounds brilliant, until you notice what happened next."
+    },
+    {
+      "id": "finish",
+      "text": "Every cart had to roll in at night, and with them, the noise. Stone wheels on stone streets. Drivers shouting at each other. People started leaving Rome for the suburbs just to sleep. No traffic during the day, and no sleep at night. Rome was centuries ahead of us."
+    }
+  ]
+}

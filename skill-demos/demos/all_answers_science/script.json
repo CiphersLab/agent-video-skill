@@ -1,0 +1,23 @@
+{
+  "title": "The Three-Door Problem (Why Switching Wins)",
+  "voice": "en-US-GuyNeural",
+  "mix": "diagram",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Three doors. One sports car. Two goats. You pick door one, and the host opens door three to reveal a goat. Should you switch?"
+    },
+    {
+      "id": "trap",
+      "text": "Most people say it doesn't matter. Two doors left, fifty-fifty. That's the trap. The host knows where the car is, and he never opens the goat door by accident."
+    },
+    {
+      "id": "proof",
+      "text": "Your first choice had a one-third chance of being right. Which means there was a two-thirds chance the car was behind one of the other two doors. When the host removes the goat door, that entire two-thirds collapses onto the only remaining door. Switching gives you two chances out of three. Staying gives you one."
+    },
+    {
+      "id": "finish",
+      "text": "So always switch. And if anyone argues, remember: probability doesn't care what feels fair."
+    }
+  ]
+}

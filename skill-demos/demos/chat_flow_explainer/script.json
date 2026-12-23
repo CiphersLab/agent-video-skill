@@ -1,0 +1,27 @@
+{
+  "title": "How Dental Clinics Book Patients on WhatsApp with an AI Agent \ud83e\uddb7\ud83e\udd16",
+  "voice": "en-US-AndrewNeural",
+  "mix": "chat",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Every clinic has the same problem: a patient messages at nine p.m. Nobody answers until morning. By then, they've booked somewhere else."
+    },
+    {
+      "id": "body",
+      "text": "Now watch what happens with an AI agent on your clinic's chat. The patient says hello. Three buttons appear: book, prices, emergency. They tap book, and the agent shows every treatment, from checkups to implants."
+    },
+    {
+      "id": "body2",
+      "text": "They choose a cleaning. The AI asks one quick question, checks the live calendar, and offers the first available slots. They pick Tuesday at ten. It sends a deposit link right in the chat."
+    },
+    {
+      "id": "body3",
+      "text": "The deposit clears. The clinic calendar updates, the patient gets a reminder, and when they reply, the AI reschedules them in seconds. No phone tag. No missed messages."
+    },
+    {
+      "id": "finish",
+      "text": "That same chat can turn every missed message into a booked appointment. Comment READY and we'll set it up for your clinic."
+    }
+  ]
+}

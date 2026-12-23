@@ -1,0 +1,23 @@
+{
+  "title": "The Tiny Island That Sold Its Own Ground",
+  "voice": "en-US-BrianNeural",
+  "mix": "editorial",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "This is Nauru. Twenty-one square kilometers. One road. One runway. And for a few golden decades, it may have been the richest place on Earth."
+    },
+    {
+      "id": "map",
+      "text": "In the twentieth century, geologists found phosphate here: the fossilized droppings of ancient seabirds, piled up over thousands of years. It was the perfect ingredient for fertilizer, and the world couldn't get enough."
+    },
+    {
+      "id": "problem",
+      "text": "So the island dug itself up. The profits were enormous, palaces of luxury. But the land was strip-mined down to coral rock. When the reserves ran dry, the money ran out too. Today, the interior is a maze of limestone pinnacles, and most of its phosphate is gone."
+    },
+    {
+      "id": "finish",
+      "text": "Today, Nauru is one of the least-visited countries on the planet, and its future is being rebuilt on satellite links, aid, and a very unlikely second act. Small islands don't always get infinite choices."
+    }
+  ]
+}

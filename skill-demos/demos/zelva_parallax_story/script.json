@@ -1,0 +1,23 @@
+{
+  "title": "The Lighthouse Keeper Who Saved Three Ships Without a Lamp",
+  "voice": "en-GB-SoniaNeural",
+  "mix": "story",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In the winter of eighteen ninety-three, a storm swallowed the coast, and the lighthouse lamp on Gull Point went dark."
+    },
+    {
+      "id": "body",
+      "text": "The keeper was a quiet man named Elias. The lens had cracked the night before, and the supply boat could not reach the island in the gale. Three ships were still at sea, heading straight for the rocks."
+    },
+    {
+      "id": "body2",
+      "text": "So he climbed to the gallery with a bucket of tar, a pile of driftwood, and a box of matches. He built a fire on the stone ledge and kept it alive until dawn, four hours in the wind."
+    },
+    {
+      "id": "finish",
+      "text": "All three ships passed safely. He never asked for a medal. He simply said: the light is supposed to be there. The next spring, the village rebuilt the lens. He climbed the tower every night. And the light is still burning today."
+    }
+  ]
+}

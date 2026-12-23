@@ -1,0 +1,23 @@
+{
+  "title": "Why Airport Codes Make No Sense",
+  "voice": "en-GB-RyanNeural",
+  "mix": "deadpan",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Somewhere in the world is an airport called X-W-Q, and it is definitely not pronounced how you think."
+    },
+    {
+      "id": "body",
+      "text": "Airport identifiers are three-letter IATA codes. Most follow the first three letters of the city: London, L-O-N, London, Ontario. But wait, there's also London, England, which claimed L-H-R because its old airport code was taken, and that's when things get weird."
+    },
+    {
+      "id": "body2",
+      "text": "Some airports are named after the people who built them. Others are named after the people who opposed the people who built them. And some get promoted from the code of the town next door because the airline lobby got there first."
+    },
+    {
+      "id": "finish",
+      "text": "But the real reason airport codes are a mess is simpler: every new code has to be unique, and eventually every good one was taken. Which is why the next airport near you might end up as something like P-H-O-O. Good luck explaining that one."
+    }
+  ]
+}

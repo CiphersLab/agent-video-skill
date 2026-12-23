@@ -1,0 +1,27 @@
+{
+  "title": "3 Heists Ruined by Tiny Mistakes",
+  "voice": "en-US-GuyNeural",
+  "mix": "comic",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Three real heists that were almost perfect. Almost."
+    },
+    {
+      "id": "list1",
+      "text": "Number one. A crew drills straight into a bank vault. It works. But on the way out, one robber locks the getaway car keys inside the bank."
+    },
+    {
+      "id": "list2",
+      "text": "Number two. A thief steals a priceless painting, cuts it out of the frame, and hides it behind his couch. Then his mom finds it while cleaning, and calls the police to report him."
+    },
+    {
+      "id": "list3",
+      "text": "Number three. A man walks out with a suitcase of cash. He gets away clean, makes it onto a plane, and posts the entire victory selfie online, using his real name."
+    },
+    {
+      "id": "finish",
+      "text": "And that's why most criminals don't get caught by detectives. They get caught by themselves. Three crimes. Three tiny, preventable mistakes."
+    }
+  ]
+}

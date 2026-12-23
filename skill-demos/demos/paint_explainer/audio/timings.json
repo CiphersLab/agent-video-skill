@@ -1,0 +1,1275 @@
+{
+  "title": "3 Heists Ruined by Tiny Mistakes",
+  "provider": "edge-tts",
+  "voice": "en-US-GuyNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "duration": 60.0,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Three real heists that were almost perfect. Almost.",
+      "file": "audio/scene1_hook.wav",
+      "start": 0.0,
+      "audio_dur": 5.28,
+      "speech_end": 4.3617,
+      "words": [
+        {
+          "text": "Three",
+          "start": 0.1032,
+          "end": 0.449
+        },
+        {
+          "text": "real",
+          "start": 0.4755,
+          "end": 0.7415
+        },
+        {
+          "text": "heists",
+          "start": 0.7548,
+          "end": 1.2468
+        },
+        {
+          "text": "that",
+          "start": 1.2734,
+          "end": 1.4197
+        },
+        {
+          "text": "were",
+          "start": 1.4463,
+          "end": 1.6192
+        },
+        {
+          "text": "almost",
+          "start": 1.6458,
+          "end": 2.0846
+        },
+        {
+          "text": "perfect",
+          "start": 2.1112,
+          "end": 2.6564
+        },
+        {
+          "text": "Almost",
+          "start": 3.5904,
+          "end": 4.3617
+        }
+      ]
+    },
+    {
+      "id": "list1",
+      "text": "Number one. A crew drills straight into a bank vault. It works. But on the way out, one robber locks the getaway car keys inside the bank.",
+      "file": "audio/scene2_list1.wav",
+      "start": 5.44,
+      "audio_dur": 12.192,
+      "speech_end": 16.69,
+      "words": [
+        {
+          "text": "Number",
+          "start": 5.5432,
+          "end": 6.0219
+        },
+        {
+          "text": "one",
+          "start": 6.0485,
+          "end": 6.474
+        },
+        {
+          "text": "A",
+          "start": 7.3948,
+          "end": 7.5411
+        },
+        {
+          "text": "crew",
+          "start": 7.5544,
+          "end": 7.8336
+        },
+        {
+          "text": "drills",
+          "start": 7.8469,
+          "end": 8.2458
+        },
+        {
+          "text": "straight",
+          "start": 8.2725,
+          "end": 8.6448
+        },
+        {
+          "text": "into",
+          "start": 8.6581,
+          "end": 8.9373
+        },
+        {
+          "text": "a",
+          "start": 8.9639,
+          "end": 9.0437
+        },
+        {
+          "text": "bank",
+          "start": 9.057,
+          "end": 9.3496
+        },
+        {
+          "text": "vault",
+          "start": 9.3629,
+          "end": 9.7618
+        },
+        {
+          "text": "It",
+          "start": 10.6927,
+          "end": 10.9054
+        },
+        {
+          "text": "works",
+          "start": 10.932,
+          "end": 11.5437
+        },
+        {
+          "text": "But",
+          "start": 12.4613,
+          "end": 12.6342
+        },
+        {
+          "text": "on",
+          "start": 12.6607,
+          "end": 12.7804
+        },
+        {
+          "text": "the",
+          "start": 12.7937,
+          "end": 12.8735
+        },
+        {
+          "text": "way",
+          "start": 12.8868,
+          "end": 13.073
+        },
+        {
+          "text": "out",
+          "start": 13.0996,
+          "end": 13.339
+        },
+        {
+          "text": "one",
+          "start": 13.5783,
+          "end": 13.8177
+        },
+        {
+          "text": "robber",
+          "start": 13.8442,
+          "end": 14.1634
+        },
+        {
+          "text": "locks",
+          "start": 14.19,
+          "end": 14.4958
+        },
+        {
+          "text": "the",
+          "start": 14.5225,
+          "end": 14.6421
+        },
+        {
+          "text": "getaway",
+          "start": 14.6687,
+          "end": 15.081
+        },
+        {
+          "text": "car",
+          "start": 15.1075,
+          "end": 15.3602
+        },
+        {
+          "text": "keys",
+          "start": 15.3735,
+          "end": 15.6793
+        },
+        {
+          "text": "inside",
+          "start": 15.706,
+          "end": 16.1182
+        },
+        {
+          "text": "the",
+          "start": 16.1448,
+          "end": 16.2379
+        },
+        {
+          "text": "bank",
+          "start": 16.2645,
+          "end": 16.69
+        }
+      ]
+    },
+    {
+      "id": "list2",
+      "text": "Number two. A thief steals a priceless painting, cuts it out of the frame, and hides it behind his couch. Then his mom finds it while cleaning, and calls the police to report him.",
+      "file": "audio/scene3_list2.wav",
+      "start": 17.792,
+      "audio_dur": 12.504,
+      "speech_end": 29.3478,
+      "words": [
+        {
+          "text": "Number",
+          "start": 17.8952,
+          "end": 18.3739
+        },
+        {
+          "text": "two",
+          "start": 18.3872,
+          "end": 18.8659
+        },
+        {
+          "text": "A",
+          "start": 19.8,
+          "end": 19.9329
+        },
+        {
+          "text": "thief",
+          "start": 19.9595,
+          "end": 20.1856
+        },
+        {
+          "text": "steals",
+          "start": 20.2122,
+          "end": 20.5712
+        },
+        {
+          "text": "a",
+          "start": 20.5978,
+          "end": 20.6643
+        },
+        {
+          "text": "priceless",
+          "start": 20.6909,
+          "end": 21.1696
+        },
+        {
+          "text": "painting",
+          "start": 21.1963,
+          "end": 21.6617
+        },
+        {
+          "text": "cuts",
+          "start": 21.8478,
+          "end": 22.0739
+        },
+        {
+          "text": "it",
+          "start": 22.0872,
+          "end": 22.1803
+        },
+        {
+          "text": "out",
+          "start": 22.2069,
+          "end": 22.3398
+        },
+        {
+          "text": "of",
+          "start": 22.3532,
+          "end": 22.4197
+        },
+        {
+          "text": "the",
+          "start": 22.4463,
+          "end": 22.5393
+        },
+        {
+          "text": "frame",
+          "start": 22.5659,
+          "end": 22.9382
+        },
+        {
+          "text": "and",
+          "start": 23.2043,
+          "end": 23.2973
+        },
+        {
+          "text": "hides",
+          "start": 23.3239,
+          "end": 23.6032
+        },
+        {
+          "text": "it",
+          "start": 23.6165,
+          "end": 23.7095
+        },
+        {
+          "text": "behind",
+          "start": 23.7228,
+          "end": 24.0553
+        },
+        {
+          "text": "his",
+          "start": 24.0686,
+          "end": 24.2282
+        },
+        {
+          "text": "couch",
+          "start": 24.2415,
+          "end": 24.6936
+        },
+        {
+          "text": "Then",
+          "start": 25.6245,
+          "end": 25.8239
+        },
+        {
+          "text": "his",
+          "start": 25.8505,
+          "end": 26.0101
+        },
+        {
+          "text": "mom",
+          "start": 26.0367,
+          "end": 26.3292
+        },
+        {
+          "text": "finds",
+          "start": 26.3558,
+          "end": 26.675
+        },
+        {
+          "text": "it",
+          "start": 26.7016,
+          "end": 26.808
+        },
+        {
+          "text": "while",
+          "start": 26.8345,
+          "end": 27.034
+        },
+        {
+          "text": "cleaning",
+          "start": 27.0606,
+          "end": 27.4862
+        },
+        {
+          "text": "and",
+          "start": 27.7122,
+          "end": 27.8186
+        },
+        {
+          "text": "calls",
+          "start": 27.8452,
+          "end": 28.1112
+        },
+        {
+          "text": "the",
+          "start": 28.1245,
+          "end": 28.2308
+        },
+        {
+          "text": "police",
+          "start": 28.2574,
+          "end": 28.6165
+        },
+        {
+          "text": "to",
+          "start": 28.6431,
+          "end": 28.7495
+        },
+        {
+          "text": "report",
+          "start": 28.7628,
+          "end": 29.1351
+        },
+        {
+          "text": "him",
+          "start": 29.1484,
+          "end": 29.3478
+        }
+      ]
+    },
+    {
+      "id": "list3",
+      "text": "Number three. A man walks out with a suitcase of cash. He gets away clean, makes it onto a plane, and posts the entire victory selfie online, using his real name.",
+      "file": "audio/scene4_list3.wav",
+      "start": 30.456,
+      "audio_dur": 12.744,
+      "speech_end": 42.2379,
+      "words": [
+        {
+          "text": "Number",
+          "start": 30.5592,
+          "end": 31.0113
+        },
+        {
+          "text": "three",
+          "start": 31.0379,
+          "end": 31.5964
+        },
+        {
+          "text": "A",
+          "start": 32.5172,
+          "end": 32.6368
+        },
+        {
+          "text": "man",
+          "start": 32.6502,
+          "end": 32.9161
+        },
+        {
+          "text": "walks",
+          "start": 32.9294,
+          "end": 33.2352
+        },
+        {
+          "text": "out",
+          "start": 33.2485,
+          "end": 33.448
+        },
+        {
+          "text": "with",
+          "start": 33.4746,
+          "end": 33.6076
+        },
+        {
+          "text": "a",
+          "start": 33.6342,
+          "end": 33.7007
+        },
+        {
+          "text": "suitcase",
+          "start": 33.7273,
+          "end": 34.2592
+        },
+        {
+          "text": "of",
+          "start": 34.2858,
+          "end": 34.3922
+        },
+        {
+          "text": "cash",
+          "start": 34.4188,
+          "end": 34.9241
+        },
+        {
+          "text": "He",
+          "start": 35.8683,
+          "end": 36.0145
+        },
+        {
+          "text": "gets",
+          "start": 36.0411,
+          "end": 36.2672
+        },
+        {
+          "text": "away",
+          "start": 36.2937,
+          "end": 36.5065
+        },
+        {
+          "text": "clean",
+          "start": 36.5331,
+          "end": 36.8789
+        },
+        {
+          "text": "makes",
+          "start": 37.0916,
+          "end": 37.3044
+        },
+        {
+          "text": "it",
+          "start": 37.331,
+          "end": 37.4241
+        },
+        {
+          "text": "onto",
+          "start": 37.4507,
+          "end": 37.6767
+        },
+        {
+          "text": "a",
+          "start": 37.7033,
+          "end": 37.7698
+        },
+        {
+          "text": "plane",
+          "start": 37.7831,
+          "end": 38.1687
+        },
+        {
+          "text": "and",
+          "start": 38.4613,
+          "end": 38.581
+        },
+        {
+          "text": "posts",
+          "start": 38.5943,
+          "end": 38.9666
+        },
+        {
+          "text": "the",
+          "start": 38.9933,
+          "end": 39.0863
+        },
+        {
+          "text": "entire",
+          "start": 39.0996,
+          "end": 39.5518
+        },
+        {
+          "text": "victory",
+          "start": 39.5783,
+          "end": 40.0172
+        },
+        {
+          "text": "selfie",
+          "start": 40.0437,
+          "end": 40.456
+        },
+        {
+          "text": "online",
+          "start": 40.4826,
+          "end": 40.9347
+        },
+        {
+          "text": "using",
+          "start": 41.1475,
+          "end": 41.4268
+        },
+        {
+          "text": "his",
+          "start": 41.4533,
+          "end": 41.6129
+        },
+        {
+          "text": "real",
+          "start": 41.6395,
+          "end": 41.8789
+        },
+        {
+          "text": "name",
+          "start": 41.8922,
+          "end": 42.2379
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "text": "And that's why most criminals don't get caught by detectives. They get caught by themselves. Three crimes. Three tiny, preventable mistakes.",
+      "file": "audio/scene5_finish.wav",
+      "start": 43.36,
+      "audio_dur": 12.072,
+      "speech_end": 54.5169,
+      "words": [
+        {
+          "text": "And",
+          "start": 43.4632,
+          "end": 43.6494
+        },
+        {
+          "text": "that's",
+          "start": 43.676,
+          "end": 43.902
+        },
+        {
+          "text": "why",
+          "start": 43.9153,
+          "end": 44.0483
+        },
+        {
+          "text": "most",
+          "start": 44.0749,
+          "end": 44.3541
+        },
+        {
+          "text": "criminals",
+          "start": 44.3675,
+          "end": 44.9127
+        },
+        {
+          "text": "don't",
+          "start": 44.9393,
+          "end": 45.1919
+        },
+        {
+          "text": "get",
+          "start": 45.2185,
+          "end": 45.3914
+        },
+        {
+          "text": "caught",
+          "start": 45.418,
+          "end": 45.6839
+        },
+        {
+          "text": "by",
+          "start": 45.6973,
+          "end": 45.8169
+        },
+        {
+          "text": "detectives",
+          "start": 45.8435,
+          "end": 46.5882
+        },
+        {
+          "text": "They",
+          "start": 47.5089,
+          "end": 47.6951
+        },
+        {
+          "text": "get",
+          "start": 47.7217,
+          "end": 47.9079
+        },
+        {
+          "text": "caught",
+          "start": 47.9345,
+          "end": 48.227
+        },
+        {
+          "text": "by",
+          "start": 48.2536,
+          "end": 48.3999
+        },
+        {
+          "text": "themselves",
+          "start": 48.4132,
+          "end": 49.2244
+        },
+        {
+          "text": "Three",
+          "start": 50.1685,
+          "end": 50.5674
+        },
+        {
+          "text": "crimes",
+          "start": 50.594,
+          "end": 51.2722
+        },
+        {
+          "text": "Three",
+          "start": 52.1898,
+          "end": 52.5222
+        },
+        {
+          "text": "tiny",
+          "start": 52.5488,
+          "end": 53.0142
+        },
+        {
+          "text": "preventable",
+          "start": 53.1871,
+          "end": 53.8254
+        },
+        {
+          "text": "mistakes",
+          "start": 53.8387,
+          "end": 54.5169
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Three",
+      "start": 0.1032,
+      "end": 0.449
+    },
+    {
+      "text": "real",
+      "start": 0.4755,
+      "end": 0.7415
+    },
+    {
+      "text": "heists",
+      "start": 0.7548,
+      "end": 1.2468
+    },
+    {
+      "text": "that",
+      "start": 1.2734,
+      "end": 1.4197
+    },
+    {
+      "text": "were",
+      "start": 1.4463,
+      "end": 1.6192
+    },
+    {
+      "text": "almost",
+      "start": 1.6458,
+      "end": 2.0846
+    },
+    {
+      "text": "perfect",
+      "start": 2.1112,
+      "end": 2.6564
+    },
+    {
+      "text": "Almost",
+      "start": 3.5904,
+      "end": 4.3617
+    },
+    {
+      "text": "Number",
+      "start": 5.5432,
+      "end": 6.0219
+    },
+    {
+      "text": "one",
+      "start": 6.0485,
+      "end": 6.474
+    },
+    {
+      "text": "A",
+      "start": 7.3948,
+      "end": 7.5411
+    },
+    {
+      "text": "crew",
+      "start": 7.5544,
+      "end": 7.8336
+    },
+    {
+      "text": "drills",
+      "start": 7.8469,
+      "end": 8.2458
+    },
+    {
+      "text": "straight",
+      "start": 8.2725,
+      "end": 8.6448
+    },
+    {
+      "text": "into",
+      "start": 8.6581,
+      "end": 8.9373
+    },
+    {
+      "text": "a",
+      "start": 8.9639,
+      "end": 9.0437
+    },
+    {
+      "text": "bank",
+      "start": 9.057,
+      "end": 9.3496
+    },
+    {
+      "text": "vault",
+      "start": 9.3629,
+      "end": 9.7618
+    },
+    {
+      "text": "It",
+      "start": 10.6927,
+      "end": 10.9054
+    },
+    {
+      "text": "works",
+      "start": 10.932,
+      "end": 11.5437
+    },
+    {
+      "text": "But",
+      "start": 12.4613,
+      "end": 12.6342
+    },
+    {
+      "text": "on",
+      "start": 12.6607,
+      "end": 12.7804
+    },
+    {
+      "text": "the",
+      "start": 12.7937,
+      "end": 12.8735
+    },
+    {
+      "text": "way",
+      "start": 12.8868,
+      "end": 13.073
+    },
+    {
+      "text": "out",
+      "start": 13.0996,
+      "end": 13.339
+    },
+    {
+      "text": "one",
+      "start": 13.5783,
+      "end": 13.8177
+    },
+    {
+      "text": "robber",
+      "start": 13.8442,
+      "end": 14.1634
+    },
+    {
+      "text": "locks",
+      "start": 14.19,
+      "end": 14.4958
+    },
+    {
+      "text": "the",
+      "start": 14.5225,
+      "end": 14.6421
+    },
+    {
+      "text": "getaway",
+      "start": 14.6687,
+      "end": 15.081
+    },
+    {
+      "text": "car",
+      "start": 15.1075,
+      "end": 15.3602
+    },
+    {
+      "text": "keys",
+      "start": 15.3735,
+      "end": 15.6793
+    },
+    {
+      "text": "inside",
+      "start": 15.706,
+      "end": 16.1182
+    },
+    {
+      "text": "the",
+      "start": 16.1448,
+      "end": 16.2379
+    },
+    {
+      "text": "bank",
+      "start": 16.2645,
+      "end": 16.69
+    },
+    {
+      "text": "Number",
+      "start": 17.8952,
+      "end": 18.3739
+    },
+    {
+      "text": "two",
+      "start": 18.3872,
+      "end": 18.8659
+    },
+    {
+      "text": "A",
+      "start": 19.8,
+      "end": 19.9329
+    },
+    {
+      "text": "thief",
+      "start": 19.9595,
+      "end": 20.1856
+    },
+    {
+      "text": "steals",
+      "start": 20.2122,
+      "end": 20.5712
+    },
+    {
+      "text": "a",
+      "start": 20.5978,
+      "end": 20.6643
+    },
+    {
+      "text": "priceless",
+      "start": 20.6909,
+      "end": 21.1696
+    },
+    {
+      "text": "painting",
+      "start": 21.1963,
+      "end": 21.6617
+    },
+    {
+      "text": "cuts",
+      "start": 21.8478,
+      "end": 22.0739
+    },
+    {
+      "text": "it",
+      "start": 22.0872,
+      "end": 22.1803
+    },
+    {
+      "text": "out",
+      "start": 22.2069,
+      "end": 22.3398
+    },
+    {
+      "text": "of",
+      "start": 22.3532,
+      "end": 22.4197
+    },
+    {
+      "text": "the",
+      "start": 22.4463,
+      "end": 22.5393
+    },
+    {
+      "text": "frame",
+      "start": 22.5659,
+      "end": 22.9382
+    },
+    {
+      "text": "and",
+      "start": 23.2043,
+      "end": 23.2973
+    },
+    {
+      "text": "hides",
+      "start": 23.3239,
+      "end": 23.6032
+    },
+    {
+      "text": "it",
+      "start": 23.6165,
+      "end": 23.7095
+    },
+    {
+      "text": "behind",
+      "start": 23.7228,
+      "end": 24.0553
+    },
+    {
+      "text": "his",
+      "start": 24.0686,
+      "end": 24.2282
+    },
+    {
+      "text": "couch",
+      "start": 24.2415,
+      "end": 24.6936
+    },
+    {
+      "text": "Then",
+      "start": 25.6245,
+      "end": 25.8239
+    },
+    {
+      "text": "his",
+      "start": 25.8505,
+      "end": 26.0101
+    },
+    {
+      "text": "mom",
+      "start": 26.0367,
+      "end": 26.3292
+    },
+    {
+      "text": "finds",
+      "start": 26.3558,
+      "end": 26.675
+    },
+    {
+      "text": "it",
+      "start": 26.7016,
+      "end": 26.808
+    },
+    {
+      "text": "while",
+      "start": 26.8345,
+      "end": 27.034
+    },
+    {
+      "text": "cleaning",
+      "start": 27.0606,
+      "end": 27.4862
+    },
+    {
+      "text": "and",
+      "start": 27.7122,
+      "end": 27.8186
+    },
+    {
+      "text": "calls",
+      "start": 27.8452,
+      "end": 28.1112
+    },
+    {
+      "text": "the",
+      "start": 28.1245,
+      "end": 28.2308
+    },
+    {
+      "text": "police",
+      "start": 28.2574,
+      "end": 28.6165
+    },
+    {
+      "text": "to",
+      "start": 28.6431,
+      "end": 28.7495
+    },
+    {
+      "text": "report",
+      "start": 28.7628,
+      "end": 29.1351
+    },
+    {
+      "text": "him",
+      "start": 29.1484,
+      "end": 29.3478
+    },
+    {
+      "text": "Number",
+      "start": 30.5592,
+      "end": 31.0113
+    },
+    {
+      "text": "three",
+      "start": 31.0379,
+      "end": 31.5964
+    },
+    {
+      "text": "A",
+      "start": 32.5172,
+      "end": 32.6368
+    },
+    {
+      "text": "man",
+      "start": 32.6502,
+      "end": 32.9161
+    },
+    {
+      "text": "walks",
+      "start": 32.9294,
+      "end": 33.2352
+    },
+    {
+      "text": "out",
+      "start": 33.2485,
+      "end": 33.448
+    },
+    {
+      "text": "with",
+      "start": 33.4746,
+      "end": 33.6076
+    },
+    {
+      "text": "a",
+      "start": 33.6342,
+      "end": 33.7007
+    },
+    {
+      "text": "suitcase",
+      "start": 33.7273,
+      "end": 34.2592
+    },
+    {
+      "text": "of",
+      "start": 34.2858,
+      "end": 34.3922
+    },
+    {
+      "text": "cash",
+      "start": 34.4188,
+      "end": 34.9241
+    },
+    {
+      "text": "He",
+      "start": 35.8683,
+      "end": 36.0145
+    },
+    {
+      "text": "gets",
+      "start": 36.0411,
+      "end": 36.2672
+    },
+    {
+      "text": "away",
+      "start": 36.2937,
+      "end": 36.5065
+    },
+    {
+      "text": "clean",
+      "start": 36.5331,
+      "end": 36.8789
+    },
+    {
+      "text": "makes",
+      "start": 37.0916,
+      "end": 37.3044
+    },
+    {
+      "text": "it",
+      "start": 37.331,
+      "end": 37.4241
+    },
+    {
+      "text": "onto",
+      "start": 37.4507,
+      "end": 37.6767
+    },
+    {
+      "text": "a",
+      "start": 37.7033,
+      "end": 37.7698
+    },
+    {
+      "text": "plane",
+      "start": 37.7831,
+      "end": 38.1687
+    },
+    {
+      "text": "and",
+      "start": 38.4613,
+      "end": 38.581
+    },
+    {
+      "text": "posts",
+      "start": 38.5943,
+      "end": 38.9666
+    },
+    {
+      "text": "the",
+      "start": 38.9933,
+      "end": 39.0863
+    },
+    {
+      "text": "entire",
+      "start": 39.0996,
+      "end": 39.5518
+    },
+    {
+      "text": "victory",
+      "start": 39.5783,
+      "end": 40.0172
+    },
+    {
+      "text": "selfie",
+      "start": 40.0437,
+      "end": 40.456
+    },
+    {
+      "text": "online",
+      "start": 40.4826,
+      "end": 40.9347
+    },
+    {
+      "text": "using",
+      "start": 41.1475,
+      "end": 41.4268
+    },
+    {
+      "text": "his",
+      "start": 41.4533,
+      "end": 41.6129
+    },
+    {
+      "text": "real",
+      "start": 41.6395,
+      "end": 41.8789
+    },
+    {
+      "text": "name",
+      "start": 41.8922,
+      "end": 42.2379
+    },
+    {
+      "text": "And",
+      "start": 43.4632,
+      "end": 43.6494
+    },
+    {
+      "text": "that's",
+      "start": 43.676,
+      "end": 43.902
+    },
+    {
+      "text": "why",
+      "start": 43.9153,
+      "end": 44.0483
+    },
+    {
+      "text": "most",
+      "start": 44.0749,
+      "end": 44.3541
+    },
+    {
+      "text": "criminals",
+      "start": 44.3675,
+      "end": 44.9127
+    },
+    {
+      "text": "don't",
+      "start": 44.9393,
+      "end": 45.1919
+    },
+    {
+      "text": "get",
+      "start": 45.2185,
+      "end": 45.3914
+    },
+    {
+      "text": "caught",
+      "start": 45.418,
+      "end": 45.6839
+    },
+    {
+      "text": "by",
+      "start": 45.6973,
+      "end": 45.8169
+    },
+    {
+      "text": "detectives",
+      "start": 45.8435,
+      "end": 46.5882
+    },
+    {
+      "text": "They",
+      "start": 47.5089,
+      "end": 47.6951
+    },
+    {
+      "text": "get",
+      "start": 47.7217,
+      "end": 47.9079
+    },
+    {
+      "text": "caught",
+      "start": 47.9345,
+      "end": 48.227
+    },
+    {
+      "text": "by",
+      "start": 48.2536,
+      "end": 48.3999
+    },
+    {
+      "text": "themselves",
+      "start": 48.4132,
+      "end": 49.2244
+    },
+    {
+      "text": "Three",
+      "start": 50.1685,
+      "end": 50.5674
+    },
+    {
+      "text": "crimes",
+      "start": 50.594,
+      "end": 51.2722
+    },
+    {
+      "text": "Three",
+      "start": 52.1898,
+      "end": 52.5222
+    },
+    {
+      "text": "tiny",
+      "start": 52.5488,
+      "end": 53.0142
+    },
+    {
+      "text": "preventable",
+      "start": 53.1871,
+      "end": 53.8254
+    },
+    {
+      "text": "mistakes",
+      "start": 53.8387,
+      "end": 54.5169
+    }
+  ],
+  "total_audio": 55.592,
+  "speech_end": 54.5169
+}

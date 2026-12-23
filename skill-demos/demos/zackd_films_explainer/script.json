@@ -1,0 +1,23 @@
+{
+  "title": "What Happens If You Never Brush Your Teeth?",
+  "voice": "en-US-AndrewNeural",
+  "mix": "wellness",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Imagine skipping the toothbrush tonight. And tomorrow night. And every night after that. Your mouth is about to turn into a construction site."
+    },
+    {
+      "id": "plaque",
+      "text": "Within twenty-four hours, a sticky film called plaque starts building on your teeth. Every sugar cookie you eat feeds the bacteria inside it, and they pump out acid that begins to dissolve your enamel."
+    },
+    {
+      "id": "erosion",
+      "text": "After a few weeks, that acid burns tiny holes called cavities. Your gums turn red and swell as plaque hardens into tartar, and brushing can't scrape it off anymore. And the scary part? Enamel doesn't grow back."
+    },
+    {
+      "id": "finish",
+      "text": "A year of skipped brushing can mean root damage, extractions, and bills ten times bigger than a simple cleaning. You don't need to brush perfectly. You just need to keep the construction crew from moving in. Not a drill. Not a filling. Just two minutes, twice a day."
+    }
+  ]
+}

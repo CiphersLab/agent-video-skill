@@ -1,0 +1,68 @@
+{
+  "slug": "emerald-navy",
+  "name": "Emerald + Navy",
+  "description": "Dark emerald brand backdrop with warm navy/amber problem scene; mint accent, amber numbers.",
+  "logo": null,
+  "palette": {
+    "backdrop": {
+      "stops": [
+        "#0d4133",
+        "#072a21",
+        "#031711",
+        "#020f0b"
+      ],
+      "scene_overrides": {
+        "problem": [
+          "#1d3a5c",
+          "#112842",
+          "#0a1a2d",
+          "#06111e"
+        ]
+      }
+    },
+    "primary": "#2be3a4",
+    "accent": "#ffc24b",
+    "highlight": "#ffc24b",
+    "surface": "#07120f",
+    "ink": "#06130d",
+    "caption": {
+      "style": "outline",
+      "bg": null,
+      "text": "#ffffff",
+      "highlight_bg": "#2be3a4",
+      "highlight_text": "#04261c",
+      "outline": "#020e0b"
+    },
+    "chat": {
+      "header_from": "#053a2b",
+      "header_to": "#0b9273",
+      "bubble_out": "#12a883",
+      "bubble_in": "#ffffff",
+      "chat_bg": "#e4efe9",
+      "ink": "#0b1e18"
+    }
+  },
+  "typography": {
+    "display": "Inter",
+    "display_weight": 900,
+    "ui": "Inter"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_id": null,
+    "model_id": "eleven_multilingual_v2",
+    "speed": 1.15
+  },
+  "audio": {
+    "bed": "curious-minimal",
+    "sfx": "soft-tactile"
+  },
+  "defaults": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "duration": 60,
+    "channel_skin": "whatsapp",
+    "cta_keyword": "DEMO",
+    "tone": "reassuring, sharp, B2B"
+  }
+}

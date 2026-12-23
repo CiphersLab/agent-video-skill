@@ -1,0 +1,23 @@
+{
+  "title": "Why Airplane Seats Keep Getting Smaller",
+  "voice": "en-US-AriaNeural",
+  "mix": "editorial",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Airplane seats look a little smaller every year. But here's the strange part: the seats themselves aren't actually shrinking. The space around them is."
+    },
+    {
+      "id": "history",
+      "text": "Since the nineteen-eighties, average seat width has stayed close to eighteen inches. But seat pitch, the gap in front of your knees, has dropped from about thirty-four inches to around thirty. That's a handful of inches, and it changed everything."
+    },
+    {
+      "id": "charts",
+      "text": "Airlines didn't do this by accident. Economists call it unbundling. Bare fares got cheaper, and extras, seat selection, checked bags, meals, became add-ons. The chart shows the shift: ticket revenue moved, while fees became a bigger slice of the pie."
+    },
+    {
+      "id": "finish",
+      "text": "So the next time you squeeze into row twenty-four, remember: you're not sitting in a smaller seat. You're sitting in a cheaper ticket, with your knees picking up the difference."
+    }
+  ]
+}

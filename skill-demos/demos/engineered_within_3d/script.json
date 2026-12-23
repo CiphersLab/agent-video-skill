@@ -1,0 +1,23 @@
+{
+  "title": "How a Ballpoint Pen Actually Works",
+  "voice": "en-US-BrianNeural",
+  "mix": "mech",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Click. Click. You've done it ten thousand times. But inside that tiny plastic tube, three clever mechanisms are working together. It's one of the most-used objects on Earth, and most of us have no idea how it works."
+    },
+    {
+      "id": "body",
+      "text": "Click the button and a spring-loaded cam pushes the ink cartridge downward. The tiny ball at the tip is held in a metal socket. As you write, that ball rolls, picking up ink from the tube behind it and leaving it on the paper. Notice the tiny grooves on the side of the cartridge: they follow the rotating cam like a rail."
+    },
+    {
+      "id": "body2",
+      "text": "When you click again, the cam rotates into a groove, the spring pushes the cartridge back up, and the ball seats against the socket, sealing the ink so it doesn't dry out or soak your pocket."
+    },
+    {
+      "id": "finish",
+      "text": "Simple, reliable, and almost never reinvented. The next time a pen dies at the bottom of your bag, remember: the best design is the one you never need to think about."
+    }
+  ]
+}

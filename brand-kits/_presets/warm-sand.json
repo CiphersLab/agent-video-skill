@@ -1,0 +1,61 @@
+{
+  "slug": "warm-sand",
+  "name": "Warm Sand + Terracotta",
+  "description": "Soft cream/sand backdrop, terracotta accents, friendly editorial feel.",
+  "logo": null,
+  "palette": {
+    "backdrop": {
+      "stops": [
+        "#fff8ee",
+        "#f9ead6",
+        "#f0d7b8",
+        "#e6c49c"
+      ],
+      "scene_overrides": {}
+    },
+    "primary": "#c4552d",
+    "accent": "#e8a23c",
+    "highlight": "#ffd166",
+    "surface": "#f7ecdc",
+    "ink": "#3a2416",
+    "caption": {
+      "style": "pill",
+      "bg": "#3a2416",
+      "text": "#fff8ee",
+      "highlight_bg": "#ffd166",
+      "highlight_text": "#2a180d",
+      "outline": "#1b0f08"
+    },
+    "chat": {
+      "header_from": "#8a4a2b",
+      "header_to": "#c76a3a",
+      "bubble_out": "#ffe2c4",
+      "bubble_in": "#ffffff",
+      "chat_bg": "#f5ead9",
+      "ink": "#3a2416"
+    }
+  },
+  "typography": {
+    "display": "Inter",
+    "display_weight": 800,
+    "ui": "Inter"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_id": null,
+    "model_id": "eleven_multilingual_v2",
+    "speed": 1.0
+  },
+  "audio": {
+    "bed": "warm-acoustic",
+    "sfx": "paper-and-wood"
+  },
+  "defaults": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "duration": 60,
+    "channel_skin": "generic",
+    "cta_keyword": "GUIDE",
+    "tone": "warm, human, editorial"
+  }
+}

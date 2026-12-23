@@ -1,0 +1,1445 @@
+{
+  "title": "The Tiny Island That Sold Its Own Ground",
+  "provider": "edge-tts",
+  "voice": "en-US-BrianNeural",
+  "rate": "-9%",
+  "pitch": "+0Hz",
+  "duration": 60.0,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "This is Nauru. Twenty-one square kilometers. One road. One runway. And for a few golden decades, it may have been the richest place on Earth.",
+      "file": "audio/scene1_hook.wav",
+      "start": 0.0,
+      "audio_dur": 9.984,
+      "speech_end": 9.583,
+      "words": [
+        {
+          "text": "This",
+          "start": 0.1,
+          "end": 0.3473
+        },
+        {
+          "text": "is",
+          "start": 0.361,
+          "end": 0.4572
+        },
+        {
+          "text": "Nauru",
+          "start": 0.4709,
+          "end": 0.9516
+        },
+        {
+          "text": "Twenty-one",
+          "start": 1.355,
+          "end": 1.9868
+        },
+        {
+          "text": "square",
+          "start": 2.0005,
+          "end": 2.3577
+        },
+        {
+          "text": "kilometers",
+          "start": 2.3714,
+          "end": 3.0995
+        },
+        {
+          "text": "One road",
+          "start": 3.4978,
+          "end": 4.2121
+        },
+        {
+          "text": "One",
+          "start": 4.6105,
+          "end": 4.9401
+        },
+        {
+          "text": "runway",
+          "start": 4.9538,
+          "end": 5.3797
+        },
+        {
+          "text": "And",
+          "start": 5.778,
+          "end": 5.9978
+        },
+        {
+          "text": "for",
+          "start": 6.0115,
+          "end": 6.1901
+        },
+        {
+          "text": "a",
+          "start": 6.2038,
+          "end": 6.2588
+        },
+        {
+          "text": "few",
+          "start": 6.2725,
+          "end": 6.506
+        },
+        {
+          "text": "golden",
+          "start": 6.5198,
+          "end": 6.9181
+        },
+        {
+          "text": "decades",
+          "start": 6.9319,
+          "end": 7.495
+        },
+        {
+          "text": "it",
+          "start": 7.5225,
+          "end": 7.6736
+        },
+        {
+          "text": "may",
+          "start": 7.6874,
+          "end": 7.8385
+        },
+        {
+          "text": "have",
+          "start": 7.8522,
+          "end": 7.9758
+        },
+        {
+          "text": "been",
+          "start": 7.9895,
+          "end": 8.1132
+        },
+        {
+          "text": "the",
+          "start": 8.1269,
+          "end": 8.2368
+        },
+        {
+          "text": "richest",
+          "start": 8.2505,
+          "end": 8.6764
+        },
+        {
+          "text": "place",
+          "start": 8.6901,
+          "end": 9.006
+        },
+        {
+          "text": "on",
+          "start": 9.0198,
+          "end": 9.2396
+        },
+        {
+          "text": "Earth",
+          "start": 9.2533,
+          "end": 9.583
+        }
+      ]
+    },
+    {
+      "id": "map",
+      "text": "In the twentieth century, geologists found phosphate here: the fossilized droppings of ancient seabirds, piled up over thousands of years. It was the perfect ingredient for fertilizer, and the world couldn't get enough.",
+      "file": "audio/scene2_map.wav",
+      "start": 10.144,
+      "audio_dur": 13.536,
+      "speech_end": 23.2709,
+      "words": [
+        {
+          "text": "In",
+          "start": 10.244,
+          "end": 10.4363
+        },
+        {
+          "text": "the",
+          "start": 10.45,
+          "end": 10.5599
+        },
+        {
+          "text": "twentieth",
+          "start": 10.5737,
+          "end": 11.0544
+        },
+        {
+          "text": "century",
+          "start": 11.0682,
+          "end": 11.6863
+        },
+        {
+          "text": "geologists",
+          "start": 11.7413,
+          "end": 12.4967
+        },
+        {
+          "text": "found",
+          "start": 12.5105,
+          "end": 12.8264
+        },
+        {
+          "text": "phosphate",
+          "start": 12.8402,
+          "end": 13.4171
+        },
+        {
+          "text": "here",
+          "start": 13.4308,
+          "end": 13.788
+        },
+        {
+          "text": "the",
+          "start": 13.8978,
+          "end": 14.0215
+        },
+        {
+          "text": "fossilized",
+          "start": 14.0352,
+          "end": 14.8045
+        },
+        {
+          "text": "droppings",
+          "start": 14.8182,
+          "end": 15.4088
+        },
+        {
+          "text": "of",
+          "start": 15.4226,
+          "end": 15.56
+        },
+        {
+          "text": "ancient",
+          "start": 15.6286,
+          "end": 15.9995
+        },
+        {
+          "text": "seabirds",
+          "start": 16.0133,
+          "end": 16.6314
+        },
+        {
+          "text": "piled",
+          "start": 16.6863,
+          "end": 17.1396
+        },
+        {
+          "text": "up",
+          "start": 17.1533,
+          "end": 17.2907
+        },
+        {
+          "text": "over",
+          "start": 17.3045,
+          "end": 17.5242
+        },
+        {
+          "text": "thousands",
+          "start": 17.538,
+          "end": 18.1149
+        },
+        {
+          "text": "of",
+          "start": 18.1286,
+          "end": 18.1973
+        },
+        {
+          "text": "years",
+          "start": 18.211,
+          "end": 18.733
+        },
+        {
+          "text": "It",
+          "start": 19.1363,
+          "end": 19.3149
+        },
+        {
+          "text": "was",
+          "start": 19.3286,
+          "end": 19.4522
+        },
+        {
+          "text": "the",
+          "start": 19.466,
+          "end": 19.5758
+        },
+        {
+          "text": "perfect",
+          "start": 19.5896,
+          "end": 20.0017
+        },
+        {
+          "text": "ingredient",
+          "start": 20.0154,
+          "end": 20.6747
+        },
+        {
+          "text": "for",
+          "start": 20.6885,
+          "end": 20.8259
+        },
+        {
+          "text": "fertilizer",
+          "start": 20.8396,
+          "end": 21.6226
+        },
+        {
+          "text": "and",
+          "start": 21.7325,
+          "end": 21.8149
+        },
+        {
+          "text": "the",
+          "start": 21.8286,
+          "end": 21.9385
+        },
+        {
+          "text": "world",
+          "start": 21.9522,
+          "end": 22.3643
+        },
+        {
+          "text": "couldn't",
+          "start": 22.3781,
+          "end": 22.6803
+        },
+        {
+          "text": "get",
+          "start": 22.694,
+          "end": 22.8726
+        },
+        {
+          "text": "enough",
+          "start": 22.8863,
+          "end": 23.2709
+        }
+      ]
+    },
+    {
+      "id": "problem",
+      "text": "So the island dug itself up. The profits were enormous, palaces of luxury. But the land was strip-mined down to coral rock. When the reserves ran dry, the money ran out too. Today, the interior is a maze of limestone pinnacles, and most of its phosphate is gone.",
+      "file": "audio/scene3_problem.wav",
+      "start": 23.84,
+      "audio_dur": 17.616,
+      "speech_end": 41.0466,
+      "words": [
+        {
+          "text": "So",
+          "start": 23.94,
+          "end": 24.2285
+        },
+        {
+          "text": "the",
+          "start": 24.2422,
+          "end": 24.3384
+        },
+        {
+          "text": "island",
+          "start": 24.3521,
+          "end": 24.7642
+        },
+        {
+          "text": "dug",
+          "start": 24.7779,
+          "end": 24.984
+        },
+        {
+          "text": "itself",
+          "start": 24.9977,
+          "end": 25.3686
+        },
+        {
+          "text": "up",
+          "start": 25.3823,
+          "end": 25.5746
+        },
+        {
+          "text": "The",
+          "start": 25.9779,
+          "end": 26.1565
+        },
+        {
+          "text": "profits",
+          "start": 26.1702,
+          "end": 26.6647
+        },
+        {
+          "text": "were",
+          "start": 26.6785,
+          "end": 26.8021
+        },
+        {
+          "text": "enormous",
+          "start": 26.8158,
+          "end": 27.434
+        },
+        {
+          "text": "palaces",
+          "start": 27.4614,
+          "end": 28.1345
+        },
+        {
+          "text": "of",
+          "start": 28.1483,
+          "end": 28.2581
+        },
+        {
+          "text": "luxury",
+          "start": 28.2719,
+          "end": 28.8076
+        },
+        {
+          "text": "But",
+          "start": 29.2059,
+          "end": 29.3845
+        },
+        {
+          "text": "the",
+          "start": 29.3983,
+          "end": 29.5081
+        },
+        {
+          "text": "land",
+          "start": 29.5219,
+          "end": 29.8653
+        },
+        {
+          "text": "was",
+          "start": 29.879,
+          "end": 30.0438
+        },
+        {
+          "text": "strip-mined",
+          "start": 30.0576,
+          "end": 30.6757
+        },
+        {
+          "text": "down",
+          "start": 30.6895,
+          "end": 31.0054
+        },
+        {
+          "text": "to",
+          "start": 31.0191,
+          "end": 31.1565
+        },
+        {
+          "text": "coral",
+          "start": 31.1702,
+          "end": 31.5823
+        },
+        {
+          "text": "rock",
+          "start": 31.596,
+          "end": 31.912
+        },
+        {
+          "text": "When",
+          "start": 32.3103,
+          "end": 32.5576
+        },
+        {
+          "text": "the",
+          "start": 32.5713,
+          "end": 32.6537
+        },
+        {
+          "text": "reserves",
+          "start": 32.6675,
+          "end": 33.1482
+        },
+        {
+          "text": "ran",
+          "start": 33.162,
+          "end": 33.423
+        },
+        {
+          "text": "dry",
+          "start": 33.4367,
+          "end": 33.8213
+        },
+        {
+          "text": "the",
+          "start": 33.9038,
+          "end": 34.0136
+        },
+        {
+          "text": "money",
+          "start": 34.0274,
+          "end": 34.412
+        },
+        {
+          "text": "ran",
+          "start": 34.4257,
+          "end": 34.7416
+        },
+        {
+          "text": "out",
+          "start": 34.7554,
+          "end": 34.934
+        },
+        {
+          "text": "too",
+          "start": 34.9477,
+          "end": 35.3323
+        },
+        {
+          "text": "Today",
+          "start": 35.7307,
+          "end": 36.2114
+        },
+        {
+          "text": "the",
+          "start": 36.2664,
+          "end": 36.3763
+        },
+        {
+          "text": "interior",
+          "start": 36.39,
+          "end": 36.9944
+        },
+        {
+          "text": "is",
+          "start": 37.0081,
+          "end": 37.2416
+        },
+        {
+          "text": "a",
+          "start": 37.2554,
+          "end": 37.3103
+        },
+        {
+          "text": "maze",
+          "start": 37.3241,
+          "end": 37.7499
+        },
+        {
+          "text": "of",
+          "start": 37.7636,
+          "end": 37.8873
+        },
+        {
+          "text": "limestone",
+          "start": 37.901,
+          "end": 38.4779
+        },
+        {
+          "text": "pinnacles",
+          "start": 38.4917,
+          "end": 39.096
+        },
+        {
+          "text": "and",
+          "start": 39.1235,
+          "end": 39.2471
+        },
+        {
+          "text": "most",
+          "start": 39.2609,
+          "end": 39.5493
+        },
+        {
+          "text": "of",
+          "start": 39.5631,
+          "end": 39.618
+        },
+        {
+          "text": "its",
+          "start": 39.6318,
+          "end": 39.7828
+        },
+        {
+          "text": "phosphate",
+          "start": 39.7966,
+          "end": 40.4559
+        },
+        {
+          "text": "is",
+          "start": 40.4697,
+          "end": 40.607
+        },
+        {
+          "text": "gone",
+          "start": 40.6208,
+          "end": 41.0466
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "text": "Today, Nauru is one of the least-visited countries on the planet, and its future is being rebuilt on satellite links, aid, and a very unlikely second act. Small islands don't always get infinite choices.",
+      "file": "audio/scene4_finish.wav",
+      "start": 41.616,
+      "audio_dur": 13.104,
+      "speech_end": 54.3034,
+      "words": [
+        {
+          "text": "Today",
+          "start": 41.716,
+          "end": 42.238
+        },
+        {
+          "text": "Nauru",
+          "start": 42.3067,
+          "end": 42.7874
+        },
+        {
+          "text": "is",
+          "start": 42.8012,
+          "end": 43.0072
+        },
+        {
+          "text": "one",
+          "start": 43.021,
+          "end": 43.1995
+        },
+        {
+          "text": "of",
+          "start": 43.2133,
+          "end": 43.2545
+        },
+        {
+          "text": "the",
+          "start": 43.2682,
+          "end": 43.3644
+        },
+        {
+          "text": "least-visited",
+          "start": 43.3781,
+          "end": 44.161
+        },
+        {
+          "text": "countries",
+          "start": 44.1748,
+          "end": 44.7655
+        },
+        {
+          "text": "on",
+          "start": 44.7792,
+          "end": 44.889
+        },
+        {
+          "text": "the",
+          "start": 44.9028,
+          "end": 44.9852
+        },
+        {
+          "text": "planet",
+          "start": 44.999,
+          "end": 45.4797
+        },
+        {
+          "text": "and",
+          "start": 45.5759,
+          "end": 45.6857
+        },
+        {
+          "text": "its",
+          "start": 45.6995,
+          "end": 45.8643
+        },
+        {
+          "text": "future",
+          "start": 45.8781,
+          "end": 46.3176
+        },
+        {
+          "text": "is",
+          "start": 46.3314,
+          "end": 46.51
+        },
+        {
+          "text": "being",
+          "start": 46.5237,
+          "end": 46.8259
+        },
+        {
+          "text": "rebuilt",
+          "start": 46.8396,
+          "end": 47.3479
+        },
+        {
+          "text": "on",
+          "start": 47.3616,
+          "end": 47.5265
+        },
+        {
+          "text": "satellite",
+          "start": 47.5402,
+          "end": 48.1033
+        },
+        {
+          "text": "links",
+          "start": 48.1171,
+          "end": 48.5017
+        },
+        {
+          "text": "aid",
+          "start": 48.7215,
+          "end": 49.0649
+        },
+        {
+          "text": "and",
+          "start": 49.1473,
+          "end": 49.3259
+        },
+        {
+          "text": "a",
+          "start": 49.3396,
+          "end": 49.3808
+        },
+        {
+          "text": "very",
+          "start": 49.3946,
+          "end": 49.8341
+        },
+        {
+          "text": "unlikely",
+          "start": 49.8479,
+          "end": 50.3561
+        },
+        {
+          "text": "second",
+          "start": 50.3698,
+          "end": 50.7407
+        },
+        {
+          "text": "act",
+          "start": 50.7545,
+          "end": 51.0704
+        },
+        {
+          "text": "Small",
+          "start": 51.4737,
+          "end": 51.9545
+        },
+        {
+          "text": "islands",
+          "start": 51.9682,
+          "end": 52.4077
+        },
+        {
+          "text": "don't",
+          "start": 52.4215,
+          "end": 52.6275
+        },
+        {
+          "text": "always",
+          "start": 52.6413,
+          "end": 53.0259
+        },
+        {
+          "text": "get",
+          "start": 53.0396,
+          "end": 53.2319
+        },
+        {
+          "text": "infinite",
+          "start": 53.2457,
+          "end": 53.644
+        },
+        {
+          "text": "choices",
+          "start": 53.6578,
+          "end": 54.3034
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "This",
+      "start": 0.1,
+      "end": 0.3473
+    },
+    {
+      "text": "is",
+      "start": 0.361,
+      "end": 0.4572
+    },
+    {
+      "text": "Nauru",
+      "start": 0.4709,
+      "end": 0.9516
+    },
+    {
+      "text": "Twenty-one",
+      "start": 1.355,
+      "end": 1.9868
+    },
+    {
+      "text": "square",
+      "start": 2.0005,
+      "end": 2.3577
+    },
+    {
+      "text": "kilometers",
+      "start": 2.3714,
+      "end": 3.0995
+    },
+    {
+      "text": "One road",
+      "start": 3.4978,
+      "end": 4.2121
+    },
+    {
+      "text": "One",
+      "start": 4.6105,
+      "end": 4.9401
+    },
+    {
+      "text": "runway",
+      "start": 4.9538,
+      "end": 5.3797
+    },
+    {
+      "text": "And",
+      "start": 5.778,
+      "end": 5.9978
+    },
+    {
+      "text": "for",
+      "start": 6.0115,
+      "end": 6.1901
+    },
+    {
+      "text": "a",
+      "start": 6.2038,
+      "end": 6.2588
+    },
+    {
+      "text": "few",
+      "start": 6.2725,
+      "end": 6.506
+    },
+    {
+      "text": "golden",
+      "start": 6.5198,
+      "end": 6.9181
+    },
+    {
+      "text": "decades",
+      "start": 6.9319,
+      "end": 7.495
+    },
+    {
+      "text": "it",
+      "start": 7.5225,
+      "end": 7.6736
+    },
+    {
+      "text": "may",
+      "start": 7.6874,
+      "end": 7.8385
+    },
+    {
+      "text": "have",
+      "start": 7.8522,
+      "end": 7.9758
+    },
+    {
+      "text": "been",
+      "start": 7.9895,
+      "end": 8.1132
+    },
+    {
+      "text": "the",
+      "start": 8.1269,
+      "end": 8.2368
+    },
+    {
+      "text": "richest",
+      "start": 8.2505,
+      "end": 8.6764
+    },
+    {
+      "text": "place",
+      "start": 8.6901,
+      "end": 9.006
+    },
+    {
+      "text": "on",
+      "start": 9.0198,
+      "end": 9.2396
+    },
+    {
+      "text": "Earth",
+      "start": 9.2533,
+      "end": 9.583
+    },
+    {
+      "text": "In",
+      "start": 10.244,
+      "end": 10.4363
+    },
+    {
+      "text": "the",
+      "start": 10.45,
+      "end": 10.5599
+    },
+    {
+      "text": "twentieth",
+      "start": 10.5737,
+      "end": 11.0544
+    },
+    {
+      "text": "century",
+      "start": 11.0682,
+      "end": 11.6863
+    },
+    {
+      "text": "geologists",
+      "start": 11.7413,
+      "end": 12.4967
+    },
+    {
+      "text": "found",
+      "start": 12.5105,
+      "end": 12.8264
+    },
+    {
+      "text": "phosphate",
+      "start": 12.8402,
+      "end": 13.4171
+    },
+    {
+      "text": "here",
+      "start": 13.4308,
+      "end": 13.788
+    },
+    {
+      "text": "the",
+      "start": 13.8978,
+      "end": 14.0215
+    },
+    {
+      "text": "fossilized",
+      "start": 14.0352,
+      "end": 14.8045
+    },
+    {
+      "text": "droppings",
+      "start": 14.8182,
+      "end": 15.4088
+    },
+    {
+      "text": "of",
+      "start": 15.4226,
+      "end": 15.56
+    },
+    {
+      "text": "ancient",
+      "start": 15.6286,
+      "end": 15.9995
+    },
+    {
+      "text": "seabirds",
+      "start": 16.0133,
+      "end": 16.6314
+    },
+    {
+      "text": "piled",
+      "start": 16.6863,
+      "end": 17.1396
+    },
+    {
+      "text": "up",
+      "start": 17.1533,
+      "end": 17.2907
+    },
+    {
+      "text": "over",
+      "start": 17.3045,
+      "end": 17.5242
+    },
+    {
+      "text": "thousands",
+      "start": 17.538,
+      "end": 18.1149
+    },
+    {
+      "text": "of",
+      "start": 18.1286,
+      "end": 18.1973
+    },
+    {
+      "text": "years",
+      "start": 18.211,
+      "end": 18.733
+    },
+    {
+      "text": "It",
+      "start": 19.1363,
+      "end": 19.3149
+    },
+    {
+      "text": "was",
+      "start": 19.3286,
+      "end": 19.4522
+    },
+    {
+      "text": "the",
+      "start": 19.466,
+      "end": 19.5758
+    },
+    {
+      "text": "perfect",
+      "start": 19.5896,
+      "end": 20.0017
+    },
+    {
+      "text": "ingredient",
+      "start": 20.0154,
+      "end": 20.6747
+    },
+    {
+      "text": "for",
+      "start": 20.6885,
+      "end": 20.8259
+    },
+    {
+      "text": "fertilizer",
+      "start": 20.8396,
+      "end": 21.6226
+    },
+    {
+      "text": "and",
+      "start": 21.7325,
+      "end": 21.8149
+    },
+    {
+      "text": "the",
+      "start": 21.8286,
+      "end": 21.9385
+    },
+    {
+      "text": "world",
+      "start": 21.9522,
+      "end": 22.3643
+    },
+    {
+      "text": "couldn't",
+      "start": 22.3781,
+      "end": 22.6803
+    },
+    {
+      "text": "get",
+      "start": 22.694,
+      "end": 22.8726
+    },
+    {
+      "text": "enough",
+      "start": 22.8863,
+      "end": 23.2709
+    },
+    {
+      "text": "So",
+      "start": 23.94,
+      "end": 24.2285
+    },
+    {
+      "text": "the",
+      "start": 24.2422,
+      "end": 24.3384
+    },
+    {
+      "text": "island",
+      "start": 24.3521,
+      "end": 24.7642
+    },
+    {
+      "text": "dug",
+      "start": 24.7779,
+      "end": 24.984
+    },
+    {
+      "text": "itself",
+      "start": 24.9977,
+      "end": 25.3686
+    },
+    {
+      "text": "up",
+      "start": 25.3823,
+      "end": 25.5746
+    },
+    {
+      "text": "The",
+      "start": 25.9779,
+      "end": 26.1565
+    },
+    {
+      "text": "profits",
+      "start": 26.1702,
+      "end": 26.6647
+    },
+    {
+      "text": "were",
+      "start": 26.6785,
+      "end": 26.8021
+    },
+    {
+      "text": "enormous",
+      "start": 26.8158,
+      "end": 27.434
+    },
+    {
+      "text": "palaces",
+      "start": 27.4614,
+      "end": 28.1345
+    },
+    {
+      "text": "of",
+      "start": 28.1483,
+      "end": 28.2581
+    },
+    {
+      "text": "luxury",
+      "start": 28.2719,
+      "end": 28.8076
+    },
+    {
+      "text": "But",
+      "start": 29.2059,
+      "end": 29.3845
+    },
+    {
+      "text": "the",
+      "start": 29.3983,
+      "end": 29.5081
+    },
+    {
+      "text": "land",
+      "start": 29.5219,
+      "end": 29.8653
+    },
+    {
+      "text": "was",
+      "start": 29.879,
+      "end": 30.0438
+    },
+    {
+      "text": "strip-mined",
+      "start": 30.0576,
+      "end": 30.6757
+    },
+    {
+      "text": "down",
+      "start": 30.6895,
+      "end": 31.0054
+    },
+    {
+      "text": "to",
+      "start": 31.0191,
+      "end": 31.1565
+    },
+    {
+      "text": "coral",
+      "start": 31.1702,
+      "end": 31.5823
+    },
+    {
+      "text": "rock",
+      "start": 31.596,
+      "end": 31.912
+    },
+    {
+      "text": "When",
+      "start": 32.3103,
+      "end": 32.5576
+    },
+    {
+      "text": "the",
+      "start": 32.5713,
+      "end": 32.6537
+    },
+    {
+      "text": "reserves",
+      "start": 32.6675,
+      "end": 33.1482
+    },
+    {
+      "text": "ran",
+      "start": 33.162,
+      "end": 33.423
+    },
+    {
+      "text": "dry",
+      "start": 33.4367,
+      "end": 33.8213
+    },
+    {
+      "text": "the",
+      "start": 33.9038,
+      "end": 34.0136
+    },
+    {
+      "text": "money",
+      "start": 34.0274,
+      "end": 34.412
+    },
+    {
+      "text": "ran",
+      "start": 34.4257,
+      "end": 34.7416
+    },
+    {
+      "text": "out",
+      "start": 34.7554,
+      "end": 34.934
+    },
+    {
+      "text": "too",
+      "start": 34.9477,
+      "end": 35.3323
+    },
+    {
+      "text": "Today",
+      "start": 35.7307,
+      "end": 36.2114
+    },
+    {
+      "text": "the",
+      "start": 36.2664,
+      "end": 36.3763
+    },
+    {
+      "text": "interior",
+      "start": 36.39,
+      "end": 36.9944
+    },
+    {
+      "text": "is",
+      "start": 37.0081,
+      "end": 37.2416
+    },
+    {
+      "text": "a",
+      "start": 37.2554,
+      "end": 37.3103
+    },
+    {
+      "text": "maze",
+      "start": 37.3241,
+      "end": 37.7499
+    },
+    {
+      "text": "of",
+      "start": 37.7636,
+      "end": 37.8873
+    },
+    {
+      "text": "limestone",
+      "start": 37.901,
+      "end": 38.4779
+    },
+    {
+      "text": "pinnacles",
+      "start": 38.4917,
+      "end": 39.096
+    },
+    {
+      "text": "and",
+      "start": 39.1235,
+      "end": 39.2471
+    },
+    {
+      "text": "most",
+      "start": 39.2609,
+      "end": 39.5493
+    },
+    {
+      "text": "of",
+      "start": 39.5631,
+      "end": 39.618
+    },
+    {
+      "text": "its",
+      "start": 39.6318,
+      "end": 39.7828
+    },
+    {
+      "text": "phosphate",
+      "start": 39.7966,
+      "end": 40.4559
+    },
+    {
+      "text": "is",
+      "start": 40.4697,
+      "end": 40.607
+    },
+    {
+      "text": "gone",
+      "start": 40.6208,
+      "end": 41.0466
+    },
+    {
+      "text": "Today",
+      "start": 41.716,
+      "end": 42.238
+    },
+    {
+      "text": "Nauru",
+      "start": 42.3067,
+      "end": 42.7874
+    },
+    {
+      "text": "is",
+      "start": 42.8012,
+      "end": 43.0072
+    },
+    {
+      "text": "one",
+      "start": 43.021,
+      "end": 43.1995
+    },
+    {
+      "text": "of",
+      "start": 43.2133,
+      "end": 43.2545
+    },
+    {
+      "text": "the",
+      "start": 43.2682,
+      "end": 43.3644
+    },
+    {
+      "text": "least-visited",
+      "start": 43.3781,
+      "end": 44.161
+    },
+    {
+      "text": "countries",
+      "start": 44.1748,
+      "end": 44.7655
+    },
+    {
+      "text": "on",
+      "start": 44.7792,
+      "end": 44.889
+    },
+    {
+      "text": "the",
+      "start": 44.9028,
+      "end": 44.9852
+    },
+    {
+      "text": "planet",
+      "start": 44.999,
+      "end": 45.4797
+    },
+    {
+      "text": "and",
+      "start": 45.5759,
+      "end": 45.6857
+    },
+    {
+      "text": "its",
+      "start": 45.6995,
+      "end": 45.8643
+    },
+    {
+      "text": "future",
+      "start": 45.8781,
+      "end": 46.3176
+    },
+    {
+      "text": "is",
+      "start": 46.3314,
+      "end": 46.51
+    },
+    {
+      "text": "being",
+      "start": 46.5237,
+      "end": 46.8259
+    },
+    {
+      "text": "rebuilt",
+      "start": 46.8396,
+      "end": 47.3479
+    },
+    {
+      "text": "on",
+      "start": 47.3616,
+      "end": 47.5265
+    },
+    {
+      "text": "satellite",
+      "start": 47.5402,
+      "end": 48.1033
+    },
+    {
+      "text": "links",
+      "start": 48.1171,
+      "end": 48.5017
+    },
+    {
+      "text": "aid",
+      "start": 48.7215,
+      "end": 49.0649
+    },
+    {
+      "text": "and",
+      "start": 49.1473,
+      "end": 49.3259
+    },
+    {
+      "text": "a",
+      "start": 49.3396,
+      "end": 49.3808
+    },
+    {
+      "text": "very",
+      "start": 49.3946,
+      "end": 49.8341
+    },
+    {
+      "text": "unlikely",
+      "start": 49.8479,
+      "end": 50.3561
+    },
+    {
+      "text": "second",
+      "start": 50.3698,
+      "end": 50.7407
+    },
+    {
+      "text": "act",
+      "start": 50.7545,
+      "end": 51.0704
+    },
+    {
+      "text": "Small",
+      "start": 51.4737,
+      "end": 51.9545
+    },
+    {
+      "text": "islands",
+      "start": 51.9682,
+      "end": 52.4077
+    },
+    {
+      "text": "don't",
+      "start": 52.4215,
+      "end": 52.6275
+    },
+    {
+      "text": "always",
+      "start": 52.6413,
+      "end": 53.0259
+    },
+    {
+      "text": "get",
+      "start": 53.0396,
+      "end": 53.2319
+    },
+    {
+      "text": "infinite",
+      "start": 53.2457,
+      "end": 53.644
+    },
+    {
+      "text": "choices",
+      "start": 53.6578,
+      "end": 54.3034
+    }
+  ],
+  "total_audio": 54.88,
+  "speech_end": 54.3034
+}

@@ -1,0 +1,1505 @@
+{
+  "title": "Why Airport Codes Make No Sense",
+  "provider": "edge-tts",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "duration": 60.0,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Somewhere in the world is an airport called X-W-Q, and it is definitely not pronounced how you think.",
+      "file": "audio/scene1_hook.wav",
+      "start": 0.0,
+      "audio_dur": 7.08,
+      "speech_end": 6.1098,
+      "words": [
+        {
+          "text": "Somewhere",
+          "start": 0.1043,
+          "end": 0.607
+        },
+        {
+          "text": "in",
+          "start": 0.6207,
+          "end": 0.7158
+        },
+        {
+          "text": "the",
+          "start": 0.7293,
+          "end": 0.7972
+        },
+        {
+          "text": "world",
+          "start": 0.8109,
+          "end": 1.2457
+        },
+        {
+          "text": "is",
+          "start": 1.2592,
+          "end": 1.3951
+        },
+        {
+          "text": "an",
+          "start": 1.4087,
+          "end": 1.531
+        },
+        {
+          "text": "airport",
+          "start": 1.5446,
+          "end": 1.9658
+        },
+        {
+          "text": "called",
+          "start": 1.9793,
+          "end": 2.2511
+        },
+        {
+          "text": "X-W-Q",
+          "start": 2.2647,
+          "end": 3.2157
+        },
+        {
+          "text": "and",
+          "start": 3.4739,
+          "end": 3.5962
+        },
+        {
+          "text": "it",
+          "start": 3.6098,
+          "end": 3.7457
+        },
+        {
+          "text": "is",
+          "start": 3.7593,
+          "end": 3.8815
+        },
+        {
+          "text": "definitely",
+          "start": 3.8951,
+          "end": 4.4794
+        },
+        {
+          "text": "not",
+          "start": 4.4929,
+          "end": 4.7918
+        },
+        {
+          "text": "pronounced",
+          "start": 4.8054,
+          "end": 5.3081
+        },
+        {
+          "text": "how",
+          "start": 5.3217,
+          "end": 5.4848
+        },
+        {
+          "text": "you",
+          "start": 5.4984,
+          "end": 5.675
+        },
+        {
+          "text": "think",
+          "start": 5.6886,
+          "end": 6.1098
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "text": "Airport identifiers are three-letter IATA codes. Most follow the first three letters of the city: London, L-O-N, London, Ontario. But wait, there's also London, England, which claimed L-H-R because its old airport code was taken, and that's when things get weird.",
+      "file": "audio/scene2_body.wav",
+      "start": 7.24,
+      "audio_dur": 19.032,
+      "speech_end": 25.3378,
+      "words": [
+        {
+          "text": "Airport",
+          "start": 7.3443,
+          "end": 7.7927
+        },
+        {
+          "text": "identifiers",
+          "start": 7.8063,
+          "end": 8.6487
+        },
+        {
+          "text": "are",
+          "start": 8.6623,
+          "end": 8.7302
+        },
+        {
+          "text": "three-letter",
+          "start": 8.7438,
+          "end": 9.3416
+        },
+        {
+          "text": "IATA",
+          "start": 9.3552,
+          "end": 10.1432
+        },
+        {
+          "text": "codes",
+          "start": 10.1568,
+          "end": 10.7818
+        },
+        {
+          "text": "Most",
+          "start": 11.7237,
+          "end": 12.0905
+        },
+        {
+          "text": "follow",
+          "start": 12.1041,
+          "end": 12.3895
+        },
+        {
+          "text": "the",
+          "start": 12.403,
+          "end": 12.4982
+        },
+        {
+          "text": "first",
+          "start": 12.5117,
+          "end": 12.9194
+        },
+        {
+          "text": "three",
+          "start": 12.9329,
+          "end": 13.1503
+        },
+        {
+          "text": "letters",
+          "start": 13.1639,
+          "end": 13.49
+        },
+        {
+          "text": "of",
+          "start": 13.5036,
+          "end": 13.5851
+        },
+        {
+          "text": "the",
+          "start": 13.5987,
+          "end": 13.7074
+        },
+        {
+          "text": "city",
+          "start": 13.721,
+          "end": 14.0878
+        },
+        {
+          "text": "London",
+          "start": 14.3052,
+          "end": 14.74
+        },
+        {
+          "text": "L-O-N",
+          "start": 14.8487,
+          "end": 15.433
+        },
+        {
+          "text": "London, Ontario",
+          "start": 15.6232,
+          "end": 16.8596
+        },
+        {
+          "text": "But",
+          "start": 17.7971,
+          "end": 17.9873
+        },
+        {
+          "text": "wait",
+          "start": 18.0009,
+          "end": 18.3541
+        },
+        {
+          "text": "there's",
+          "start": 18.5579,
+          "end": 18.7889
+        },
+        {
+          "text": "also",
+          "start": 18.8025,
+          "end": 19.1286
+        },
+        {
+          "text": "London",
+          "start": 19.1422,
+          "end": 19.5905
+        },
+        {
+          "text": "England",
+          "start": 19.7536,
+          "end": 20.1612
+        },
+        {
+          "text": "which",
+          "start": 20.2699,
+          "end": 20.4465
+        },
+        {
+          "text": "claimed",
+          "start": 20.4601,
+          "end": 20.827
+        },
+        {
+          "text": "L-H-R",
+          "start": 20.8405,
+          "end": 21.4112
+        },
+        {
+          "text": "because",
+          "start": 21.4248,
+          "end": 21.7237
+        },
+        {
+          "text": "its",
+          "start": 21.7373,
+          "end": 21.9003
+        },
+        {
+          "text": "old",
+          "start": 21.9139,
+          "end": 22.1585
+        },
+        {
+          "text": "airport",
+          "start": 22.1721,
+          "end": 22.5661
+        },
+        {
+          "text": "code",
+          "start": 22.5797,
+          "end": 22.865
+        },
+        {
+          "text": "was",
+          "start": 22.8786,
+          "end": 23.028
+        },
+        {
+          "text": "taken",
+          "start": 23.0416,
+          "end": 23.4764
+        },
+        {
+          "text": "and",
+          "start": 23.6123,
+          "end": 23.7346
+        },
+        {
+          "text": "that's",
+          "start": 23.7482,
+          "end": 24.0063
+        },
+        {
+          "text": "when",
+          "start": 24.0199,
+          "end": 24.2508
+        },
+        {
+          "text": "things",
+          "start": 24.2645,
+          "end": 24.5905
+        },
+        {
+          "text": "get",
+          "start": 24.6041,
+          "end": 24.8623
+        },
+        {
+          "text": "weird",
+          "start": 24.8759,
+          "end": 25.3378
+        }
+      ]
+    },
+    {
+      "id": "body2",
+      "text": "Some airports are named after the people who built them. Others are named after the people who opposed the people who built them. And some get promoted from the code of the town next door because the airline lobby got there first.",
+      "file": "audio/scene3_body2.wav",
+      "start": 26.432,
+      "audio_dur": 14.16,
+      "speech_end": 39.625,
+      "words": [
+        {
+          "text": "Some",
+          "start": 26.5363,
+          "end": 26.8488
+        },
+        {
+          "text": "airports",
+          "start": 26.8624,
+          "end": 27.2972
+        },
+        {
+          "text": "are",
+          "start": 27.3108,
+          "end": 27.4331
+        },
+        {
+          "text": "named",
+          "start": 27.4467,
+          "end": 27.7999
+        },
+        {
+          "text": "after",
+          "start": 27.8135,
+          "end": 28.0853
+        },
+        {
+          "text": "the",
+          "start": 28.0988,
+          "end": 28.2075
+        },
+        {
+          "text": "people",
+          "start": 28.2211,
+          "end": 28.5744
+        },
+        {
+          "text": "who",
+          "start": 28.588,
+          "end": 28.7374
+        },
+        {
+          "text": "built",
+          "start": 28.751,
+          "end": 29.0228
+        },
+        {
+          "text": "them",
+          "start": 29.0363,
+          "end": 29.2809
+        },
+        {
+          "text": "Others",
+          "start": 30.2228,
+          "end": 30.5353
+        },
+        {
+          "text": "are",
+          "start": 30.5488,
+          "end": 30.6167
+        },
+        {
+          "text": "named",
+          "start": 30.6304,
+          "end": 30.9972
+        },
+        {
+          "text": "after",
+          "start": 31.0108,
+          "end": 31.2825
+        },
+        {
+          "text": "the",
+          "start": 31.2961,
+          "end": 31.4048
+        },
+        {
+          "text": "people",
+          "start": 31.4184,
+          "end": 31.7717
+        },
+        {
+          "text": "who",
+          "start": 31.7853,
+          "end": 31.9483
+        },
+        {
+          "text": "opposed",
+          "start": 31.9619,
+          "end": 32.3831
+        },
+        {
+          "text": "the",
+          "start": 32.3967,
+          "end": 32.4918
+        },
+        {
+          "text": "people",
+          "start": 32.5054,
+          "end": 32.8722
+        },
+        {
+          "text": "who",
+          "start": 32.8858,
+          "end": 33.0624
+        },
+        {
+          "text": "built",
+          "start": 33.076,
+          "end": 33.3478
+        },
+        {
+          "text": "them",
+          "start": 33.3613,
+          "end": 33.6059
+        },
+        {
+          "text": "And",
+          "start": 34.5434,
+          "end": 34.72
+        },
+        {
+          "text": "some",
+          "start": 34.7336,
+          "end": 34.9782
+        },
+        {
+          "text": "get",
+          "start": 34.9918,
+          "end": 35.1956
+        },
+        {
+          "text": "promoted",
+          "start": 35.2092,
+          "end": 35.6847
+        },
+        {
+          "text": "from",
+          "start": 35.6983,
+          "end": 35.8477
+        },
+        {
+          "text": "the",
+          "start": 35.8613,
+          "end": 35.9429
+        },
+        {
+          "text": "code",
+          "start": 35.9565,
+          "end": 36.2554
+        },
+        {
+          "text": "of",
+          "start": 36.269,
+          "end": 36.3505
+        },
+        {
+          "text": "the",
+          "start": 36.3641,
+          "end": 36.4592
+        },
+        {
+          "text": "town",
+          "start": 36.4727,
+          "end": 36.7988
+        },
+        {
+          "text": "next",
+          "start": 36.8124,
+          "end": 37.0977
+        },
+        {
+          "text": "door",
+          "start": 37.1113,
+          "end": 37.3559
+        },
+        {
+          "text": "because",
+          "start": 37.3695,
+          "end": 37.6956
+        },
+        {
+          "text": "the",
+          "start": 37.7092,
+          "end": 37.8586
+        },
+        {
+          "text": "airline",
+          "start": 37.8722,
+          "end": 38.2662
+        },
+        {
+          "text": "lobby",
+          "start": 38.2798,
+          "end": 38.5787
+        },
+        {
+          "text": "got",
+          "start": 38.5923,
+          "end": 38.8233
+        },
+        {
+          "text": "there",
+          "start": 38.8369,
+          "end": 38.9999
+        },
+        {
+          "text": "first",
+          "start": 39.0135,
+          "end": 39.625
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "text": "But the real reason airport codes are a mess is simpler: every new code has to be unique, and eventually every good one was taken. Which is why the next airport near you might end up as something like P-H-O-O. Good luck explaining that one.",
+      "file": "audio/scene4_finish.wav",
+      "start": 40.752,
+      "audio_dur": 14.808,
+      "speech_end": 54.6107,
+      "words": [
+        {
+          "text": "But",
+          "start": 40.8563,
+          "end": 40.9922
+        },
+        {
+          "text": "the",
+          "start": 41.0058,
+          "end": 41.1145
+        },
+        {
+          "text": "real",
+          "start": 41.1281,
+          "end": 41.4542
+        },
+        {
+          "text": "reason",
+          "start": 41.4677,
+          "end": 41.821
+        },
+        {
+          "text": "airport",
+          "start": 41.8346,
+          "end": 42.2558
+        },
+        {
+          "text": "codes",
+          "start": 42.2694,
+          "end": 42.6498
+        },
+        {
+          "text": "are",
+          "start": 42.6634,
+          "end": 42.7721
+        },
+        {
+          "text": "a",
+          "start": 42.7857,
+          "end": 42.84
+        },
+        {
+          "text": "mess",
+          "start": 42.8536,
+          "end": 43.1525
+        },
+        {
+          "text": "is",
+          "start": 43.1661,
+          "end": 43.3292
+        },
+        {
+          "text": "simpler",
+          "start": 43.3427,
+          "end": 43.7504
+        },
+        {
+          "text": "every",
+          "start": 43.9542,
+          "end": 44.2259
+        },
+        {
+          "text": "new",
+          "start": 44.2395,
+          "end": 44.4977
+        },
+        {
+          "text": "code",
+          "start": 44.5113,
+          "end": 44.8237
+        },
+        {
+          "text": "has",
+          "start": 44.8373,
+          "end": 45.0004
+        },
+        {
+          "text": "to",
+          "start": 45.014,
+          "end": 45.0955
+        },
+        {
+          "text": "be",
+          "start": 45.1091,
+          "end": 45.2314
+        },
+        {
+          "text": "unique",
+          "start": 45.2449,
+          "end": 45.7476
+        },
+        {
+          "text": "and",
+          "start": 45.965,
+          "end": 46.0873
+        },
+        {
+          "text": "eventually",
+          "start": 46.1009,
+          "end": 46.6308
+        },
+        {
+          "text": "every",
+          "start": 46.6444,
+          "end": 46.9025
+        },
+        {
+          "text": "good",
+          "start": 46.9161,
+          "end": 47.1063
+        },
+        {
+          "text": "one",
+          "start": 47.1199,
+          "end": 47.3781
+        },
+        {
+          "text": "was",
+          "start": 47.3917,
+          "end": 47.5411
+        },
+        {
+          "text": "taken",
+          "start": 47.5547,
+          "end": 48.071
+        },
+        {
+          "text": "Which",
+          "start": 49.0129,
+          "end": 49.2167
+        },
+        {
+          "text": "is",
+          "start": 49.2302,
+          "end": 49.3254
+        },
+        {
+          "text": "why",
+          "start": 49.339,
+          "end": 49.5427
+        },
+        {
+          "text": "the",
+          "start": 49.5563,
+          "end": 49.665
+        },
+        {
+          "text": "next",
+          "start": 49.6786,
+          "end": 50.0047
+        },
+        {
+          "text": "airport",
+          "start": 50.0183,
+          "end": 50.4123
+        },
+        {
+          "text": "near",
+          "start": 50.4259,
+          "end": 50.6025
+        },
+        {
+          "text": "you",
+          "start": 50.6161,
+          "end": 50.752
+        },
+        {
+          "text": "might",
+          "start": 50.7656,
+          "end": 51.0509
+        },
+        {
+          "text": "end",
+          "start": 51.0645,
+          "end": 51.2411
+        },
+        {
+          "text": "up",
+          "start": 51.2547,
+          "end": 51.4313
+        },
+        {
+          "text": "as",
+          "start": 51.4449,
+          "end": 51.54
+        },
+        {
+          "text": "something",
+          "start": 51.5536,
+          "end": 51.9477
+        },
+        {
+          "text": "like",
+          "start": 51.9613,
+          "end": 52.165
+        },
+        {
+          "text": "P-H-O-O",
+          "start": 52.1786,
+          "end": 52.8988
+        },
+        {
+          "text": "Good",
+          "start": 52.9938,
+          "end": 53.2248
+        },
+        {
+          "text": "luck",
+          "start": 53.2384,
+          "end": 53.4558
+        },
+        {
+          "text": "explaining",
+          "start": 53.4694,
+          "end": 53.9992
+        },
+        {
+          "text": "that",
+          "start": 54.0129,
+          "end": 54.2031
+        },
+        {
+          "text": "one",
+          "start": 54.2167,
+          "end": 54.6107
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Somewhere",
+      "start": 0.1043,
+      "end": 0.607
+    },
+    {
+      "text": "in",
+      "start": 0.6207,
+      "end": 0.7158
+    },
+    {
+      "text": "the",
+      "start": 0.7293,
+      "end": 0.7972
+    },
+    {
+      "text": "world",
+      "start": 0.8109,
+      "end": 1.2457
+    },
+    {
+      "text": "is",
+      "start": 1.2592,
+      "end": 1.3951
+    },
+    {
+      "text": "an",
+      "start": 1.4087,
+      "end": 1.531
+    },
+    {
+      "text": "airport",
+      "start": 1.5446,
+      "end": 1.9658
+    },
+    {
+      "text": "called",
+      "start": 1.9793,
+      "end": 2.2511
+    },
+    {
+      "text": "X-W-Q",
+      "start": 2.2647,
+      "end": 3.2157
+    },
+    {
+      "text": "and",
+      "start": 3.4739,
+      "end": 3.5962
+    },
+    {
+      "text": "it",
+      "start": 3.6098,
+      "end": 3.7457
+    },
+    {
+      "text": "is",
+      "start": 3.7593,
+      "end": 3.8815
+    },
+    {
+      "text": "definitely",
+      "start": 3.8951,
+      "end": 4.4794
+    },
+    {
+      "text": "not",
+      "start": 4.4929,
+      "end": 4.7918
+    },
+    {
+      "text": "pronounced",
+      "start": 4.8054,
+      "end": 5.3081
+    },
+    {
+      "text": "how",
+      "start": 5.3217,
+      "end": 5.4848
+    },
+    {
+      "text": "you",
+      "start": 5.4984,
+      "end": 5.675
+    },
+    {
+      "text": "think",
+      "start": 5.6886,
+      "end": 6.1098
+    },
+    {
+      "text": "Airport",
+      "start": 7.3443,
+      "end": 7.7927
+    },
+    {
+      "text": "identifiers",
+      "start": 7.8063,
+      "end": 8.6487
+    },
+    {
+      "text": "are",
+      "start": 8.6623,
+      "end": 8.7302
+    },
+    {
+      "text": "three-letter",
+      "start": 8.7438,
+      "end": 9.3416
+    },
+    {
+      "text": "IATA",
+      "start": 9.3552,
+      "end": 10.1432
+    },
+    {
+      "text": "codes",
+      "start": 10.1568,
+      "end": 10.7818
+    },
+    {
+      "text": "Most",
+      "start": 11.7237,
+      "end": 12.0905
+    },
+    {
+      "text": "follow",
+      "start": 12.1041,
+      "end": 12.3895
+    },
+    {
+      "text": "the",
+      "start": 12.403,
+      "end": 12.4982
+    },
+    {
+      "text": "first",
+      "start": 12.5117,
+      "end": 12.9194
+    },
+    {
+      "text": "three",
+      "start": 12.9329,
+      "end": 13.1503
+    },
+    {
+      "text": "letters",
+      "start": 13.1639,
+      "end": 13.49
+    },
+    {
+      "text": "of",
+      "start": 13.5036,
+      "end": 13.5851
+    },
+    {
+      "text": "the",
+      "start": 13.5987,
+      "end": 13.7074
+    },
+    {
+      "text": "city",
+      "start": 13.721,
+      "end": 14.0878
+    },
+    {
+      "text": "London",
+      "start": 14.3052,
+      "end": 14.74
+    },
+    {
+      "text": "L-O-N",
+      "start": 14.8487,
+      "end": 15.433
+    },
+    {
+      "text": "London, Ontario",
+      "start": 15.6232,
+      "end": 16.8596
+    },
+    {
+      "text": "But",
+      "start": 17.7971,
+      "end": 17.9873
+    },
+    {
+      "text": "wait",
+      "start": 18.0009,
+      "end": 18.3541
+    },
+    {
+      "text": "there's",
+      "start": 18.5579,
+      "end": 18.7889
+    },
+    {
+      "text": "also",
+      "start": 18.8025,
+      "end": 19.1286
+    },
+    {
+      "text": "London",
+      "start": 19.1422,
+      "end": 19.5905
+    },
+    {
+      "text": "England",
+      "start": 19.7536,
+      "end": 20.1612
+    },
+    {
+      "text": "which",
+      "start": 20.2699,
+      "end": 20.4465
+    },
+    {
+      "text": "claimed",
+      "start": 20.4601,
+      "end": 20.827
+    },
+    {
+      "text": "L-H-R",
+      "start": 20.8405,
+      "end": 21.4112
+    },
+    {
+      "text": "because",
+      "start": 21.4248,
+      "end": 21.7237
+    },
+    {
+      "text": "its",
+      "start": 21.7373,
+      "end": 21.9003
+    },
+    {
+      "text": "old",
+      "start": 21.9139,
+      "end": 22.1585
+    },
+    {
+      "text": "airport",
+      "start": 22.1721,
+      "end": 22.5661
+    },
+    {
+      "text": "code",
+      "start": 22.5797,
+      "end": 22.865
+    },
+    {
+      "text": "was",
+      "start": 22.8786,
+      "end": 23.028
+    },
+    {
+      "text": "taken",
+      "start": 23.0416,
+      "end": 23.4764
+    },
+    {
+      "text": "and",
+      "start": 23.6123,
+      "end": 23.7346
+    },
+    {
+      "text": "that's",
+      "start": 23.7482,
+      "end": 24.0063
+    },
+    {
+      "text": "when",
+      "start": 24.0199,
+      "end": 24.2508
+    },
+    {
+      "text": "things",
+      "start": 24.2645,
+      "end": 24.5905
+    },
+    {
+      "text": "get",
+      "start": 24.6041,
+      "end": 24.8623
+    },
+    {
+      "text": "weird",
+      "start": 24.8759,
+      "end": 25.3378
+    },
+    {
+      "text": "Some",
+      "start": 26.5363,
+      "end": 26.8488
+    },
+    {
+      "text": "airports",
+      "start": 26.8624,
+      "end": 27.2972
+    },
+    {
+      "text": "are",
+      "start": 27.3108,
+      "end": 27.4331
+    },
+    {
+      "text": "named",
+      "start": 27.4467,
+      "end": 27.7999
+    },
+    {
+      "text": "after",
+      "start": 27.8135,
+      "end": 28.0853
+    },
+    {
+      "text": "the",
+      "start": 28.0988,
+      "end": 28.2075
+    },
+    {
+      "text": "people",
+      "start": 28.2211,
+      "end": 28.5744
+    },
+    {
+      "text": "who",
+      "start": 28.588,
+      "end": 28.7374
+    },
+    {
+      "text": "built",
+      "start": 28.751,
+      "end": 29.0228
+    },
+    {
+      "text": "them",
+      "start": 29.0363,
+      "end": 29.2809
+    },
+    {
+      "text": "Others",
+      "start": 30.2228,
+      "end": 30.5353
+    },
+    {
+      "text": "are",
+      "start": 30.5488,
+      "end": 30.6167
+    },
+    {
+      "text": "named",
+      "start": 30.6304,
+      "end": 30.9972
+    },
+    {
+      "text": "after",
+      "start": 31.0108,
+      "end": 31.2825
+    },
+    {
+      "text": "the",
+      "start": 31.2961,
+      "end": 31.4048
+    },
+    {
+      "text": "people",
+      "start": 31.4184,
+      "end": 31.7717
+    },
+    {
+      "text": "who",
+      "start": 31.7853,
+      "end": 31.9483
+    },
+    {
+      "text": "opposed",
+      "start": 31.9619,
+      "end": 32.3831
+    },
+    {
+      "text": "the",
+      "start": 32.3967,
+      "end": 32.4918
+    },
+    {
+      "text": "people",
+      "start": 32.5054,
+      "end": 32.8722
+    },
+    {
+      "text": "who",
+      "start": 32.8858,
+      "end": 33.0624
+    },
+    {
+      "text": "built",
+      "start": 33.076,
+      "end": 33.3478
+    },
+    {
+      "text": "them",
+      "start": 33.3613,
+      "end": 33.6059
+    },
+    {
+      "text": "And",
+      "start": 34.5434,
+      "end": 34.72
+    },
+    {
+      "text": "some",
+      "start": 34.7336,
+      "end": 34.9782
+    },
+    {
+      "text": "get",
+      "start": 34.9918,
+      "end": 35.1956
+    },
+    {
+      "text": "promoted",
+      "start": 35.2092,
+      "end": 35.6847
+    },
+    {
+      "text": "from",
+      "start": 35.6983,
+      "end": 35.8477
+    },
+    {
+      "text": "the",
+      "start": 35.8613,
+      "end": 35.9429
+    },
+    {
+      "text": "code",
+      "start": 35.9565,
+      "end": 36.2554
+    },
+    {
+      "text": "of",
+      "start": 36.269,
+      "end": 36.3505
+    },
+    {
+      "text": "the",
+      "start": 36.3641,
+      "end": 36.4592
+    },
+    {
+      "text": "town",
+      "start": 36.4727,
+      "end": 36.7988
+    },
+    {
+      "text": "next",
+      "start": 36.8124,
+      "end": 37.0977
+    },
+    {
+      "text": "door",
+      "start": 37.1113,
+      "end": 37.3559
+    },
+    {
+      "text": "because",
+      "start": 37.3695,
+      "end": 37.6956
+    },
+    {
+      "text": "the",
+      "start": 37.7092,
+      "end": 37.8586
+    },
+    {
+      "text": "airline",
+      "start": 37.8722,
+      "end": 38.2662
+    },
+    {
+      "text": "lobby",
+      "start": 38.2798,
+      "end": 38.5787
+    },
+    {
+      "text": "got",
+      "start": 38.5923,
+      "end": 38.8233
+    },
+    {
+      "text": "there",
+      "start": 38.8369,
+      "end": 38.9999
+    },
+    {
+      "text": "first",
+      "start": 39.0135,
+      "end": 39.625
+    },
+    {
+      "text": "But",
+      "start": 40.8563,
+      "end": 40.9922
+    },
+    {
+      "text": "the",
+      "start": 41.0058,
+      "end": 41.1145
+    },
+    {
+      "text": "real",
+      "start": 41.1281,
+      "end": 41.4542
+    },
+    {
+      "text": "reason",
+      "start": 41.4677,
+      "end": 41.821
+    },
+    {
+      "text": "airport",
+      "start": 41.8346,
+      "end": 42.2558
+    },
+    {
+      "text": "codes",
+      "start": 42.2694,
+      "end": 42.6498
+    },
+    {
+      "text": "are",
+      "start": 42.6634,
+      "end": 42.7721
+    },
+    {
+      "text": "a",
+      "start": 42.7857,
+      "end": 42.84
+    },
+    {
+      "text": "mess",
+      "start": 42.8536,
+      "end": 43.1525
+    },
+    {
+      "text": "is",
+      "start": 43.1661,
+      "end": 43.3292
+    },
+    {
+      "text": "simpler",
+      "start": 43.3427,
+      "end": 43.7504
+    },
+    {
+      "text": "every",
+      "start": 43.9542,
+      "end": 44.2259
+    },
+    {
+      "text": "new",
+      "start": 44.2395,
+      "end": 44.4977
+    },
+    {
+      "text": "code",
+      "start": 44.5113,
+      "end": 44.8237
+    },
+    {
+      "text": "has",
+      "start": 44.8373,
+      "end": 45.0004
+    },
+    {
+      "text": "to",
+      "start": 45.014,
+      "end": 45.0955
+    },
+    {
+      "text": "be",
+      "start": 45.1091,
+      "end": 45.2314
+    },
+    {
+      "text": "unique",
+      "start": 45.2449,
+      "end": 45.7476
+    },
+    {
+      "text": "and",
+      "start": 45.965,
+      "end": 46.0873
+    },
+    {
+      "text": "eventually",
+      "start": 46.1009,
+      "end": 46.6308
+    },
+    {
+      "text": "every",
+      "start": 46.6444,
+      "end": 46.9025
+    },
+    {
+      "text": "good",
+      "start": 46.9161,
+      "end": 47.1063
+    },
+    {
+      "text": "one",
+      "start": 47.1199,
+      "end": 47.3781
+    },
+    {
+      "text": "was",
+      "start": 47.3917,
+      "end": 47.5411
+    },
+    {
+      "text": "taken",
+      "start": 47.5547,
+      "end": 48.071
+    },
+    {
+      "text": "Which",
+      "start": 49.0129,
+      "end": 49.2167
+    },
+    {
+      "text": "is",
+      "start": 49.2302,
+      "end": 49.3254
+    },
+    {
+      "text": "why",
+      "start": 49.339,
+      "end": 49.5427
+    },
+    {
+      "text": "the",
+      "start": 49.5563,
+      "end": 49.665
+    },
+    {
+      "text": "next",
+      "start": 49.6786,
+      "end": 50.0047
+    },
+    {
+      "text": "airport",
+      "start": 50.0183,
+      "end": 50.4123
+    },
+    {
+      "text": "near",
+      "start": 50.4259,
+      "end": 50.6025
+    },
+    {
+      "text": "you",
+      "start": 50.6161,
+      "end": 50.752
+    },
+    {
+      "text": "might",
+      "start": 50.7656,
+      "end": 51.0509
+    },
+    {
+      "text": "end",
+      "start": 51.0645,
+      "end": 51.2411
+    },
+    {
+      "text": "up",
+      "start": 51.2547,
+      "end": 51.4313
+    },
+    {
+      "text": "as",
+      "start": 51.4449,
+      "end": 51.54
+    },
+    {
+      "text": "something",
+      "start": 51.5536,
+      "end": 51.9477
+    },
+    {
+      "text": "like",
+      "start": 51.9613,
+      "end": 52.165
+    },
+    {
+      "text": "P-H-O-O",
+      "start": 52.1786,
+      "end": 52.8988
+    },
+    {
+      "text": "Good",
+      "start": 52.9938,
+      "end": 53.2248
+    },
+    {
+      "text": "luck",
+      "start": 53.2384,
+      "end": 53.4558
+    },
+    {
+      "text": "explaining",
+      "start": 53.4694,
+      "end": 53.9992
+    },
+    {
+      "text": "that",
+      "start": 54.0129,
+      "end": 54.2031
+    },
+    {
+      "text": "one",
+      "start": 54.2167,
+      "end": 54.6107
+    }
+  ],
+  "total_audio": 55.72,
+  "speech_end": 54.6107
+}

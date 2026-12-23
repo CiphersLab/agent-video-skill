@@ -1,0 +1,61 @@
+{
+  "slug": "lime-studio",
+  "name": "Lime Studio (default chat-case-study look)",
+  "description": "Bright lime/cream studio, floating phone UI, white caption pill with lime-yellow active word.",
+  "logo": null,
+  "palette": {
+    "backdrop": {
+      "stops": [
+        "#fcfff4",
+        "#eefbe1",
+        "#dbf5c0",
+        "#c6eda4"
+      ],
+      "scene_overrides": {}
+    },
+    "primary": "#1fa64a",
+    "accent": "#c9f24d",
+    "highlight": "#d9ff53",
+    "surface": "#0d1b14",
+    "ink": "#06130d",
+    "caption": {
+      "style": "pill",
+      "bg": "#ffffff",
+      "text": "#07130d",
+      "highlight_bg": "#d9ff53",
+      "highlight_text": "#06130f",
+      "outline": "#020e0b"
+    },
+    "chat": {
+      "header_from": "#0b5e54",
+      "header_to": "#128C7E",
+      "bubble_out": "#d9fdd3",
+      "bubble_in": "#ffffff",
+      "chat_bg": "#efeae2",
+      "ink": "#111b21"
+    }
+  },
+  "typography": {
+    "display": "Inter",
+    "display_weight": 800,
+    "ui": "Inter"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_id": null,
+    "model_id": "eleven_multilingual_v2",
+    "speed": 1.0
+  },
+  "audio": {
+    "bed": "light-uptempo",
+    "sfx": "tactile-pops"
+  },
+  "defaults": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "duration": 60,
+    "channel_skin": "generic",
+    "cta_keyword": "READY",
+    "tone": "confident, friendly, plain English"
+  }
+}

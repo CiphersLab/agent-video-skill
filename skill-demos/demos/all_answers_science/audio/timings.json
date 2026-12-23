@@ -1,0 +1,1275 @@
+{
+  "title": "The Three-Door Problem (Why Switching Wins)",
+  "provider": "edge-tts",
+  "voice": "en-US-GuyNeural",
+  "rate": "-7%",
+  "pitch": "+0Hz",
+  "duration": 60.0,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Three doors. One sports car. Two goats. You pick door one, and the host opens door three to reveal a goat. Should you switch?",
+      "file": "audio/scene1_hook.wav",
+      "start": 0.0,
+      "audio_dur": 12.768,
+      "speech_end": 11.8145,
+      "words": [
+        {
+          "text": "Three",
+          "start": 0.1037,
+          "end": 0.5473
+        },
+        {
+          "text": "doors",
+          "start": 0.5742,
+          "end": 1.2059
+        },
+        {
+          "text": "One",
+          "start": 2.1371,
+          "end": 2.4865
+        },
+        {
+          "text": "sports",
+          "start": 2.5135,
+          "end": 2.9301
+        },
+        {
+          "text": "car",
+          "start": 2.9435,
+          "end": 3.4408
+        },
+        {
+          "text": "Two",
+          "start": 4.3952,
+          "end": 4.6102
+        },
+        {
+          "text": "goats",
+          "start": 4.6237,
+          "end": 5.1882
+        },
+        {
+          "text": "You",
+          "start": 6.1156,
+          "end": 6.2903
+        },
+        {
+          "text": "pick",
+          "start": 6.3172,
+          "end": 6.5322
+        },
+        {
+          "text": "door",
+          "start": 6.5457,
+          "end": 6.7876
+        },
+        {
+          "text": "one",
+          "start": 6.8145,
+          "end": 7.0968
+        },
+        {
+          "text": "and",
+          "start": 7.3522,
+          "end": 7.4462
+        },
+        {
+          "text": "the",
+          "start": 7.4731,
+          "end": 7.5672
+        },
+        {
+          "text": "host",
+          "start": 7.5806,
+          "end": 7.8763
+        },
+        {
+          "text": "opens",
+          "start": 7.9032,
+          "end": 8.2661
+        },
+        {
+          "text": "door",
+          "start": 8.2796,
+          "end": 8.5081
+        },
+        {
+          "text": "three",
+          "start": 8.535,
+          "end": 8.8172
+        },
+        {
+          "text": "to",
+          "start": 8.8441,
+          "end": 8.965
+        },
+        {
+          "text": "reveal",
+          "start": 8.9919,
+          "end": 9.3682
+        },
+        {
+          "text": "a",
+          "start": 9.3952,
+          "end": 9.4624
+        },
+        {
+          "text": "goat",
+          "start": 9.4758,
+          "end": 9.8521
+        },
+        {
+          "text": "Should",
+          "start": 10.8065,
+          "end": 11.1022
+        },
+        {
+          "text": "you",
+          "start": 11.1156,
+          "end": 11.2365
+        },
+        {
+          "text": "switch",
+          "start": 11.25,
+          "end": 11.8145
+        }
+      ]
+    },
+    {
+      "id": "trap",
+      "text": "Most people say it doesn't matter. Two doors left, fifty-fifty. That's the trap. The host knows where the car is, and he never opens the goat door by accident.",
+      "file": "audio/scene2_trap.wav",
+      "start": 12.928,
+      "audio_dur": 13.2,
+      "speech_end": 25.1726,
+      "words": [
+        {
+          "text": "Most",
+          "start": 13.0317,
+          "end": 13.4081
+        },
+        {
+          "text": "people",
+          "start": 13.435,
+          "end": 13.771
+        },
+        {
+          "text": "say",
+          "start": 13.7979,
+          "end": 14.0398
+        },
+        {
+          "text": "it",
+          "start": 14.0667,
+          "end": 14.2011
+        },
+        {
+          "text": "doesn't",
+          "start": 14.228,
+          "end": 14.564
+        },
+        {
+          "text": "matter",
+          "start": 14.5909,
+          "end": 15.1017
+        },
+        {
+          "text": "Two",
+          "start": 16.0597,
+          "end": 16.2747
+        },
+        {
+          "text": "doors",
+          "start": 16.3017,
+          "end": 16.6377
+        },
+        {
+          "text": "left",
+          "start": 16.6645,
+          "end": 17.014
+        },
+        {
+          "text": "fifty-fifty",
+          "start": 17.2022,
+          "end": 18.0893
+        },
+        {
+          "text": "That's",
+          "start": 19.0302,
+          "end": 19.3796
+        },
+        {
+          "text": "the",
+          "start": 19.393,
+          "end": 19.514
+        },
+        {
+          "text": "trap",
+          "start": 19.5409,
+          "end": 20.0382
+        },
+        {
+          "text": "The",
+          "start": 20.9656,
+          "end": 21.0866
+        },
+        {
+          "text": "host",
+          "start": 21.1135,
+          "end": 21.3823
+        },
+        {
+          "text": "knows",
+          "start": 21.4092,
+          "end": 21.678
+        },
+        {
+          "text": "where",
+          "start": 21.6915,
+          "end": 21.8527
+        },
+        {
+          "text": "the",
+          "start": 21.8662,
+          "end": 21.9737
+        },
+        {
+          "text": "car",
+          "start": 22.0006,
+          "end": 22.2828
+        },
+        {
+          "text": "is",
+          "start": 22.2963,
+          "end": 22.5248
+        },
+        {
+          "text": "and",
+          "start": 22.7264,
+          "end": 22.8473
+        },
+        {
+          "text": "he",
+          "start": 22.8608,
+          "end": 22.9414
+        },
+        {
+          "text": "never",
+          "start": 22.9683,
+          "end": 23.2909
+        },
+        {
+          "text": "opens",
+          "start": 23.3178,
+          "end": 23.6672
+        },
+        {
+          "text": "the",
+          "start": 23.6941,
+          "end": 23.8017
+        },
+        {
+          "text": "goat",
+          "start": 23.8285,
+          "end": 24.057
+        },
+        {
+          "text": "door",
+          "start": 24.0839,
+          "end": 24.3527
+        },
+        {
+          "text": "by",
+          "start": 24.3796,
+          "end": 24.5409
+        },
+        {
+          "text": "accident",
+          "start": 24.5678,
+          "end": 25.1726
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "text": "Your first choice had a one-third chance of being right. Which means there was a two-thirds chance the car was behind one of the other two doors. When the host removes the goat door, that entire two-thirds collapses onto the only remaining door. Switching gives you two chances out of three. Staying gives you one.",
+      "file": "audio/scene3_proof.wav",
+      "start": 26.288,
+      "audio_dur": 21.192,
+      "speech_end": 46.5165,
+      "words": [
+        {
+          "text": "Your",
+          "start": 26.3917,
+          "end": 26.6068
+        },
+        {
+          "text": "first",
+          "start": 26.6202,
+          "end": 26.9294
+        },
+        {
+          "text": "choice",
+          "start": 26.9428,
+          "end": 27.2654
+        },
+        {
+          "text": "had",
+          "start": 27.2923,
+          "end": 27.4267
+        },
+        {
+          "text": "a",
+          "start": 27.4536,
+          "end": 27.5208
+        },
+        {
+          "text": "one-third",
+          "start": 27.5477,
+          "end": 28.0315
+        },
+        {
+          "text": "chance",
+          "start": 28.045,
+          "end": 28.381
+        },
+        {
+          "text": "of",
+          "start": 28.4079,
+          "end": 28.502
+        },
+        {
+          "text": "being",
+          "start": 28.5289,
+          "end": 28.7708
+        },
+        {
+          "text": "right",
+          "start": 28.7842,
+          "end": 29.1606
+        },
+        {
+          "text": "Which",
+          "start": 30.1052,
+          "end": 30.3337
+        },
+        {
+          "text": "means",
+          "start": 30.3606,
+          "end": 30.6563
+        },
+        {
+          "text": "there",
+          "start": 30.6832,
+          "end": 30.831
+        },
+        {
+          "text": "was",
+          "start": 30.8445,
+          "end": 31.0057
+        },
+        {
+          "text": "a",
+          "start": 31.0326,
+          "end": 31.0998
+        },
+        {
+          "text": "two-thirds",
+          "start": 31.1267,
+          "end": 31.6375
+        },
+        {
+          "text": "chance",
+          "start": 31.6509,
+          "end": 31.987
+        },
+        {
+          "text": "the",
+          "start": 32.0004,
+          "end": 32.1079
+        },
+        {
+          "text": "car",
+          "start": 32.1348,
+          "end": 32.417
+        },
+        {
+          "text": "was",
+          "start": 32.4439,
+          "end": 32.6187
+        },
+        {
+          "text": "behind",
+          "start": 32.6321,
+          "end": 33.0487
+        },
+        {
+          "text": "one",
+          "start": 33.0622,
+          "end": 33.21
+        },
+        {
+          "text": "of",
+          "start": 33.2235,
+          "end": 33.3041
+        },
+        {
+          "text": "the",
+          "start": 33.331,
+          "end": 33.4385
+        },
+        {
+          "text": "other",
+          "start": 33.4654,
+          "end": 33.7208
+        },
+        {
+          "text": "two",
+          "start": 33.7477,
+          "end": 33.909
+        },
+        {
+          "text": "doors",
+          "start": 33.9358,
+          "end": 34.4331
+        },
+        {
+          "text": "When",
+          "start": 35.3875,
+          "end": 35.5353
+        },
+        {
+          "text": "the",
+          "start": 35.5622,
+          "end": 35.6563
+        },
+        {
+          "text": "host",
+          "start": 35.6832,
+          "end": 35.952
+        },
+        {
+          "text": "removes",
+          "start": 35.9789,
+          "end": 36.3552
+        },
+        {
+          "text": "the",
+          "start": 36.3821,
+          "end": 36.4896
+        },
+        {
+          "text": "goat",
+          "start": 36.5165,
+          "end": 36.7315
+        },
+        {
+          "text": "door",
+          "start": 36.7584,
+          "end": 37.081
+        },
+        {
+          "text": "that",
+          "start": 37.3095,
+          "end": 37.4573
+        },
+        {
+          "text": "entire",
+          "start": 37.4842,
+          "end": 37.9547
+        },
+        {
+          "text": "two-thirds",
+          "start": 37.9815,
+          "end": 38.4654
+        },
+        {
+          "text": "collapses",
+          "start": 38.4789,
+          "end": 39.0837
+        },
+        {
+          "text": "onto",
+          "start": 39.1106,
+          "end": 39.3256
+        },
+        {
+          "text": "the",
+          "start": 39.3525,
+          "end": 39.4735
+        },
+        {
+          "text": "only",
+          "start": 39.5004,
+          "end": 39.823
+        },
+        {
+          "text": "remaining",
+          "start": 39.8498,
+          "end": 40.3068
+        },
+        {
+          "text": "door",
+          "start": 40.3337,
+          "end": 40.7504
+        },
+        {
+          "text": "Switching",
+          "start": 41.7047,
+          "end": 42.2557
+        },
+        {
+          "text": "gives",
+          "start": 42.2826,
+          "end": 42.4977
+        },
+        {
+          "text": "you",
+          "start": 42.5245,
+          "end": 42.6455
+        },
+        {
+          "text": "two",
+          "start": 42.6724,
+          "end": 42.8875
+        },
+        {
+          "text": "chances",
+          "start": 42.9143,
+          "end": 43.3982
+        },
+        {
+          "text": "out",
+          "start": 43.4251,
+          "end": 43.5595
+        },
+        {
+          "text": "of",
+          "start": 43.573,
+          "end": 43.667
+        },
+        {
+          "text": "three",
+          "start": 43.6939,
+          "end": 44.1778
+        },
+        {
+          "text": "Staying",
+          "start": 45.1321,
+          "end": 45.6832
+        },
+        {
+          "text": "gives",
+          "start": 45.71,
+          "end": 45.9654
+        },
+        {
+          "text": "you",
+          "start": 45.9923,
+          "end": 46.1132
+        },
+        {
+          "text": "one",
+          "start": 46.1402,
+          "end": 46.5165
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "text": "So always switch. And if anyone argues, remember: probability doesn't care what feels fair.",
+      "file": "audio/scene4_finish.wav",
+      "start": 47.64,
+      "audio_dur": 7.896,
+      "speech_end": 54.5755,
+      "words": [
+        {
+          "text": "So",
+          "start": 47.7437,
+          "end": 48.0663
+        },
+        {
+          "text": "always",
+          "start": 48.0798,
+          "end": 48.5637
+        },
+        {
+          "text": "switch",
+          "start": 48.5771,
+          "end": 49.061
+        },
+        {
+          "text": "And",
+          "start": 50.019,
+          "end": 50.2207
+        },
+        {
+          "text": "if",
+          "start": 50.2475,
+          "end": 50.382
+        },
+        {
+          "text": "anyone",
+          "start": 50.4088,
+          "end": 50.7852
+        },
+        {
+          "text": "argues",
+          "start": 50.812,
+          "end": 51.2825
+        },
+        {
+          "text": "remember",
+          "start": 51.4706,
+          "end": 51.9679
+        },
+        {
+          "text": "probability",
+          "start": 52.2099,
+          "end": 52.9491
+        },
+        {
+          "text": "doesn't",
+          "start": 52.976,
+          "end": 53.3121
+        },
+        {
+          "text": "care",
+          "start": 53.3389,
+          "end": 53.5943
+        },
+        {
+          "text": "what",
+          "start": 53.6212,
+          "end": 53.7825
+        },
+        {
+          "text": "feels",
+          "start": 53.8094,
+          "end": 54.132
+        },
+        {
+          "text": "fair",
+          "start": 54.1588,
+          "end": 54.5755
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Three",
+      "start": 0.1037,
+      "end": 0.5473
+    },
+    {
+      "text": "doors",
+      "start": 0.5742,
+      "end": 1.2059
+    },
+    {
+      "text": "One",
+      "start": 2.1371,
+      "end": 2.4865
+    },
+    {
+      "text": "sports",
+      "start": 2.5135,
+      "end": 2.9301
+    },
+    {
+      "text": "car",
+      "start": 2.9435,
+      "end": 3.4408
+    },
+    {
+      "text": "Two",
+      "start": 4.3952,
+      "end": 4.6102
+    },
+    {
+      "text": "goats",
+      "start": 4.6237,
+      "end": 5.1882
+    },
+    {
+      "text": "You",
+      "start": 6.1156,
+      "end": 6.2903
+    },
+    {
+      "text": "pick",
+      "start": 6.3172,
+      "end": 6.5322
+    },
+    {
+      "text": "door",
+      "start": 6.5457,
+      "end": 6.7876
+    },
+    {
+      "text": "one",
+      "start": 6.8145,
+      "end": 7.0968
+    },
+    {
+      "text": "and",
+      "start": 7.3522,
+      "end": 7.4462
+    },
+    {
+      "text": "the",
+      "start": 7.4731,
+      "end": 7.5672
+    },
+    {
+      "text": "host",
+      "start": 7.5806,
+      "end": 7.8763
+    },
+    {
+      "text": "opens",
+      "start": 7.9032,
+      "end": 8.2661
+    },
+    {
+      "text": "door",
+      "start": 8.2796,
+      "end": 8.5081
+    },
+    {
+      "text": "three",
+      "start": 8.535,
+      "end": 8.8172
+    },
+    {
+      "text": "to",
+      "start": 8.8441,
+      "end": 8.965
+    },
+    {
+      "text": "reveal",
+      "start": 8.9919,
+      "end": 9.3682
+    },
+    {
+      "text": "a",
+      "start": 9.3952,
+      "end": 9.4624
+    },
+    {
+      "text": "goat",
+      "start": 9.4758,
+      "end": 9.8521
+    },
+    {
+      "text": "Should",
+      "start": 10.8065,
+      "end": 11.1022
+    },
+    {
+      "text": "you",
+      "start": 11.1156,
+      "end": 11.2365
+    },
+    {
+      "text": "switch",
+      "start": 11.25,
+      "end": 11.8145
+    },
+    {
+      "text": "Most",
+      "start": 13.0317,
+      "end": 13.4081
+    },
+    {
+      "text": "people",
+      "start": 13.435,
+      "end": 13.771
+    },
+    {
+      "text": "say",
+      "start": 13.7979,
+      "end": 14.0398
+    },
+    {
+      "text": "it",
+      "start": 14.0667,
+      "end": 14.2011
+    },
+    {
+      "text": "doesn't",
+      "start": 14.228,
+      "end": 14.564
+    },
+    {
+      "text": "matter",
+      "start": 14.5909,
+      "end": 15.1017
+    },
+    {
+      "text": "Two",
+      "start": 16.0597,
+      "end": 16.2747
+    },
+    {
+      "text": "doors",
+      "start": 16.3017,
+      "end": 16.6377
+    },
+    {
+      "text": "left",
+      "start": 16.6645,
+      "end": 17.014
+    },
+    {
+      "text": "fifty-fifty",
+      "start": 17.2022,
+      "end": 18.0893
+    },
+    {
+      "text": "That's",
+      "start": 19.0302,
+      "end": 19.3796
+    },
+    {
+      "text": "the",
+      "start": 19.393,
+      "end": 19.514
+    },
+    {
+      "text": "trap",
+      "start": 19.5409,
+      "end": 20.0382
+    },
+    {
+      "text": "The",
+      "start": 20.9656,
+      "end": 21.0866
+    },
+    {
+      "text": "host",
+      "start": 21.1135,
+      "end": 21.3823
+    },
+    {
+      "text": "knows",
+      "start": 21.4092,
+      "end": 21.678
+    },
+    {
+      "text": "where",
+      "start": 21.6915,
+      "end": 21.8527
+    },
+    {
+      "text": "the",
+      "start": 21.8662,
+      "end": 21.9737
+    },
+    {
+      "text": "car",
+      "start": 22.0006,
+      "end": 22.2828
+    },
+    {
+      "text": "is",
+      "start": 22.2963,
+      "end": 22.5248
+    },
+    {
+      "text": "and",
+      "start": 22.7264,
+      "end": 22.8473
+    },
+    {
+      "text": "he",
+      "start": 22.8608,
+      "end": 22.9414
+    },
+    {
+      "text": "never",
+      "start": 22.9683,
+      "end": 23.2909
+    },
+    {
+      "text": "opens",
+      "start": 23.3178,
+      "end": 23.6672
+    },
+    {
+      "text": "the",
+      "start": 23.6941,
+      "end": 23.8017
+    },
+    {
+      "text": "goat",
+      "start": 23.8285,
+      "end": 24.057
+    },
+    {
+      "text": "door",
+      "start": 24.0839,
+      "end": 24.3527
+    },
+    {
+      "text": "by",
+      "start": 24.3796,
+      "end": 24.5409
+    },
+    {
+      "text": "accident",
+      "start": 24.5678,
+      "end": 25.1726
+    },
+    {
+      "text": "Your",
+      "start": 26.3917,
+      "end": 26.6068
+    },
+    {
+      "text": "first",
+      "start": 26.6202,
+      "end": 26.9294
+    },
+    {
+      "text": "choice",
+      "start": 26.9428,
+      "end": 27.2654
+    },
+    {
+      "text": "had",
+      "start": 27.2923,
+      "end": 27.4267
+    },
+    {
+      "text": "a",
+      "start": 27.4536,
+      "end": 27.5208
+    },
+    {
+      "text": "one-third",
+      "start": 27.5477,
+      "end": 28.0315
+    },
+    {
+      "text": "chance",
+      "start": 28.045,
+      "end": 28.381
+    },
+    {
+      "text": "of",
+      "start": 28.4079,
+      "end": 28.502
+    },
+    {
+      "text": "being",
+      "start": 28.5289,
+      "end": 28.7708
+    },
+    {
+      "text": "right",
+      "start": 28.7842,
+      "end": 29.1606
+    },
+    {
+      "text": "Which",
+      "start": 30.1052,
+      "end": 30.3337
+    },
+    {
+      "text": "means",
+      "start": 30.3606,
+      "end": 30.6563
+    },
+    {
+      "text": "there",
+      "start": 30.6832,
+      "end": 30.831
+    },
+    {
+      "text": "was",
+      "start": 30.8445,
+      "end": 31.0057
+    },
+    {
+      "text": "a",
+      "start": 31.0326,
+      "end": 31.0998
+    },
+    {
+      "text": "two-thirds",
+      "start": 31.1267,
+      "end": 31.6375
+    },
+    {
+      "text": "chance",
+      "start": 31.6509,
+      "end": 31.987
+    },
+    {
+      "text": "the",
+      "start": 32.0004,
+      "end": 32.1079
+    },
+    {
+      "text": "car",
+      "start": 32.1348,
+      "end": 32.417
+    },
+    {
+      "text": "was",
+      "start": 32.4439,
+      "end": 32.6187
+    },
+    {
+      "text": "behind",
+      "start": 32.6321,
+      "end": 33.0487
+    },
+    {
+      "text": "one",
+      "start": 33.0622,
+      "end": 33.21
+    },
+    {
+      "text": "of",
+      "start": 33.2235,
+      "end": 33.3041
+    },
+    {
+      "text": "the",
+      "start": 33.331,
+      "end": 33.4385
+    },
+    {
+      "text": "other",
+      "start": 33.4654,
+      "end": 33.7208
+    },
+    {
+      "text": "two",
+      "start": 33.7477,
+      "end": 33.909
+    },
+    {
+      "text": "doors",
+      "start": 33.9358,
+      "end": 34.4331
+    },
+    {
+      "text": "When",
+      "start": 35.3875,
+      "end": 35.5353
+    },
+    {
+      "text": "the",
+      "start": 35.5622,
+      "end": 35.6563
+    },
+    {
+      "text": "host",
+      "start": 35.6832,
+      "end": 35.952
+    },
+    {
+      "text": "removes",
+      "start": 35.9789,
+      "end": 36.3552
+    },
+    {
+      "text": "the",
+      "start": 36.3821,
+      "end": 36.4896
+    },
+    {
+      "text": "goat",
+      "start": 36.5165,
+      "end": 36.7315
+    },
+    {
+      "text": "door",
+      "start": 36.7584,
+      "end": 37.081
+    },
+    {
+      "text": "that",
+      "start": 37.3095,
+      "end": 37.4573
+    },
+    {
+      "text": "entire",
+      "start": 37.4842,
+      "end": 37.9547
+    },
+    {
+      "text": "two-thirds",
+      "start": 37.9815,
+      "end": 38.4654
+    },
+    {
+      "text": "collapses",
+      "start": 38.4789,
+      "end": 39.0837
+    },
+    {
+      "text": "onto",
+      "start": 39.1106,
+      "end": 39.3256
+    },
+    {
+      "text": "the",
+      "start": 39.3525,
+      "end": 39.4735
+    },
+    {
+      "text": "only",
+      "start": 39.5004,
+      "end": 39.823
+    },
+    {
+      "text": "remaining",
+      "start": 39.8498,
+      "end": 40.3068
+    },
+    {
+      "text": "door",
+      "start": 40.3337,
+      "end": 40.7504
+    },
+    {
+      "text": "Switching",
+      "start": 41.7047,
+      "end": 42.2557
+    },
+    {
+      "text": "gives",
+      "start": 42.2826,
+      "end": 42.4977
+    },
+    {
+      "text": "you",
+      "start": 42.5245,
+      "end": 42.6455
+    },
+    {
+      "text": "two",
+      "start": 42.6724,
+      "end": 42.8875
+    },
+    {
+      "text": "chances",
+      "start": 42.9143,
+      "end": 43.3982
+    },
+    {
+      "text": "out",
+      "start": 43.4251,
+      "end": 43.5595
+    },
+    {
+      "text": "of",
+      "start": 43.573,
+      "end": 43.667
+    },
+    {
+      "text": "three",
+      "start": 43.6939,
+      "end": 44.1778
+    },
+    {
+      "text": "Staying",
+      "start": 45.1321,
+      "end": 45.6832
+    },
+    {
+      "text": "gives",
+      "start": 45.71,
+      "end": 45.9654
+    },
+    {
+      "text": "you",
+      "start": 45.9923,
+      "end": 46.1132
+    },
+    {
+      "text": "one",
+      "start": 46.1402,
+      "end": 46.5165
+    },
+    {
+      "text": "So",
+      "start": 47.7437,
+      "end": 48.0663
+    },
+    {
+      "text": "always",
+      "start": 48.0798,
+      "end": 48.5637
+    },
+    {
+      "text": "switch",
+      "start": 48.5771,
+      "end": 49.061
+    },
+    {
+      "text": "And",
+      "start": 50.019,
+      "end": 50.2207
+    },
+    {
+      "text": "if",
+      "start": 50.2475,
+      "end": 50.382
+    },
+    {
+      "text": "anyone",
+      "start": 50.4088,
+      "end": 50.7852
+    },
+    {
+      "text": "argues",
+      "start": 50.812,
+      "end": 51.2825
+    },
+    {
+      "text": "remember",
+      "start": 51.4706,
+      "end": 51.9679
+    },
+    {
+      "text": "probability",
+      "start": 52.2099,
+      "end": 52.9491
+    },
+    {
+      "text": "doesn't",
+      "start": 52.976,
+      "end": 53.3121
+    },
+    {
+      "text": "care",
+      "start": 53.3389,
+      "end": 53.5943
+    },
+    {
+      "text": "what",
+      "start": 53.6212,
+      "end": 53.7825
+    },
+    {
+      "text": "feels",
+      "start": 53.8094,
+      "end": 54.132
+    },
+    {
+      "text": "fair",
+      "start": 54.1588,
+      "end": 54.5755
+    }
+  ],
+  "total_audio": 55.696,
+  "speech_end": 54.5755
+}

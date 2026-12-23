@@ -1,0 +1,1445 @@
+{
+  "title": "The Lighthouse Keeper Who Saved Three Ships Without a Lamp",
+  "provider": "edge-tts",
+  "voice": "en-GB-SoniaNeural",
+  "rate": "-5%",
+  "pitch": "+0Hz",
+  "duration": 60.0,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "In the winter of eighteen ninety-three, a storm swallowed the coast, and the lighthouse lamp on Gull Point went dark.",
+      "file": "audio/scene1_hook.wav",
+      "start": 0.0,
+      "audio_dur": 8.04,
+      "speech_end": 7.1289,
+      "words": [
+        {
+          "text": "In",
+          "start": 0.1026,
+          "end": 0.2605
+        },
+        {
+          "text": "the",
+          "start": 0.2737,
+          "end": 0.3658
+        },
+        {
+          "text": "winter",
+          "start": 0.379,
+          "end": 0.7605
+        },
+        {
+          "text": "of",
+          "start": 0.7737,
+          "end": 0.8921
+        },
+        {
+          "text": "eighteen",
+          "start": 0.9052,
+          "end": 1.2737
+        },
+        {
+          "text": "ninety-three",
+          "start": 1.2868,
+          "end": 1.9974
+        },
+        {
+          "text": "a",
+          "start": 2.3,
+          "end": 2.3526
+        },
+        {
+          "text": "storm",
+          "start": 2.3658,
+          "end": 2.7474
+        },
+        {
+          "text": "swallowed",
+          "start": 2.7605,
+          "end": 3.2869
+        },
+        {
+          "text": "the",
+          "start": 3.3,
+          "end": 3.3921
+        },
+        {
+          "text": "coast",
+          "start": 3.4053,
+          "end": 3.9316
+        },
+        {
+          "text": "and",
+          "start": 4.2342,
+          "end": 4.3526
+        },
+        {
+          "text": "the",
+          "start": 4.3658,
+          "end": 4.471
+        },
+        {
+          "text": "lighthouse",
+          "start": 4.4842,
+          "end": 5.0895
+        },
+        {
+          "text": "lamp",
+          "start": 5.1026,
+          "end": 5.4316
+        },
+        {
+          "text": "on",
+          "start": 5.4447,
+          "end": 5.6158
+        },
+        {
+          "text": "Gull",
+          "start": 5.629,
+          "end": 5.9184
+        },
+        {
+          "text": "Point",
+          "start": 5.9316,
+          "end": 6.3395
+        },
+        {
+          "text": "went",
+          "start": 6.3526,
+          "end": 6.6421
+        },
+        {
+          "text": "dark",
+          "start": 6.6552,
+          "end": 7.1289
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "text": "The keeper was a quiet man named Elias. The lens had cracked the night before, and the supply boat could not reach the island in the gale. Three ships were still at sea, heading straight for the rocks.",
+      "file": "audio/scene2_body.wav",
+      "start": 8.2,
+      "audio_dur": 14.688,
+      "speech_end": 21.9763,
+      "words": [
+        {
+          "text": "The",
+          "start": 8.3026,
+          "end": 8.4474
+        },
+        {
+          "text": "keeper",
+          "start": 8.4605,
+          "end": 8.8553
+        },
+        {
+          "text": "was",
+          "start": 8.8684,
+          "end": 9.0263
+        },
+        {
+          "text": "a",
+          "start": 9.0395,
+          "end": 9.1052
+        },
+        {
+          "text": "quiet",
+          "start": 9.1184,
+          "end": 9.6316
+        },
+        {
+          "text": "man",
+          "start": 9.6447,
+          "end": 9.9211
+        },
+        {
+          "text": "named",
+          "start": 9.9342,
+          "end": 10.2632
+        },
+        {
+          "text": "Elias",
+          "start": 10.2763,
+          "end": 10.9605
+        },
+        {
+          "text": "The",
+          "start": 11.8842,
+          "end": 12.029
+        },
+        {
+          "text": "lens",
+          "start": 12.0421,
+          "end": 12.3842
+        },
+        {
+          "text": "had",
+          "start": 12.3974,
+          "end": 12.5552
+        },
+        {
+          "text": "cracked",
+          "start": 12.5684,
+          "end": 12.9237
+        },
+        {
+          "text": "the",
+          "start": 12.9368,
+          "end": 13.029
+        },
+        {
+          "text": "night",
+          "start": 13.0421,
+          "end": 13.3185
+        },
+        {
+          "text": "before",
+          "start": 13.3316,
+          "end": 13.8447
+        },
+        {
+          "text": "and",
+          "start": 14.1605,
+          "end": 14.2921
+        },
+        {
+          "text": "the",
+          "start": 14.3052,
+          "end": 14.3974
+        },
+        {
+          "text": "supply",
+          "start": 14.4105,
+          "end": 14.8579
+        },
+        {
+          "text": "boat",
+          "start": 14.871,
+          "end": 15.1737
+        },
+        {
+          "text": "could",
+          "start": 15.1868,
+          "end": 15.4105
+        },
+        {
+          "text": "not",
+          "start": 15.4237,
+          "end": 15.7131
+        },
+        {
+          "text": "reach",
+          "start": 15.7263,
+          "end": 16.0027
+        },
+        {
+          "text": "the",
+          "start": 16.0158,
+          "end": 16.1474
+        },
+        {
+          "text": "island",
+          "start": 16.1605,
+          "end": 16.5816
+        },
+        {
+          "text": "in",
+          "start": 16.5948,
+          "end": 16.7
+        },
+        {
+          "text": "the",
+          "start": 16.7132,
+          "end": 16.7921
+        },
+        {
+          "text": "gale",
+          "start": 16.8052,
+          "end": 17.3316
+        },
+        {
+          "text": "Three",
+          "start": 18.2526,
+          "end": 18.6605
+        },
+        {
+          "text": "ships",
+          "start": 18.6737,
+          "end": 19.0026
+        },
+        {
+          "text": "were",
+          "start": 19.0158,
+          "end": 19.121
+        },
+        {
+          "text": "still",
+          "start": 19.1342,
+          "end": 19.5158
+        },
+        {
+          "text": "at",
+          "start": 19.529,
+          "end": 19.6342
+        },
+        {
+          "text": "sea",
+          "start": 19.6474,
+          "end": 20.0552
+        },
+        {
+          "text": "heading",
+          "start": 20.371,
+          "end": 20.6605
+        },
+        {
+          "text": "straight",
+          "start": 20.6737,
+          "end": 21.121
+        },
+        {
+          "text": "for",
+          "start": 21.1342,
+          "end": 21.2263
+        },
+        {
+          "text": "the",
+          "start": 21.2395,
+          "end": 21.3579
+        },
+        {
+          "text": "rocks",
+          "start": 21.371,
+          "end": 21.9763
+        }
+      ]
+    },
+    {
+      "id": "body2",
+      "text": "So he climbed to the gallery with a bucket of tar, a pile of driftwood, and a box of matches. He built a fire on the stone ledge and kept it alive until dawn, four hours in the wind.",
+      "file": "audio/scene3_body2.wav",
+      "start": 23.048,
+      "audio_dur": 12.888,
+      "speech_end": 35.0085,
+      "words": [
+        {
+          "text": "So",
+          "start": 23.1506,
+          "end": 23.427
+        },
+        {
+          "text": "he",
+          "start": 23.4401,
+          "end": 23.5849
+        },
+        {
+          "text": "climbed",
+          "start": 23.598,
+          "end": 24.0585
+        },
+        {
+          "text": "to",
+          "start": 24.0717,
+          "end": 24.1638
+        },
+        {
+          "text": "the",
+          "start": 24.177,
+          "end": 24.2954
+        },
+        {
+          "text": "gallery",
+          "start": 24.3085,
+          "end": 24.7427
+        },
+        {
+          "text": "with",
+          "start": 24.7559,
+          "end": 24.9138
+        },
+        {
+          "text": "a",
+          "start": 24.927,
+          "end": 24.9927
+        },
+        {
+          "text": "bucket",
+          "start": 25.0059,
+          "end": 25.3743
+        },
+        {
+          "text": "of",
+          "start": 25.3875,
+          "end": 25.5059
+        },
+        {
+          "text": "tar",
+          "start": 25.519,
+          "end": 25.8875
+        },
+        {
+          "text": "a",
+          "start": 26.1506,
+          "end": 26.2164
+        },
+        {
+          "text": "pile",
+          "start": 26.2296,
+          "end": 26.598
+        },
+        {
+          "text": "of",
+          "start": 26.6112,
+          "end": 26.7296
+        },
+        {
+          "text": "driftwood",
+          "start": 26.7427,
+          "end": 27.3612
+        },
+        {
+          "text": "and",
+          "start": 27.5717,
+          "end": 27.7164
+        },
+        {
+          "text": "a",
+          "start": 27.7296,
+          "end": 27.8085
+        },
+        {
+          "text": "box",
+          "start": 27.8217,
+          "end": 28.1506
+        },
+        {
+          "text": "of",
+          "start": 28.1638,
+          "end": 28.2822
+        },
+        {
+          "text": "matches",
+          "start": 28.2954,
+          "end": 28.9927
+        },
+        {
+          "text": "He",
+          "start": 29.9164,
+          "end": 30.0875
+        },
+        {
+          "text": "built",
+          "start": 30.1006,
+          "end": 30.3506
+        },
+        {
+          "text": "a",
+          "start": 30.3638,
+          "end": 30.4427
+        },
+        {
+          "text": "fire",
+          "start": 30.4559,
+          "end": 30.8243
+        },
+        {
+          "text": "on",
+          "start": 30.8375,
+          "end": 30.9822
+        },
+        {
+          "text": "the",
+          "start": 30.9954,
+          "end": 31.0875
+        },
+        {
+          "text": "stone",
+          "start": 31.1006,
+          "end": 31.4559
+        },
+        {
+          "text": "ledge",
+          "start": 31.469,
+          "end": 31.7717
+        },
+        {
+          "text": "and",
+          "start": 31.7848,
+          "end": 31.8901
+        },
+        {
+          "text": "kept",
+          "start": 31.9032,
+          "end": 32.1927
+        },
+        {
+          "text": "it",
+          "start": 32.2059,
+          "end": 32.3375
+        },
+        {
+          "text": "alive",
+          "start": 32.3506,
+          "end": 32.7322
+        },
+        {
+          "text": "until",
+          "start": 32.7454,
+          "end": 33.0743
+        },
+        {
+          "text": "dawn",
+          "start": 33.0875,
+          "end": 33.4953
+        },
+        {
+          "text": "four",
+          "start": 33.7059,
+          "end": 33.9164
+        },
+        {
+          "text": "hours",
+          "start": 33.9296,
+          "end": 34.2848
+        },
+        {
+          "text": "in",
+          "start": 34.298,
+          "end": 34.4164
+        },
+        {
+          "text": "the",
+          "start": 34.4296,
+          "end": 34.5085
+        },
+        {
+          "text": "wind",
+          "start": 34.5217,
+          "end": 35.0085
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "text": "All three ships passed safely. He never asked for a medal. He simply said: the light is supposed to be there. The next spring, the village rebuilt the lens. He climbed the tower every night. And the light is still burning today.",
+      "file": "audio/scene4_finish.wav",
+      "start": 36.096,
+      "audio_dur": 19.272,
+      "speech_end": 54.4513,
+      "words": [
+        {
+          "text": "All",
+          "start": 36.1986,
+          "end": 36.4881
+        },
+        {
+          "text": "three",
+          "start": 36.5012,
+          "end": 36.817
+        },
+        {
+          "text": "ships",
+          "start": 36.8302,
+          "end": 37.1592
+        },
+        {
+          "text": "passed",
+          "start": 37.1723,
+          "end": 37.6065
+        },
+        {
+          "text": "safely",
+          "start": 37.6197,
+          "end": 38.1986
+        },
+        {
+          "text": "He",
+          "start": 39.1092,
+          "end": 39.2802
+        },
+        {
+          "text": "never",
+          "start": 39.2934,
+          "end": 39.6223
+        },
+        {
+          "text": "asked",
+          "start": 39.6355,
+          "end": 40.0828
+        },
+        {
+          "text": "for",
+          "start": 40.096,
+          "end": 40.2276
+        },
+        {
+          "text": "a",
+          "start": 40.2408,
+          "end": 40.3065
+        },
+        {
+          "text": "medal",
+          "start": 40.3197,
+          "end": 40.8065
+        },
+        {
+          "text": "He",
+          "start": 41.7144,
+          "end": 41.8592
+        },
+        {
+          "text": "simply",
+          "start": 41.8723,
+          "end": 42.3197
+        },
+        {
+          "text": "said",
+          "start": 42.3328,
+          "end": 42.6486
+        },
+        {
+          "text": "the",
+          "start": 42.925,
+          "end": 43.0302
+        },
+        {
+          "text": "light",
+          "start": 43.0434,
+          "end": 43.3723
+        },
+        {
+          "text": "is",
+          "start": 43.3855,
+          "end": 43.5039
+        },
+        {
+          "text": "supposed",
+          "start": 43.517,
+          "end": 44.017
+        },
+        {
+          "text": "to",
+          "start": 44.0302,
+          "end": 44.1092
+        },
+        {
+          "text": "be",
+          "start": 44.1223,
+          "end": 44.2671
+        },
+        {
+          "text": "there",
+          "start": 44.2802,
+          "end": 44.6618
+        },
+        {
+          "text": "The",
+          "start": 45.5697,
+          "end": 45.7012
+        },
+        {
+          "text": "next",
+          "start": 45.7144,
+          "end": 46.0434
+        },
+        {
+          "text": "spring",
+          "start": 46.0565,
+          "end": 46.4907
+        },
+        {
+          "text": "the",
+          "start": 46.7012,
+          "end": 46.8197
+        },
+        {
+          "text": "village",
+          "start": 46.8328,
+          "end": 47.2407
+        },
+        {
+          "text": "rebuilt",
+          "start": 47.2539,
+          "end": 47.7933
+        },
+        {
+          "text": "the",
+          "start": 47.8065,
+          "end": 47.9118
+        },
+        {
+          "text": "lens",
+          "start": 47.925,
+          "end": 48.5171
+        },
+        {
+          "text": "He",
+          "start": 49.4381,
+          "end": 49.6092
+        },
+        {
+          "text": "climbed",
+          "start": 49.6223,
+          "end": 50.0434
+        },
+        {
+          "text": "the",
+          "start": 50.0565,
+          "end": 50.1487
+        },
+        {
+          "text": "tower",
+          "start": 50.1618,
+          "end": 50.517
+        },
+        {
+          "text": "every",
+          "start": 50.5302,
+          "end": 50.8328
+        },
+        {
+          "text": "night",
+          "start": 50.846,
+          "end": 51.3723
+        },
+        {
+          "text": "And",
+          "start": 52.2802,
+          "end": 52.4512
+        },
+        {
+          "text": "the",
+          "start": 52.4644,
+          "end": 52.5697
+        },
+        {
+          "text": "light",
+          "start": 52.5828,
+          "end": 52.925
+        },
+        {
+          "text": "is",
+          "start": 52.9381,
+          "end": 53.0565
+        },
+        {
+          "text": "still",
+          "start": 53.0697,
+          "end": 53.4249
+        },
+        {
+          "text": "burning",
+          "start": 53.4381,
+          "end": 53.8592
+        },
+        {
+          "text": "today",
+          "start": 53.8723,
+          "end": 54.4513
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "In",
+      "start": 0.1026,
+      "end": 0.2605
+    },
+    {
+      "text": "the",
+      "start": 0.2737,
+      "end": 0.3658
+    },
+    {
+      "text": "winter",
+      "start": 0.379,
+      "end": 0.7605
+    },
+    {
+      "text": "of",
+      "start": 0.7737,
+      "end": 0.8921
+    },
+    {
+      "text": "eighteen",
+      "start": 0.9052,
+      "end": 1.2737
+    },
+    {
+      "text": "ninety-three",
+      "start": 1.2868,
+      "end": 1.9974
+    },
+    {
+      "text": "a",
+      "start": 2.3,
+      "end": 2.3526
+    },
+    {
+      "text": "storm",
+      "start": 2.3658,
+      "end": 2.7474
+    },
+    {
+      "text": "swallowed",
+      "start": 2.7605,
+      "end": 3.2869
+    },
+    {
+      "text": "the",
+      "start": 3.3,
+      "end": 3.3921
+    },
+    {
+      "text": "coast",
+      "start": 3.4053,
+      "end": 3.9316
+    },
+    {
+      "text": "and",
+      "start": 4.2342,
+      "end": 4.3526
+    },
+    {
+      "text": "the",
+      "start": 4.3658,
+      "end": 4.471
+    },
+    {
+      "text": "lighthouse",
+      "start": 4.4842,
+      "end": 5.0895
+    },
+    {
+      "text": "lamp",
+      "start": 5.1026,
+      "end": 5.4316
+    },
+    {
+      "text": "on",
+      "start": 5.4447,
+      "end": 5.6158
+    },
+    {
+      "text": "Gull",
+      "start": 5.629,
+      "end": 5.9184
+    },
+    {
+      "text": "Point",
+      "start": 5.9316,
+      "end": 6.3395
+    },
+    {
+      "text": "went",
+      "start": 6.3526,
+      "end": 6.6421
+    },
+    {
+      "text": "dark",
+      "start": 6.6552,
+      "end": 7.1289
+    },
+    {
+      "text": "The",
+      "start": 8.3026,
+      "end": 8.4474
+    },
+    {
+      "text": "keeper",
+      "start": 8.4605,
+      "end": 8.8553
+    },
+    {
+      "text": "was",
+      "start": 8.8684,
+      "end": 9.0263
+    },
+    {
+      "text": "a",
+      "start": 9.0395,
+      "end": 9.1052
+    },
+    {
+      "text": "quiet",
+      "start": 9.1184,
+      "end": 9.6316
+    },
+    {
+      "text": "man",
+      "start": 9.6447,
+      "end": 9.9211
+    },
+    {
+      "text": "named",
+      "start": 9.9342,
+      "end": 10.2632
+    },
+    {
+      "text": "Elias",
+      "start": 10.2763,
+      "end": 10.9605
+    },
+    {
+      "text": "The",
+      "start": 11.8842,
+      "end": 12.029
+    },
+    {
+      "text": "lens",
+      "start": 12.0421,
+      "end": 12.3842
+    },
+    {
+      "text": "had",
+      "start": 12.3974,
+      "end": 12.5552
+    },
+    {
+      "text": "cracked",
+      "start": 12.5684,
+      "end": 12.9237
+    },
+    {
+      "text": "the",
+      "start": 12.9368,
+      "end": 13.029
+    },
+    {
+      "text": "night",
+      "start": 13.0421,
+      "end": 13.3185
+    },
+    {
+      "text": "before",
+      "start": 13.3316,
+      "end": 13.8447
+    },
+    {
+      "text": "and",
+      "start": 14.1605,
+      "end": 14.2921
+    },
+    {
+      "text": "the",
+      "start": 14.3052,
+      "end": 14.3974
+    },
+    {
+      "text": "supply",
+      "start": 14.4105,
+      "end": 14.8579
+    },
+    {
+      "text": "boat",
+      "start": 14.871,
+      "end": 15.1737
+    },
+    {
+      "text": "could",
+      "start": 15.1868,
+      "end": 15.4105
+    },
+    {
+      "text": "not",
+      "start": 15.4237,
+      "end": 15.7131
+    },
+    {
+      "text": "reach",
+      "start": 15.7263,
+      "end": 16.0027
+    },
+    {
+      "text": "the",
+      "start": 16.0158,
+      "end": 16.1474
+    },
+    {
+      "text": "island",
+      "start": 16.1605,
+      "end": 16.5816
+    },
+    {
+      "text": "in",
+      "start": 16.5948,
+      "end": 16.7
+    },
+    {
+      "text": "the",
+      "start": 16.7132,
+      "end": 16.7921
+    },
+    {
+      "text": "gale",
+      "start": 16.8052,
+      "end": 17.3316
+    },
+    {
+      "text": "Three",
+      "start": 18.2526,
+      "end": 18.6605
+    },
+    {
+      "text": "ships",
+      "start": 18.6737,
+      "end": 19.0026
+    },
+    {
+      "text": "were",
+      "start": 19.0158,
+      "end": 19.121
+    },
+    {
+      "text": "still",
+      "start": 19.1342,
+      "end": 19.5158
+    },
+    {
+      "text": "at",
+      "start": 19.529,
+      "end": 19.6342
+    },
+    {
+      "text": "sea",
+      "start": 19.6474,
+      "end": 20.0552
+    },
+    {
+      "text": "heading",
+      "start": 20.371,
+      "end": 20.6605
+    },
+    {
+      "text": "straight",
+      "start": 20.6737,
+      "end": 21.121
+    },
+    {
+      "text": "for",
+      "start": 21.1342,
+      "end": 21.2263
+    },
+    {
+      "text": "the",
+      "start": 21.2395,
+      "end": 21.3579
+    },
+    {
+      "text": "rocks",
+      "start": 21.371,
+      "end": 21.9763
+    },
+    {
+      "text": "So",
+      "start": 23.1506,
+      "end": 23.427
+    },
+    {
+      "text": "he",
+      "start": 23.4401,
+      "end": 23.5849
+    },
+    {
+      "text": "climbed",
+      "start": 23.598,
+      "end": 24.0585
+    },
+    {
+      "text": "to",
+      "start": 24.0717,
+      "end": 24.1638
+    },
+    {
+      "text": "the",
+      "start": 24.177,
+      "end": 24.2954
+    },
+    {
+      "text": "gallery",
+      "start": 24.3085,
+      "end": 24.7427
+    },
+    {
+      "text": "with",
+      "start": 24.7559,
+      "end": 24.9138
+    },
+    {
+      "text": "a",
+      "start": 24.927,
+      "end": 24.9927
+    },
+    {
+      "text": "bucket",
+      "start": 25.0059,
+      "end": 25.3743
+    },
+    {
+      "text": "of",
+      "start": 25.3875,
+      "end": 25.5059
+    },
+    {
+      "text": "tar",
+      "start": 25.519,
+      "end": 25.8875
+    },
+    {
+      "text": "a",
+      "start": 26.1506,
+      "end": 26.2164
+    },
+    {
+      "text": "pile",
+      "start": 26.2296,
+      "end": 26.598
+    },
+    {
+      "text": "of",
+      "start": 26.6112,
+      "end": 26.7296
+    },
+    {
+      "text": "driftwood",
+      "start": 26.7427,
+      "end": 27.3612
+    },
+    {
+      "text": "and",
+      "start": 27.5717,
+      "end": 27.7164
+    },
+    {
+      "text": "a",
+      "start": 27.7296,
+      "end": 27.8085
+    },
+    {
+      "text": "box",
+      "start": 27.8217,
+      "end": 28.1506
+    },
+    {
+      "text": "of",
+      "start": 28.1638,
+      "end": 28.2822
+    },
+    {
+      "text": "matches",
+      "start": 28.2954,
+      "end": 28.9927
+    },
+    {
+      "text": "He",
+      "start": 29.9164,
+      "end": 30.0875
+    },
+    {
+      "text": "built",
+      "start": 30.1006,
+      "end": 30.3506
+    },
+    {
+      "text": "a",
+      "start": 30.3638,
+      "end": 30.4427
+    },
+    {
+      "text": "fire",
+      "start": 30.4559,
+      "end": 30.8243
+    },
+    {
+      "text": "on",
+      "start": 30.8375,
+      "end": 30.9822
+    },
+    {
+      "text": "the",
+      "start": 30.9954,
+      "end": 31.0875
+    },
+    {
+      "text": "stone",
+      "start": 31.1006,
+      "end": 31.4559
+    },
+    {
+      "text": "ledge",
+      "start": 31.469,
+      "end": 31.7717
+    },
+    {
+      "text": "and",
+      "start": 31.7848,
+      "end": 31.8901
+    },
+    {
+      "text": "kept",
+      "start": 31.9032,
+      "end": 32.1927
+    },
+    {
+      "text": "it",
+      "start": 32.2059,
+      "end": 32.3375
+    },
+    {
+      "text": "alive",
+      "start": 32.3506,
+      "end": 32.7322
+    },
+    {
+      "text": "until",
+      "start": 32.7454,
+      "end": 33.0743
+    },
+    {
+      "text": "dawn",
+      "start": 33.0875,
+      "end": 33.4953
+    },
+    {
+      "text": "four",
+      "start": 33.7059,
+      "end": 33.9164
+    },
+    {
+      "text": "hours",
+      "start": 33.9296,
+      "end": 34.2848
+    },
+    {
+      "text": "in",
+      "start": 34.298,
+      "end": 34.4164
+    },
+    {
+      "text": "the",
+      "start": 34.4296,
+      "end": 34.5085
+    },
+    {
+      "text": "wind",
+      "start": 34.5217,
+      "end": 35.0085
+    },
+    {
+      "text": "All",
+      "start": 36.1986,
+      "end": 36.4881
+    },
+    {
+      "text": "three",
+      "start": 36.5012,
+      "end": 36.817
+    },
+    {
+      "text": "ships",
+      "start": 36.8302,
+      "end": 37.1592
+    },
+    {
+      "text": "passed",
+      "start": 37.1723,
+      "end": 37.6065
+    },
+    {
+      "text": "safely",
+      "start": 37.6197,
+      "end": 38.1986
+    },
+    {
+      "text": "He",
+      "start": 39.1092,
+      "end": 39.2802
+    },
+    {
+      "text": "never",
+      "start": 39.2934,
+      "end": 39.6223
+    },
+    {
+      "text": "asked",
+      "start": 39.6355,
+      "end": 40.0828
+    },
+    {
+      "text": "for",
+      "start": 40.096,
+      "end": 40.2276
+    },
+    {
+      "text": "a",
+      "start": 40.2408,
+      "end": 40.3065
+    },
+    {
+      "text": "medal",
+      "start": 40.3197,
+      "end": 40.8065
+    },
+    {
+      "text": "He",
+      "start": 41.7144,
+      "end": 41.8592
+    },
+    {
+      "text": "simply",
+      "start": 41.8723,
+      "end": 42.3197
+    },
+    {
+      "text": "said",
+      "start": 42.3328,
+      "end": 42.6486
+    },
+    {
+      "text": "the",
+      "start": 42.925,
+      "end": 43.0302
+    },
+    {
+      "text": "light",
+      "start": 43.0434,
+      "end": 43.3723
+    },
+    {
+      "text": "is",
+      "start": 43.3855,
+      "end": 43.5039
+    },
+    {
+      "text": "supposed",
+      "start": 43.517,
+      "end": 44.017
+    },
+    {
+      "text": "to",
+      "start": 44.0302,
+      "end": 44.1092
+    },
+    {
+      "text": "be",
+      "start": 44.1223,
+      "end": 44.2671
+    },
+    {
+      "text": "there",
+      "start": 44.2802,
+      "end": 44.6618
+    },
+    {
+      "text": "The",
+      "start": 45.5697,
+      "end": 45.7012
+    },
+    {
+      "text": "next",
+      "start": 45.7144,
+      "end": 46.0434
+    },
+    {
+      "text": "spring",
+      "start": 46.0565,
+      "end": 46.4907
+    },
+    {
+      "text": "the",
+      "start": 46.7012,
+      "end": 46.8197
+    },
+    {
+      "text": "village",
+      "start": 46.8328,
+      "end": 47.2407
+    },
+    {
+      "text": "rebuilt",
+      "start": 47.2539,
+      "end": 47.7933
+    },
+    {
+      "text": "the",
+      "start": 47.8065,
+      "end": 47.9118
+    },
+    {
+      "text": "lens",
+      "start": 47.925,
+      "end": 48.5171
+    },
+    {
+      "text": "He",
+      "start": 49.4381,
+      "end": 49.6092
+    },
+    {
+      "text": "climbed",
+      "start": 49.6223,
+      "end": 50.0434
+    },
+    {
+      "text": "the",
+      "start": 50.0565,
+      "end": 50.1487
+    },
+    {
+      "text": "tower",
+      "start": 50.1618,
+      "end": 50.517
+    },
+    {
+      "text": "every",
+      "start": 50.5302,
+      "end": 50.8328
+    },
+    {
+      "text": "night",
+      "start": 50.846,
+      "end": 51.3723
+    },
+    {
+      "text": "And",
+      "start": 52.2802,
+      "end": 52.4512
+    },
+    {
+      "text": "the",
+      "start": 52.4644,
+      "end": 52.5697
+    },
+    {
+      "text": "light",
+      "start": 52.5828,
+      "end": 52.925
+    },
+    {
+      "text": "is",
+      "start": 52.9381,
+      "end": 53.0565
+    },
+    {
+      "text": "still",
+      "start": 53.0697,
+      "end": 53.4249
+    },
+    {
+      "text": "burning",
+      "start": 53.4381,
+      "end": 53.8592
+    },
+    {
+      "text": "today",
+      "start": 53.8723,
+      "end": 54.4513
+    }
+  ],
+  "total_audio": 55.528,
+  "speech_end": 54.4513
+}

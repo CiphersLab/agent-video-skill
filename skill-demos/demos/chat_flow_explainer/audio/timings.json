@@ -1,0 +1,1475 @@
+{
+  "title": "How Dental Clinics Book Patients on WhatsApp with an AI Agent \ud83e\uddb7\ud83e\udd16",
+  "provider": "edge-tts",
+  "voice": "en-US-AndrewNeural",
+  "rate": "-7%",
+  "pitch": "+0Hz",
+  "duration": 60.0,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Every clinic has the same problem: a patient messages at nine p.m. Nobody answers until morning. By then, they've booked somewhere else.",
+      "file": "audio/scene1_hook.wav",
+      "start": 0.0,
+      "audio_dur": 8.808,
+      "speech_end": 8.3967,
+      "words": [
+        {
+          "text": "Every",
+          "start": 0.1,
+          "end": 0.4629
+        },
+        {
+          "text": "clinic",
+          "start": 0.4763,
+          "end": 0.8661
+        },
+        {
+          "text": "has",
+          "start": 0.8796,
+          "end": 1.0409
+        },
+        {
+          "text": "the",
+          "start": 1.0543,
+          "end": 1.1484
+        },
+        {
+          "text": "same",
+          "start": 1.1618,
+          "end": 1.4844
+        },
+        {
+          "text": "problem",
+          "start": 1.4978,
+          "end": 1.928
+        },
+        {
+          "text": "a",
+          "start": 2.2505,
+          "end": 2.3043
+        },
+        {
+          "text": "patient",
+          "start": 2.3178,
+          "end": 2.7748
+        },
+        {
+          "text": "messages",
+          "start": 2.7882,
+          "end": 3.2586
+        },
+        {
+          "text": "at",
+          "start": 3.272,
+          "end": 3.3661
+        },
+        {
+          "text": "nine",
+          "start": 3.3796,
+          "end": 3.6618
+        },
+        {
+          "text": "p.m.",
+          "start": 3.6753,
+          "end": 4.1591
+        },
+        {
+          "text": "Nobody",
+          "start": 4.5527,
+          "end": 5.05
+        },
+        {
+          "text": "answers",
+          "start": 5.0635,
+          "end": 5.507
+        },
+        {
+          "text": "until",
+          "start": 5.5204,
+          "end": 5.8161
+        },
+        {
+          "text": "morning",
+          "start": 5.8296,
+          "end": 6.2194
+        },
+        {
+          "text": "By",
+          "start": 6.6091,
+          "end": 6.8242
+        },
+        {
+          "text": "then",
+          "start": 6.8376,
+          "end": 7.0661
+        },
+        {
+          "text": "they've",
+          "start": 7.335,
+          "end": 7.4962
+        },
+        {
+          "text": "booked",
+          "start": 7.5097,
+          "end": 7.7113
+        },
+        {
+          "text": "somewhere",
+          "start": 7.7248,
+          "end": 8.0339
+        },
+        {
+          "text": "else",
+          "start": 8.0473,
+          "end": 8.3967
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "text": "Now watch what happens with an AI agent on your clinic's chat. The patient says hello. Three buttons appear: book, prices, emergency. They tap book, and the agent shows every treatment, from checkups to implants.",
+      "file": "audio/scene2_body.wav",
+      "start": 8.968,
+      "audio_dur": 14.472,
+      "speech_end": 23.0368,
+      "words": [
+        {
+          "text": "Now",
+          "start": 9.068,
+          "end": 9.3637
+        },
+        {
+          "text": "watch",
+          "start": 9.3771,
+          "end": 9.5922
+        },
+        {
+          "text": "what",
+          "start": 9.6056,
+          "end": 9.7266
+        },
+        {
+          "text": "happens",
+          "start": 9.74,
+          "end": 10.1567
+        },
+        {
+          "text": "with",
+          "start": 10.1702,
+          "end": 10.3046
+        },
+        {
+          "text": "an",
+          "start": 10.318,
+          "end": 10.4255
+        },
+        {
+          "text": "AI",
+          "start": 10.439,
+          "end": 10.8287
+        },
+        {
+          "text": "agent",
+          "start": 10.8422,
+          "end": 11.2589
+        },
+        {
+          "text": "on",
+          "start": 11.2723,
+          "end": 11.3664
+        },
+        {
+          "text": "your",
+          "start": 11.3798,
+          "end": 11.4605
+        },
+        {
+          "text": "clinic's",
+          "start": 11.4739,
+          "end": 11.8502
+        },
+        {
+          "text": "chat",
+          "start": 11.8637,
+          "end": 12.1863
+        },
+        {
+          "text": "The",
+          "start": 12.5798,
+          "end": 12.7815
+        },
+        {
+          "text": "patient",
+          "start": 12.7949,
+          "end": 13.1981
+        },
+        {
+          "text": "says",
+          "start": 13.2115,
+          "end": 13.4535
+        },
+        {
+          "text": "hello",
+          "start": 13.4669,
+          "end": 13.8701
+        },
+        {
+          "text": "Three",
+          "start": 14.2599,
+          "end": 14.6094
+        },
+        {
+          "text": "buttons",
+          "start": 14.6228,
+          "end": 14.9857
+        },
+        {
+          "text": "appear",
+          "start": 14.9992,
+          "end": 15.4427
+        },
+        {
+          "text": "book",
+          "start": 15.8191,
+          "end": 16.1148
+        },
+        {
+          "text": "prices",
+          "start": 16.4508,
+          "end": 17.0691
+        },
+        {
+          "text": "emergency",
+          "start": 17.3245,
+          "end": 18.0234
+        },
+        {
+          "text": "They",
+          "start": 18.4132,
+          "end": 18.6282
+        },
+        {
+          "text": "tap",
+          "start": 18.6417,
+          "end": 18.9374
+        },
+        {
+          "text": "book",
+          "start": 18.9508,
+          "end": 19.2062
+        },
+        {
+          "text": "and",
+          "start": 19.5556,
+          "end": 19.6094
+        },
+        {
+          "text": "the",
+          "start": 19.6228,
+          "end": 19.7438
+        },
+        {
+          "text": "agent",
+          "start": 19.7707,
+          "end": 20.1739
+        },
+        {
+          "text": "shows",
+          "start": 20.1874,
+          "end": 20.5368
+        },
+        {
+          "text": "every",
+          "start": 20.5771,
+          "end": 20.8056
+        },
+        {
+          "text": "treatment",
+          "start": 20.8191,
+          "end": 21.3298
+        },
+        {
+          "text": "from",
+          "start": 21.5852,
+          "end": 21.733
+        },
+        {
+          "text": "checkups",
+          "start": 21.7465,
+          "end": 22.2169
+        },
+        {
+          "text": "to",
+          "start": 22.2304,
+          "end": 22.3245
+        },
+        {
+          "text": "implants",
+          "start": 22.3379,
+          "end": 23.0368
+        }
+      ]
+    },
+    {
+      "id": "body2",
+      "text": "They choose a cleaning. The AI asks one quick question, checks the live calendar, and offers the first available slots. They pick Tuesday at ten. It sends a deposit link right in the chat.",
+      "file": "audio/scene3_body2.wav",
+      "start": 23.6,
+      "audio_dur": 12.24,
+      "speech_end": 35.4511,
+      "words": [
+        {
+          "text": "They",
+          "start": 23.7,
+          "end": 23.9016
+        },
+        {
+          "text": "choose",
+          "start": 23.915,
+          "end": 24.1839
+        },
+        {
+          "text": "a",
+          "start": 24.1973,
+          "end": 24.2645
+        },
+        {
+          "text": "cleaning",
+          "start": 24.278,
+          "end": 24.7215
+        },
+        {
+          "text": "The",
+          "start": 25.115,
+          "end": 25.3301
+        },
+        {
+          "text": "AI",
+          "start": 25.3704,
+          "end": 25.7602
+        },
+        {
+          "text": "asks",
+          "start": 25.7737,
+          "end": 26.0828
+        },
+        {
+          "text": "one",
+          "start": 26.0962,
+          "end": 26.3113
+        },
+        {
+          "text": "quick",
+          "start": 26.3247,
+          "end": 26.5533
+        },
+        {
+          "text": "question",
+          "start": 26.5667,
+          "end": 27.064
+        },
+        {
+          "text": "checks",
+          "start": 27.4135,
+          "end": 27.6957
+        },
+        {
+          "text": "the",
+          "start": 27.7091,
+          "end": 27.8032
+        },
+        {
+          "text": "live",
+          "start": 27.8167,
+          "end": 28.0989
+        },
+        {
+          "text": "calendar",
+          "start": 28.1124,
+          "end": 28.6366
+        },
+        {
+          "text": "and",
+          "start": 28.9054,
+          "end": 29.0263
+        },
+        {
+          "text": "offers",
+          "start": 29.0398,
+          "end": 29.4565
+        },
+        {
+          "text": "the",
+          "start": 29.4699,
+          "end": 29.564
+        },
+        {
+          "text": "first",
+          "start": 29.5774,
+          "end": 30.021
+        },
+        {
+          "text": "available",
+          "start": 30.0344,
+          "end": 30.5183
+        },
+        {
+          "text": "slots",
+          "start": 30.5317,
+          "end": 31.0828
+        },
+        {
+          "text": "They",
+          "start": 31.4726,
+          "end": 31.6607
+        },
+        {
+          "text": "pick",
+          "start": 31.6742,
+          "end": 31.9027
+        },
+        {
+          "text": "Tuesday",
+          "start": 31.9161,
+          "end": 32.3328
+        },
+        {
+          "text": "at",
+          "start": 32.3462,
+          "end": 32.4538
+        },
+        {
+          "text": "ten",
+          "start": 32.4672,
+          "end": 32.8167
+        },
+        {
+          "text": "It",
+          "start": 33.2065,
+          "end": 33.3946
+        },
+        {
+          "text": "sends",
+          "start": 33.4081,
+          "end": 33.7038
+        },
+        {
+          "text": "a",
+          "start": 33.7172,
+          "end": 33.7844
+        },
+        {
+          "text": "deposit",
+          "start": 33.7978,
+          "end": 34.4027
+        },
+        {
+          "text": "link",
+          "start": 34.4161,
+          "end": 34.6177
+        },
+        {
+          "text": "right",
+          "start": 34.6312,
+          "end": 34.8597
+        },
+        {
+          "text": "in",
+          "start": 34.8731,
+          "end": 34.9537
+        },
+        {
+          "text": "the",
+          "start": 34.9672,
+          "end": 35.021
+        },
+        {
+          "text": "chat",
+          "start": 35.0344,
+          "end": 35.4511
+        }
+      ]
+    },
+    {
+      "id": "body3",
+      "text": "The deposit clears. The clinic calendar updates, the patient gets a reminder, and when they reply, the AI reschedules them in seconds. No phone tag. No missed messages.",
+      "file": "audio/scene4_body3.wav",
+      "start": 36.0,
+      "audio_dur": 11.952,
+      "speech_end": 47.542,
+      "words": [
+        {
+          "text": "The",
+          "start": 36.1,
+          "end": 36.2882
+        },
+        {
+          "text": "deposit",
+          "start": 36.3016,
+          "end": 36.8527
+        },
+        {
+          "text": "clears",
+          "start": 36.8661,
+          "end": 37.4306
+        },
+        {
+          "text": "The",
+          "start": 37.8242,
+          "end": 38.0124
+        },
+        {
+          "text": "clinic",
+          "start": 38.0258,
+          "end": 38.3349
+        },
+        {
+          "text": "calendar",
+          "start": 38.3484,
+          "end": 38.8188
+        },
+        {
+          "text": "updates",
+          "start": 38.8323,
+          "end": 39.343
+        },
+        {
+          "text": "the",
+          "start": 39.5715,
+          "end": 39.6656
+        },
+        {
+          "text": "patient",
+          "start": 39.679,
+          "end": 40.1629
+        },
+        {
+          "text": "gets",
+          "start": 40.1763,
+          "end": 40.3645
+        },
+        {
+          "text": "a",
+          "start": 40.378,
+          "end": 40.4317
+        },
+        {
+          "text": "reminder",
+          "start": 40.4452,
+          "end": 41.0097
+        },
+        {
+          "text": "and",
+          "start": 41.3188,
+          "end": 41.3995
+        },
+        {
+          "text": "when",
+          "start": 41.4129,
+          "end": 41.5473
+        },
+        {
+          "text": "they",
+          "start": 41.5607,
+          "end": 41.6683
+        },
+        {
+          "text": "reply",
+          "start": 41.6817,
+          "end": 42.2865
+        },
+        {
+          "text": "the",
+          "start": 42.515,
+          "end": 42.636
+        },
+        {
+          "text": "AI",
+          "start": 42.7032,
+          "end": 43.0661
+        },
+        {
+          "text": "reschedules",
+          "start": 43.0796,
+          "end": 43.7785
+        },
+        {
+          "text": "them",
+          "start": 43.7919,
+          "end": 43.9129
+        },
+        {
+          "text": "in",
+          "start": 43.9263,
+          "end": 44.0204
+        },
+        {
+          "text": "seconds",
+          "start": 44.0339,
+          "end": 44.6387
+        },
+        {
+          "text": "No",
+          "start": 45.0285,
+          "end": 45.3108
+        },
+        {
+          "text": "phone",
+          "start": 45.3242,
+          "end": 45.6065
+        },
+        {
+          "text": "tag",
+          "start": 45.6199,
+          "end": 45.9693
+        },
+        {
+          "text": "No",
+          "start": 46.3591,
+          "end": 46.6414
+        },
+        {
+          "text": "missed",
+          "start": 46.6548,
+          "end": 46.9102
+        },
+        {
+          "text": "messages",
+          "start": 46.9237,
+          "end": 47.542
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "text": "That same chat can turn every missed message into a booked appointment. Comment READY and we'll set it up for your clinic.",
+      "file": "audio/scene5_finish.wav",
+      "start": 48.112,
+      "audio_dur": 6.72,
+      "speech_end": 54.4255,
+      "words": [
+        {
+          "text": "That",
+          "start": 48.212,
+          "end": 48.4539
+        },
+        {
+          "text": "same",
+          "start": 48.4674,
+          "end": 48.7228
+        },
+        {
+          "text": "chat",
+          "start": 48.7362,
+          "end": 49.0185
+        },
+        {
+          "text": "can",
+          "start": 49.0319,
+          "end": 49.1528
+        },
+        {
+          "text": "turn",
+          "start": 49.1663,
+          "end": 49.462
+        },
+        {
+          "text": "every",
+          "start": 49.5561,
+          "end": 49.798
+        },
+        {
+          "text": "missed",
+          "start": 49.8115,
+          "end": 50.0937
+        },
+        {
+          "text": "message",
+          "start": 50.1072,
+          "end": 50.5104
+        },
+        {
+          "text": "into",
+          "start": 50.5238,
+          "end": 50.7523
+        },
+        {
+          "text": "a",
+          "start": 50.7658,
+          "end": 50.833
+        },
+        {
+          "text": "booked",
+          "start": 50.8464,
+          "end": 51.0883
+        },
+        {
+          "text": "appointment",
+          "start": 51.1018,
+          "end": 51.6663
+        },
+        {
+          "text": "Comment",
+          "start": 52.0598,
+          "end": 52.5302
+        },
+        {
+          "text": "READY",
+          "start": 52.5437,
+          "end": 52.8932
+        },
+        {
+          "text": "and",
+          "start": 52.9873,
+          "end": 53.1082
+        },
+        {
+          "text": "we'll",
+          "start": 53.1217,
+          "end": 53.2426
+        },
+        {
+          "text": "set",
+          "start": 53.2561,
+          "end": 53.4711
+        },
+        {
+          "text": "it",
+          "start": 53.4846,
+          "end": 53.5921
+        },
+        {
+          "text": "up",
+          "start": 53.6055,
+          "end": 53.74
+        },
+        {
+          "text": "for",
+          "start": 53.7534,
+          "end": 53.8744
+        },
+        {
+          "text": "your",
+          "start": 53.8878,
+          "end": 53.9953
+        },
+        {
+          "text": "clinic",
+          "start": 54.0088,
+          "end": 54.4255
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Every",
+      "start": 0.1,
+      "end": 0.4629
+    },
+    {
+      "text": "clinic",
+      "start": 0.4763,
+      "end": 0.8661
+    },
+    {
+      "text": "has",
+      "start": 0.8796,
+      "end": 1.0409
+    },
+    {
+      "text": "the",
+      "start": 1.0543,
+      "end": 1.1484
+    },
+    {
+      "text": "same",
+      "start": 1.1618,
+      "end": 1.4844
+    },
+    {
+      "text": "problem",
+      "start": 1.4978,
+      "end": 1.928
+    },
+    {
+      "text": "a",
+      "start": 2.2505,
+      "end": 2.3043
+    },
+    {
+      "text": "patient",
+      "start": 2.3178,
+      "end": 2.7748
+    },
+    {
+      "text": "messages",
+      "start": 2.7882,
+      "end": 3.2586
+    },
+    {
+      "text": "at",
+      "start": 3.272,
+      "end": 3.3661
+    },
+    {
+      "text": "nine",
+      "start": 3.3796,
+      "end": 3.6618
+    },
+    {
+      "text": "p.m.",
+      "start": 3.6753,
+      "end": 4.1591
+    },
+    {
+      "text": "Nobody",
+      "start": 4.5527,
+      "end": 5.05
+    },
+    {
+      "text": "answers",
+      "start": 5.0635,
+      "end": 5.507
+    },
+    {
+      "text": "until",
+      "start": 5.5204,
+      "end": 5.8161
+    },
+    {
+      "text": "morning",
+      "start": 5.8296,
+      "end": 6.2194
+    },
+    {
+      "text": "By",
+      "start": 6.6091,
+      "end": 6.8242
+    },
+    {
+      "text": "then",
+      "start": 6.8376,
+      "end": 7.0661
+    },
+    {
+      "text": "they've",
+      "start": 7.335,
+      "end": 7.4962
+    },
+    {
+      "text": "booked",
+      "start": 7.5097,
+      "end": 7.7113
+    },
+    {
+      "text": "somewhere",
+      "start": 7.7248,
+      "end": 8.0339
+    },
+    {
+      "text": "else",
+      "start": 8.0473,
+      "end": 8.3967
+    },
+    {
+      "text": "Now",
+      "start": 9.068,
+      "end": 9.3637
+    },
+    {
+      "text": "watch",
+      "start": 9.3771,
+      "end": 9.5922
+    },
+    {
+      "text": "what",
+      "start": 9.6056,
+      "end": 9.7266
+    },
+    {
+      "text": "happens",
+      "start": 9.74,
+      "end": 10.1567
+    },
+    {
+      "text": "with",
+      "start": 10.1702,
+      "end": 10.3046
+    },
+    {
+      "text": "an",
+      "start": 10.318,
+      "end": 10.4255
+    },
+    {
+      "text": "AI",
+      "start": 10.439,
+      "end": 10.8287
+    },
+    {
+      "text": "agent",
+      "start": 10.8422,
+      "end": 11.2589
+    },
+    {
+      "text": "on",
+      "start": 11.2723,
+      "end": 11.3664
+    },
+    {
+      "text": "your",
+      "start": 11.3798,
+      "end": 11.4605
+    },
+    {
+      "text": "clinic's",
+      "start": 11.4739,
+      "end": 11.8502
+    },
+    {
+      "text": "chat",
+      "start": 11.8637,
+      "end": 12.1863
+    },
+    {
+      "text": "The",
+      "start": 12.5798,
+      "end": 12.7815
+    },
+    {
+      "text": "patient",
+      "start": 12.7949,
+      "end": 13.1981
+    },
+    {
+      "text": "says",
+      "start": 13.2115,
+      "end": 13.4535
+    },
+    {
+      "text": "hello",
+      "start": 13.4669,
+      "end": 13.8701
+    },
+    {
+      "text": "Three",
+      "start": 14.2599,
+      "end": 14.6094
+    },
+    {
+      "text": "buttons",
+      "start": 14.6228,
+      "end": 14.9857
+    },
+    {
+      "text": "appear",
+      "start": 14.9992,
+      "end": 15.4427
+    },
+    {
+      "text": "book",
+      "start": 15.8191,
+      "end": 16.1148
+    },
+    {
+      "text": "prices",
+      "start": 16.4508,
+      "end": 17.0691
+    },
+    {
+      "text": "emergency",
+      "start": 17.3245,
+      "end": 18.0234
+    },
+    {
+      "text": "They",
+      "start": 18.4132,
+      "end": 18.6282
+    },
+    {
+      "text": "tap",
+      "start": 18.6417,
+      "end": 18.9374
+    },
+    {
+      "text": "book",
+      "start": 18.9508,
+      "end": 19.2062
+    },
+    {
+      "text": "and",
+      "start": 19.5556,
+      "end": 19.6094
+    },
+    {
+      "text": "the",
+      "start": 19.6228,
+      "end": 19.7438
+    },
+    {
+      "text": "agent",
+      "start": 19.7707,
+      "end": 20.1739
+    },
+    {
+      "text": "shows",
+      "start": 20.1874,
+      "end": 20.5368
+    },
+    {
+      "text": "every",
+      "start": 20.5771,
+      "end": 20.8056
+    },
+    {
+      "text": "treatment",
+      "start": 20.8191,
+      "end": 21.3298
+    },
+    {
+      "text": "from",
+      "start": 21.5852,
+      "end": 21.733
+    },
+    {
+      "text": "checkups",
+      "start": 21.7465,
+      "end": 22.2169
+    },
+    {
+      "text": "to",
+      "start": 22.2304,
+      "end": 22.3245
+    },
+    {
+      "text": "implants",
+      "start": 22.3379,
+      "end": 23.0368
+    },
+    {
+      "text": "They",
+      "start": 23.7,
+      "end": 23.9016
+    },
+    {
+      "text": "choose",
+      "start": 23.915,
+      "end": 24.1839
+    },
+    {
+      "text": "a",
+      "start": 24.1973,
+      "end": 24.2645
+    },
+    {
+      "text": "cleaning",
+      "start": 24.278,
+      "end": 24.7215
+    },
+    {
+      "text": "The",
+      "start": 25.115,
+      "end": 25.3301
+    },
+    {
+      "text": "AI",
+      "start": 25.3704,
+      "end": 25.7602
+    },
+    {
+      "text": "asks",
+      "start": 25.7737,
+      "end": 26.0828
+    },
+    {
+      "text": "one",
+      "start": 26.0962,
+      "end": 26.3113
+    },
+    {
+      "text": "quick",
+      "start": 26.3247,
+      "end": 26.5533
+    },
+    {
+      "text": "question",
+      "start": 26.5667,
+      "end": 27.064
+    },
+    {
+      "text": "checks",
+      "start": 27.4135,
+      "end": 27.6957
+    },
+    {
+      "text": "the",
+      "start": 27.7091,
+      "end": 27.8032
+    },
+    {
+      "text": "live",
+      "start": 27.8167,
+      "end": 28.0989
+    },
+    {
+      "text": "calendar",
+      "start": 28.1124,
+      "end": 28.6366
+    },
+    {
+      "text": "and",
+      "start": 28.9054,
+      "end": 29.0263
+    },
+    {
+      "text": "offers",
+      "start": 29.0398,
+      "end": 29.4565
+    },
+    {
+      "text": "the",
+      "start": 29.4699,
+      "end": 29.564
+    },
+    {
+      "text": "first",
+      "start": 29.5774,
+      "end": 30.021
+    },
+    {
+      "text": "available",
+      "start": 30.0344,
+      "end": 30.5183
+    },
+    {
+      "text": "slots",
+      "start": 30.5317,
+      "end": 31.0828
+    },
+    {
+      "text": "They",
+      "start": 31.4726,
+      "end": 31.6607
+    },
+    {
+      "text": "pick",
+      "start": 31.6742,
+      "end": 31.9027
+    },
+    {
+      "text": "Tuesday",
+      "start": 31.9161,
+      "end": 32.3328
+    },
+    {
+      "text": "at",
+      "start": 32.3462,
+      "end": 32.4538
+    },
+    {
+      "text": "ten",
+      "start": 32.4672,
+      "end": 32.8167
+    },
+    {
+      "text": "It",
+      "start": 33.2065,
+      "end": 33.3946
+    },
+    {
+      "text": "sends",
+      "start": 33.4081,
+      "end": 33.7038
+    },
+    {
+      "text": "a",
+      "start": 33.7172,
+      "end": 33.7844
+    },
+    {
+      "text": "deposit",
+      "start": 33.7978,
+      "end": 34.4027
+    },
+    {
+      "text": "link",
+      "start": 34.4161,
+      "end": 34.6177
+    },
+    {
+      "text": "right",
+      "start": 34.6312,
+      "end": 34.8597
+    },
+    {
+      "text": "in",
+      "start": 34.8731,
+      "end": 34.9537
+    },
+    {
+      "text": "the",
+      "start": 34.9672,
+      "end": 35.021
+    },
+    {
+      "text": "chat",
+      "start": 35.0344,
+      "end": 35.4511
+    },
+    {
+      "text": "The",
+      "start": 36.1,
+      "end": 36.2882
+    },
+    {
+      "text": "deposit",
+      "start": 36.3016,
+      "end": 36.8527
+    },
+    {
+      "text": "clears",
+      "start": 36.8661,
+      "end": 37.4306
+    },
+    {
+      "text": "The",
+      "start": 37.8242,
+      "end": 38.0124
+    },
+    {
+      "text": "clinic",
+      "start": 38.0258,
+      "end": 38.3349
+    },
+    {
+      "text": "calendar",
+      "start": 38.3484,
+      "end": 38.8188
+    },
+    {
+      "text": "updates",
+      "start": 38.8323,
+      "end": 39.343
+    },
+    {
+      "text": "the",
+      "start": 39.5715,
+      "end": 39.6656
+    },
+    {
+      "text": "patient",
+      "start": 39.679,
+      "end": 40.1629
+    },
+    {
+      "text": "gets",
+      "start": 40.1763,
+      "end": 40.3645
+    },
+    {
+      "text": "a",
+      "start": 40.378,
+      "end": 40.4317
+    },
+    {
+      "text": "reminder",
+      "start": 40.4452,
+      "end": 41.0097
+    },
+    {
+      "text": "and",
+      "start": 41.3188,
+      "end": 41.3995
+    },
+    {
+      "text": "when",
+      "start": 41.4129,
+      "end": 41.5473
+    },
+    {
+      "text": "they",
+      "start": 41.5607,
+      "end": 41.6683
+    },
+    {
+      "text": "reply",
+      "start": 41.6817,
+      "end": 42.2865
+    },
+    {
+      "text": "the",
+      "start": 42.515,
+      "end": 42.636
+    },
+    {
+      "text": "AI",
+      "start": 42.7032,
+      "end": 43.0661
+    },
+    {
+      "text": "reschedules",
+      "start": 43.0796,
+      "end": 43.7785
+    },
+    {
+      "text": "them",
+      "start": 43.7919,
+      "end": 43.9129
+    },
+    {
+      "text": "in",
+      "start": 43.9263,
+      "end": 44.0204
+    },
+    {
+      "text": "seconds",
+      "start": 44.0339,
+      "end": 44.6387
+    },
+    {
+      "text": "No",
+      "start": 45.0285,
+      "end": 45.3108
+    },
+    {
+      "text": "phone",
+      "start": 45.3242,
+      "end": 45.6065
+    },
+    {
+      "text": "tag",
+      "start": 45.6199,
+      "end": 45.9693
+    },
+    {
+      "text": "No",
+      "start": 46.3591,
+      "end": 46.6414
+    },
+    {
+      "text": "missed",
+      "start": 46.6548,
+      "end": 46.9102
+    },
+    {
+      "text": "messages",
+      "start": 46.9237,
+      "end": 47.542
+    },
+    {
+      "text": "That",
+      "start": 48.212,
+      "end": 48.4539
+    },
+    {
+      "text": "same",
+      "start": 48.4674,
+      "end": 48.7228
+    },
+    {
+      "text": "chat",
+      "start": 48.7362,
+      "end": 49.0185
+    },
+    {
+      "text": "can",
+      "start": 49.0319,
+      "end": 49.1528
+    },
+    {
+      "text": "turn",
+      "start": 49.1663,
+      "end": 49.462
+    },
+    {
+      "text": "every",
+      "start": 49.5561,
+      "end": 49.798
+    },
+    {
+      "text": "missed",
+      "start": 49.8115,
+      "end": 50.0937
+    },
+    {
+      "text": "message",
+      "start": 50.1072,
+      "end": 50.5104
+    },
+    {
+      "text": "into",
+      "start": 50.5238,
+      "end": 50.7523
+    },
+    {
+      "text": "a",
+      "start": 50.7658,
+      "end": 50.833
+    },
+    {
+      "text": "booked",
+      "start": 50.8464,
+      "end": 51.0883
+    },
+    {
+      "text": "appointment",
+      "start": 51.1018,
+      "end": 51.6663
+    },
+    {
+      "text": "Comment",
+      "start": 52.0598,
+      "end": 52.5302
+    },
+    {
+      "text": "READY",
+      "start": 52.5437,
+      "end": 52.8932
+    },
+    {
+      "text": "and",
+      "start": 52.9873,
+      "end": 53.1082
+    },
+    {
+      "text": "we'll",
+      "start": 53.1217,
+      "end": 53.2426
+    },
+    {
+      "text": "set",
+      "start": 53.2561,
+      "end": 53.4711
+    },
+    {
+      "text": "it",
+      "start": 53.4846,
+      "end": 53.5921
+    },
+    {
+      "text": "up",
+      "start": 53.6055,
+      "end": 53.74
+    },
+    {
+      "text": "for",
+      "start": 53.7534,
+      "end": 53.8744
+    },
+    {
+      "text": "your",
+      "start": 53.8878,
+      "end": 53.9953
+    },
+    {
+      "text": "clinic",
+      "start": 54.0088,
+      "end": 54.4255
+    }
+  ],
+  "total_audio": 54.992,
+  "speech_end": 54.4255
+}

@@ -1,0 +1,1395 @@
+{
+  "title": "Why Airplane Seats Keep Getting Smaller",
+  "provider": "edge-tts",
+  "voice": "en-US-AriaNeural",
+  "rate": "+1%",
+  "pitch": "+0Hz",
+  "duration": 60.0,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Airplane seats look a little smaller every year. But here's the strange part: the seats themselves aren't actually shrinking. The space around them is.",
+      "file": "audio/scene1_hook.wav",
+      "start": 0.0,
+      "audio_dur": 10.464,
+      "speech_end": 9.604,
+      "words": [
+        {
+          "text": "Airplane",
+          "start": 0.0995,
+          "end": 0.6317
+        },
+        {
+          "text": "seats",
+          "start": 0.644,
+          "end": 0.9782
+        },
+        {
+          "text": "look",
+          "start": 0.9906,
+          "end": 1.1886
+        },
+        {
+          "text": "a",
+          "start": 1.201,
+          "end": 1.2381
+        },
+        {
+          "text": "little",
+          "start": 1.2505,
+          "end": 1.4857
+        },
+        {
+          "text": "smaller",
+          "start": 1.498,
+          "end": 1.9435
+        },
+        {
+          "text": "every",
+          "start": 1.956,
+          "end": 2.2035
+        },
+        {
+          "text": "year",
+          "start": 2.2158,
+          "end": 2.6119
+        },
+        {
+          "text": "But",
+          "start": 3.4777,
+          "end": 3.6633
+        },
+        {
+          "text": "here's",
+          "start": 3.6757,
+          "end": 3.9604
+        },
+        {
+          "text": "the",
+          "start": 3.9728,
+          "end": 4.0718
+        },
+        {
+          "text": "strange",
+          "start": 4.0842,
+          "end": 4.4802
+        },
+        {
+          "text": "part",
+          "start": 4.4926,
+          "end": 4.802
+        },
+        {
+          "text": "the",
+          "start": 5.0619,
+          "end": 5.1733
+        },
+        {
+          "text": "seats",
+          "start": 5.1856,
+          "end": 5.4827
+        },
+        {
+          "text": "themselves",
+          "start": 5.495,
+          "end": 6.0396
+        },
+        {
+          "text": "aren't",
+          "start": 6.052,
+          "end": 6.349
+        },
+        {
+          "text": "actually",
+          "start": 6.3614,
+          "end": 6.7698
+        },
+        {
+          "text": "shrinking",
+          "start": 6.7822,
+          "end": 7.3391
+        },
+        {
+          "text": "The",
+          "start": 8.2055,
+          "end": 8.3787
+        },
+        {
+          "text": "space",
+          "start": 8.3911,
+          "end": 8.75
+        },
+        {
+          "text": "around",
+          "start": 8.7624,
+          "end": 9.0594
+        },
+        {
+          "text": "them",
+          "start": 9.0718,
+          "end": 9.1955
+        },
+        {
+          "text": "is",
+          "start": 9.2079,
+          "end": 9.604
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "text": "Since the nineteen-eighties, average seat width has stayed close to eighteen inches. But seat pitch, the gap in front of your knees, has dropped from about thirty-four inches to around thirty. That's a handful of inches, and it changed everything.",
+      "file": "audio/scene2_history.wav",
+      "start": 10.624,
+      "audio_dur": 15.744,
+      "speech_end": 25.5002,
+      "words": [
+        {
+          "text": "Since",
+          "start": 10.7235,
+          "end": 11.0948
+        },
+        {
+          "text": "the",
+          "start": 11.1072,
+          "end": 11.1814
+        },
+        {
+          "text": "nineteen-eighties",
+          "start": 11.1938,
+          "end": 12.0477
+        },
+        {
+          "text": "average",
+          "start": 12.2705,
+          "end": 12.6666
+        },
+        {
+          "text": "seat",
+          "start": 12.679,
+          "end": 12.9389
+        },
+        {
+          "text": "width",
+          "start": 12.9512,
+          "end": 13.2606
+        },
+        {
+          "text": "has",
+          "start": 13.273,
+          "end": 13.4462
+        },
+        {
+          "text": "stayed",
+          "start": 13.4587,
+          "end": 13.7681
+        },
+        {
+          "text": "close",
+          "start": 13.7804,
+          "end": 14.127
+        },
+        {
+          "text": "to",
+          "start": 14.1393,
+          "end": 14.2507
+        },
+        {
+          "text": "eighteen",
+          "start": 14.2631,
+          "end": 14.7087
+        },
+        {
+          "text": "inches",
+          "start": 14.721,
+          "end": 15.3027
+        },
+        {
+          "text": "But",
+          "start": 16.1562,
+          "end": 16.379
+        },
+        {
+          "text": "seat",
+          "start": 16.3913,
+          "end": 16.676
+        },
+        {
+          "text": "pitch",
+          "start": 16.6884,
+          "end": 17.072
+        },
+        {
+          "text": "the",
+          "start": 17.2329,
+          "end": 17.3443
+        },
+        {
+          "text": "gap",
+          "start": 17.3567,
+          "end": 17.6413
+        },
+        {
+          "text": "in",
+          "start": 17.6537,
+          "end": 17.7527
+        },
+        {
+          "text": "front",
+          "start": 17.7651,
+          "end": 18.0002
+        },
+        {
+          "text": "of",
+          "start": 18.0126,
+          "end": 18.0621
+        },
+        {
+          "text": "your",
+          "start": 18.0745,
+          "end": 18.1735
+        },
+        {
+          "text": "knees",
+          "start": 18.1859,
+          "end": 18.5695
+        },
+        {
+          "text": "has",
+          "start": 18.8542,
+          "end": 19.0151
+        },
+        {
+          "text": "dropped",
+          "start": 19.0275,
+          "end": 19.3616
+        },
+        {
+          "text": "from",
+          "start": 19.374,
+          "end": 19.5225
+        },
+        {
+          "text": "about",
+          "start": 19.5349,
+          "end": 19.8319
+        },
+        {
+          "text": "thirty-four",
+          "start": 19.8443,
+          "end": 20.3393
+        },
+        {
+          "text": "inches",
+          "start": 20.3517,
+          "end": 20.7725
+        },
+        {
+          "text": "to",
+          "start": 20.7849,
+          "end": 20.9086
+        },
+        {
+          "text": "around",
+          "start": 20.921,
+          "end": 21.3171
+        },
+        {
+          "text": "thirty",
+          "start": 21.3295,
+          "end": 21.7874
+        },
+        {
+          "text": "That's",
+          "start": 22.6413,
+          "end": 22.9507
+        },
+        {
+          "text": "a",
+          "start": 22.9631,
+          "end": 23.025
+        },
+        {
+          "text": "handful",
+          "start": 23.0374,
+          "end": 23.4829
+        },
+        {
+          "text": "of",
+          "start": 23.4953,
+          "end": 23.5819
+        },
+        {
+          "text": "inches",
+          "start": 23.5943,
+          "end": 24.077
+        },
+        {
+          "text": "and",
+          "start": 24.2379,
+          "end": 24.3616
+        },
+        {
+          "text": "it",
+          "start": 24.374,
+          "end": 24.473
+        },
+        {
+          "text": "changed",
+          "start": 24.4854,
+          "end": 24.8938
+        },
+        {
+          "text": "everything",
+          "start": 24.9062,
+          "end": 25.5002
+        }
+      ]
+    },
+    {
+      "id": "charts",
+      "text": "Airlines didn't do this by accident. Economists call it unbundling. Bare fares got cheaper, and extras, seat selection, checked bags, meals, became add-ons. The chart shows the shift: ticket revenue moved, while fees became a bigger slice of the pie.",
+      "file": "audio/scene3_charts.wav",
+      "start": 26.528,
+      "audio_dur": 18.6,
+      "speech_end": 44.2507,
+      "words": [
+        {
+          "text": "Airlines",
+          "start": 26.6275,
+          "end": 27.1844
+        },
+        {
+          "text": "didn't",
+          "start": 27.1968,
+          "end": 27.4938
+        },
+        {
+          "text": "do",
+          "start": 27.5062,
+          "end": 27.6671
+        },
+        {
+          "text": "this",
+          "start": 27.6795,
+          "end": 27.8899
+        },
+        {
+          "text": "by",
+          "start": 27.9022,
+          "end": 28.0755
+        },
+        {
+          "text": "accident",
+          "start": 28.0879,
+          "end": 28.7934
+        },
+        {
+          "text": "Economists",
+          "start": 29.6468,
+          "end": 30.4265
+        },
+        {
+          "text": "call",
+          "start": 30.4389,
+          "end": 30.7112
+        },
+        {
+          "text": "it",
+          "start": 30.7235,
+          "end": 30.8102
+        },
+        {
+          "text": "unbundling",
+          "start": 30.8225,
+          "end": 31.5404
+        },
+        {
+          "text": "Bare",
+          "start": 32.4067,
+          "end": 32.7037
+        },
+        {
+          "text": "fares",
+          "start": 32.7161,
+          "end": 33.0627
+        },
+        {
+          "text": "got",
+          "start": 33.075,
+          "end": 33.3102
+        },
+        {
+          "text": "cheaper",
+          "start": 33.3225,
+          "end": 33.7557
+        },
+        {
+          "text": "and",
+          "start": 33.929,
+          "end": 34.0899
+        },
+        {
+          "text": "extras",
+          "start": 34.1023,
+          "end": 34.622
+        },
+        {
+          "text": "seat",
+          "start": 34.7953,
+          "end": 35.0305
+        },
+        {
+          "text": "selection",
+          "start": 35.0428,
+          "end": 35.6121
+        },
+        {
+          "text": "checked",
+          "start": 35.7978,
+          "end": 36.1072
+        },
+        {
+          "text": "bags",
+          "start": 36.1196,
+          "end": 36.5527
+        },
+        {
+          "text": "meals",
+          "start": 36.7384,
+          "end": 37.2211
+        },
+        {
+          "text": "became",
+          "start": 37.3448,
+          "end": 37.679
+        },
+        {
+          "text": "add-ons",
+          "start": 37.6914,
+          "end": 38.3226
+        },
+        {
+          "text": "The",
+          "start": 39.1765,
+          "end": 39.3374
+        },
+        {
+          "text": "chart",
+          "start": 39.3498,
+          "end": 39.6716
+        },
+        {
+          "text": "shows",
+          "start": 39.684,
+          "end": 39.981
+        },
+        {
+          "text": "the",
+          "start": 39.9933,
+          "end": 40.08
+        },
+        {
+          "text": "shift",
+          "start": 40.0924,
+          "end": 40.5627
+        },
+        {
+          "text": "ticket",
+          "start": 40.7607,
+          "end": 41.0577
+        },
+        {
+          "text": "revenue",
+          "start": 41.0701,
+          "end": 41.4414
+        },
+        {
+          "text": "moved",
+          "start": 41.4538,
+          "end": 41.8869
+        },
+        {
+          "text": "while",
+          "start": 42.0354,
+          "end": 42.2087
+        },
+        {
+          "text": "fees",
+          "start": 42.2211,
+          "end": 42.5305
+        },
+        {
+          "text": "became",
+          "start": 42.5428,
+          "end": 42.8894
+        },
+        {
+          "text": "a",
+          "start": 42.9018,
+          "end": 42.976
+        },
+        {
+          "text": "bigger",
+          "start": 42.9884,
+          "end": 43.2855
+        },
+        {
+          "text": "slice",
+          "start": 43.2978,
+          "end": 43.6196
+        },
+        {
+          "text": "of",
+          "start": 43.632,
+          "end": 43.6938
+        },
+        {
+          "text": "the",
+          "start": 43.7062,
+          "end": 43.7928
+        },
+        {
+          "text": "pie",
+          "start": 43.8052,
+          "end": 44.2507
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "text": "So the next time you squeeze into row twenty-four, remember: you're not sitting in a smaller seat. You're sitting in a cheaper ticket, with your knees picking up the difference.",
+      "file": "audio/scene4_finish.wav",
+      "start": 45.288,
+      "audio_dur": 10.68,
+      "speech_end": 55.1023,
+      "words": [
+        {
+          "text": "So",
+          "start": 45.3875,
+          "end": 45.6103
+        },
+        {
+          "text": "the",
+          "start": 45.6227,
+          "end": 45.7217
+        },
+        {
+          "text": "next",
+          "start": 45.734,
+          "end": 46.0435
+        },
+        {
+          "text": "time",
+          "start": 46.0558,
+          "end": 46.291
+        },
+        {
+          "text": "you",
+          "start": 46.3033,
+          "end": 46.4271
+        },
+        {
+          "text": "squeeze",
+          "start": 46.4395,
+          "end": 46.8355
+        },
+        {
+          "text": "into",
+          "start": 46.8479,
+          "end": 47.0583
+        },
+        {
+          "text": "row",
+          "start": 47.0707,
+          "end": 47.2563
+        },
+        {
+          "text": "twenty-four",
+          "start": 47.2687,
+          "end": 47.937
+        },
+        {
+          "text": "remember",
+          "start": 48.1474,
+          "end": 48.5806
+        },
+        {
+          "text": "you're",
+          "start": 48.8652,
+          "end": 48.9518
+        },
+        {
+          "text": "not",
+          "start": 48.9643,
+          "end": 49.2242
+        },
+        {
+          "text": "sitting",
+          "start": 49.2365,
+          "end": 49.583
+        },
+        {
+          "text": "in",
+          "start": 49.5954,
+          "end": 49.682
+        },
+        {
+          "text": "a",
+          "start": 49.6944,
+          "end": 49.7439
+        },
+        {
+          "text": "smaller",
+          "start": 49.7563,
+          "end": 50.1771
+        },
+        {
+          "text": "seat",
+          "start": 50.1895,
+          "end": 50.6474
+        },
+        {
+          "text": "You're",
+          "start": 51.5009,
+          "end": 51.7113
+        },
+        {
+          "text": "sitting",
+          "start": 51.7236,
+          "end": 52.0454
+        },
+        {
+          "text": "in",
+          "start": 52.0578,
+          "end": 52.1444
+        },
+        {
+          "text": "a",
+          "start": 52.1568,
+          "end": 52.2063
+        },
+        {
+          "text": "cheaper",
+          "start": 52.2187,
+          "end": 52.6024
+        },
+        {
+          "text": "ticket",
+          "start": 52.6147,
+          "end": 53.0232
+        },
+        {
+          "text": "with",
+          "start": 53.1964,
+          "end": 53.3449
+        },
+        {
+          "text": "your",
+          "start": 53.3573,
+          "end": 53.481
+        },
+        {
+          "text": "knees",
+          "start": 53.4935,
+          "end": 53.8524
+        },
+        {
+          "text": "picking",
+          "start": 53.8648,
+          "end": 54.2113
+        },
+        {
+          "text": "up",
+          "start": 54.2236,
+          "end": 54.3597
+        },
+        {
+          "text": "the",
+          "start": 54.3722,
+          "end": 54.4712
+        },
+        {
+          "text": "difference",
+          "start": 54.4835,
+          "end": 55.1023
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Airplane",
+      "start": 0.0995,
+      "end": 0.6317
+    },
+    {
+      "text": "seats",
+      "start": 0.644,
+      "end": 0.9782
+    },
+    {
+      "text": "look",
+      "start": 0.9906,
+      "end": 1.1886
+    },
+    {
+      "text": "a",
+      "start": 1.201,
+      "end": 1.2381
+    },
+    {
+      "text": "little",
+      "start": 1.2505,
+      "end": 1.4857
+    },
+    {
+      "text": "smaller",
+      "start": 1.498,
+      "end": 1.9435
+    },
+    {
+      "text": "every",
+      "start": 1.956,
+      "end": 2.2035
+    },
+    {
+      "text": "year",
+      "start": 2.2158,
+      "end": 2.6119
+    },
+    {
+      "text": "But",
+      "start": 3.4777,
+      "end": 3.6633
+    },
+    {
+      "text": "here's",
+      "start": 3.6757,
+      "end": 3.9604
+    },
+    {
+      "text": "the",
+      "start": 3.9728,
+      "end": 4.0718
+    },
+    {
+      "text": "strange",
+      "start": 4.0842,
+      "end": 4.4802
+    },
+    {
+      "text": "part",
+      "start": 4.4926,
+      "end": 4.802
+    },
+    {
+      "text": "the",
+      "start": 5.0619,
+      "end": 5.1733
+    },
+    {
+      "text": "seats",
+      "start": 5.1856,
+      "end": 5.4827
+    },
+    {
+      "text": "themselves",
+      "start": 5.495,
+      "end": 6.0396
+    },
+    {
+      "text": "aren't",
+      "start": 6.052,
+      "end": 6.349
+    },
+    {
+      "text": "actually",
+      "start": 6.3614,
+      "end": 6.7698
+    },
+    {
+      "text": "shrinking",
+      "start": 6.7822,
+      "end": 7.3391
+    },
+    {
+      "text": "The",
+      "start": 8.2055,
+      "end": 8.3787
+    },
+    {
+      "text": "space",
+      "start": 8.3911,
+      "end": 8.75
+    },
+    {
+      "text": "around",
+      "start": 8.7624,
+      "end": 9.0594
+    },
+    {
+      "text": "them",
+      "start": 9.0718,
+      "end": 9.1955
+    },
+    {
+      "text": "is",
+      "start": 9.2079,
+      "end": 9.604
+    },
+    {
+      "text": "Since",
+      "start": 10.7235,
+      "end": 11.0948
+    },
+    {
+      "text": "the",
+      "start": 11.1072,
+      "end": 11.1814
+    },
+    {
+      "text": "nineteen-eighties",
+      "start": 11.1938,
+      "end": 12.0477
+    },
+    {
+      "text": "average",
+      "start": 12.2705,
+      "end": 12.6666
+    },
+    {
+      "text": "seat",
+      "start": 12.679,
+      "end": 12.9389
+    },
+    {
+      "text": "width",
+      "start": 12.9512,
+      "end": 13.2606
+    },
+    {
+      "text": "has",
+      "start": 13.273,
+      "end": 13.4462
+    },
+    {
+      "text": "stayed",
+      "start": 13.4587,
+      "end": 13.7681
+    },
+    {
+      "text": "close",
+      "start": 13.7804,
+      "end": 14.127
+    },
+    {
+      "text": "to",
+      "start": 14.1393,
+      "end": 14.2507
+    },
+    {
+      "text": "eighteen",
+      "start": 14.2631,
+      "end": 14.7087
+    },
+    {
+      "text": "inches",
+      "start": 14.721,
+      "end": 15.3027
+    },
+    {
+      "text": "But",
+      "start": 16.1562,
+      "end": 16.379
+    },
+    {
+      "text": "seat",
+      "start": 16.3913,
+      "end": 16.676
+    },
+    {
+      "text": "pitch",
+      "start": 16.6884,
+      "end": 17.072
+    },
+    {
+      "text": "the",
+      "start": 17.2329,
+      "end": 17.3443
+    },
+    {
+      "text": "gap",
+      "start": 17.3567,
+      "end": 17.6413
+    },
+    {
+      "text": "in",
+      "start": 17.6537,
+      "end": 17.7527
+    },
+    {
+      "text": "front",
+      "start": 17.7651,
+      "end": 18.0002
+    },
+    {
+      "text": "of",
+      "start": 18.0126,
+      "end": 18.0621
+    },
+    {
+      "text": "your",
+      "start": 18.0745,
+      "end": 18.1735
+    },
+    {
+      "text": "knees",
+      "start": 18.1859,
+      "end": 18.5695
+    },
+    {
+      "text": "has",
+      "start": 18.8542,
+      "end": 19.0151
+    },
+    {
+      "text": "dropped",
+      "start": 19.0275,
+      "end": 19.3616
+    },
+    {
+      "text": "from",
+      "start": 19.374,
+      "end": 19.5225
+    },
+    {
+      "text": "about",
+      "start": 19.5349,
+      "end": 19.8319
+    },
+    {
+      "text": "thirty-four",
+      "start": 19.8443,
+      "end": 20.3393
+    },
+    {
+      "text": "inches",
+      "start": 20.3517,
+      "end": 20.7725
+    },
+    {
+      "text": "to",
+      "start": 20.7849,
+      "end": 20.9086
+    },
+    {
+      "text": "around",
+      "start": 20.921,
+      "end": 21.3171
+    },
+    {
+      "text": "thirty",
+      "start": 21.3295,
+      "end": 21.7874
+    },
+    {
+      "text": "That's",
+      "start": 22.6413,
+      "end": 22.9507
+    },
+    {
+      "text": "a",
+      "start": 22.9631,
+      "end": 23.025
+    },
+    {
+      "text": "handful",
+      "start": 23.0374,
+      "end": 23.4829
+    },
+    {
+      "text": "of",
+      "start": 23.4953,
+      "end": 23.5819
+    },
+    {
+      "text": "inches",
+      "start": 23.5943,
+      "end": 24.077
+    },
+    {
+      "text": "and",
+      "start": 24.2379,
+      "end": 24.3616
+    },
+    {
+      "text": "it",
+      "start": 24.374,
+      "end": 24.473
+    },
+    {
+      "text": "changed",
+      "start": 24.4854,
+      "end": 24.8938
+    },
+    {
+      "text": "everything",
+      "start": 24.9062,
+      "end": 25.5002
+    },
+    {
+      "text": "Airlines",
+      "start": 26.6275,
+      "end": 27.1844
+    },
+    {
+      "text": "didn't",
+      "start": 27.1968,
+      "end": 27.4938
+    },
+    {
+      "text": "do",
+      "start": 27.5062,
+      "end": 27.6671
+    },
+    {
+      "text": "this",
+      "start": 27.6795,
+      "end": 27.8899
+    },
+    {
+      "text": "by",
+      "start": 27.9022,
+      "end": 28.0755
+    },
+    {
+      "text": "accident",
+      "start": 28.0879,
+      "end": 28.7934
+    },
+    {
+      "text": "Economists",
+      "start": 29.6468,
+      "end": 30.4265
+    },
+    {
+      "text": "call",
+      "start": 30.4389,
+      "end": 30.7112
+    },
+    {
+      "text": "it",
+      "start": 30.7235,
+      "end": 30.8102
+    },
+    {
+      "text": "unbundling",
+      "start": 30.8225,
+      "end": 31.5404
+    },
+    {
+      "text": "Bare",
+      "start": 32.4067,
+      "end": 32.7037
+    },
+    {
+      "text": "fares",
+      "start": 32.7161,
+      "end": 33.0627
+    },
+    {
+      "text": "got",
+      "start": 33.075,
+      "end": 33.3102
+    },
+    {
+      "text": "cheaper",
+      "start": 33.3225,
+      "end": 33.7557
+    },
+    {
+      "text": "and",
+      "start": 33.929,
+      "end": 34.0899
+    },
+    {
+      "text": "extras",
+      "start": 34.1023,
+      "end": 34.622
+    },
+    {
+      "text": "seat",
+      "start": 34.7953,
+      "end": 35.0305
+    },
+    {
+      "text": "selection",
+      "start": 35.0428,
+      "end": 35.6121
+    },
+    {
+      "text": "checked",
+      "start": 35.7978,
+      "end": 36.1072
+    },
+    {
+      "text": "bags",
+      "start": 36.1196,
+      "end": 36.5527
+    },
+    {
+      "text": "meals",
+      "start": 36.7384,
+      "end": 37.2211
+    },
+    {
+      "text": "became",
+      "start": 37.3448,
+      "end": 37.679
+    },
+    {
+      "text": "add-ons",
+      "start": 37.6914,
+      "end": 38.3226
+    },
+    {
+      "text": "The",
+      "start": 39.1765,
+      "end": 39.3374
+    },
+    {
+      "text": "chart",
+      "start": 39.3498,
+      "end": 39.6716
+    },
+    {
+      "text": "shows",
+      "start": 39.684,
+      "end": 39.981
+    },
+    {
+      "text": "the",
+      "start": 39.9933,
+      "end": 40.08
+    },
+    {
+      "text": "shift",
+      "start": 40.0924,
+      "end": 40.5627
+    },
+    {
+      "text": "ticket",
+      "start": 40.7607,
+      "end": 41.0577
+    },
+    {
+      "text": "revenue",
+      "start": 41.0701,
+      "end": 41.4414
+    },
+    {
+      "text": "moved",
+      "start": 41.4538,
+      "end": 41.8869
+    },
+    {
+      "text": "while",
+      "start": 42.0354,
+      "end": 42.2087
+    },
+    {
+      "text": "fees",
+      "start": 42.2211,
+      "end": 42.5305
+    },
+    {
+      "text": "became",
+      "start": 42.5428,
+      "end": 42.8894
+    },
+    {
+      "text": "a",
+      "start": 42.9018,
+      "end": 42.976
+    },
+    {
+      "text": "bigger",
+      "start": 42.9884,
+      "end": 43.2855
+    },
+    {
+      "text": "slice",
+      "start": 43.2978,
+      "end": 43.6196
+    },
+    {
+      "text": "of",
+      "start": 43.632,
+      "end": 43.6938
+    },
+    {
+      "text": "the",
+      "start": 43.7062,
+      "end": 43.7928
+    },
+    {
+      "text": "pie",
+      "start": 43.8052,
+      "end": 44.2507
+    },
+    {
+      "text": "So",
+      "start": 45.3875,
+      "end": 45.6103
+    },
+    {
+      "text": "the",
+      "start": 45.6227,
+      "end": 45.7217
+    },
+    {
+      "text": "next",
+      "start": 45.734,
+      "end": 46.0435
+    },
+    {
+      "text": "time",
+      "start": 46.0558,
+      "end": 46.291
+    },
+    {
+      "text": "you",
+      "start": 46.3033,
+      "end": 46.4271
+    },
+    {
+      "text": "squeeze",
+      "start": 46.4395,
+      "end": 46.8355
+    },
+    {
+      "text": "into",
+      "start": 46.8479,
+      "end": 47.0583
+    },
+    {
+      "text": "row",
+      "start": 47.0707,
+      "end": 47.2563
+    },
+    {
+      "text": "twenty-four",
+      "start": 47.2687,
+      "end": 47.937
+    },
+    {
+      "text": "remember",
+      "start": 48.1474,
+      "end": 48.5806
+    },
+    {
+      "text": "you're",
+      "start": 48.8652,
+      "end": 48.9518
+    },
+    {
+      "text": "not",
+      "start": 48.9643,
+      "end": 49.2242
+    },
+    {
+      "text": "sitting",
+      "start": 49.2365,
+      "end": 49.583
+    },
+    {
+      "text": "in",
+      "start": 49.5954,
+      "end": 49.682
+    },
+    {
+      "text": "a",
+      "start": 49.6944,
+      "end": 49.7439
+    },
+    {
+      "text": "smaller",
+      "start": 49.7563,
+      "end": 50.1771
+    },
+    {
+      "text": "seat",
+      "start": 50.1895,
+      "end": 50.6474
+    },
+    {
+      "text": "You're",
+      "start": 51.5009,
+      "end": 51.7113
+    },
+    {
+      "text": "sitting",
+      "start": 51.7236,
+      "end": 52.0454
+    },
+    {
+      "text": "in",
+      "start": 52.0578,
+      "end": 52.1444
+    },
+    {
+      "text": "a",
+      "start": 52.1568,
+      "end": 52.2063
+    },
+    {
+      "text": "cheaper",
+      "start": 52.2187,
+      "end": 52.6024
+    },
+    {
+      "text": "ticket",
+      "start": 52.6147,
+      "end": 53.0232
+    },
+    {
+      "text": "with",
+      "start": 53.1964,
+      "end": 53.3449
+    },
+    {
+      "text": "your",
+      "start": 53.3573,
+      "end": 53.481
+    },
+    {
+      "text": "knees",
+      "start": 53.4935,
+      "end": 53.8524
+    },
+    {
+      "text": "picking",
+      "start": 53.8648,
+      "end": 54.2113
+    },
+    {
+      "text": "up",
+      "start": 54.2236,
+      "end": 54.3597
+    },
+    {
+      "text": "the",
+      "start": 54.3722,
+      "end": 54.4712
+    },
+    {
+      "text": "difference",
+      "start": 54.4835,
+      "end": 55.1023
+    }
+  ],
+  "total_audio": 56.128,
+  "speech_end": 55.1023
+}

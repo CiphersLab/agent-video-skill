@@ -1,0 +1,1175 @@
+{
+  "title": "Rich Side vs Poor Side: School Lock-In Showdown",
+  "provider": "edge-tts",
+  "voice": "en-US-JennyNeural",
+  "rate": "-12%",
+  "pitch": "+0Hz",
+  "duration": 60.0,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Two schools. One giant lock-in. And the only rule is: nobody leaves until morning.",
+      "file": "audio/scene1_hook.wav",
+      "start": 0.0,
+      "audio_dur": 8.664,
+      "speech_end": 7.6704,
+      "words": [
+        {
+          "text": "Two",
+          "start": 0.1068,
+          "end": 0.3483
+        },
+        {
+          "text": "schools",
+          "start": 0.3625,
+          "end": 1.1295
+        },
+        {
+          "text": "One",
+          "start": 2.1165,
+          "end": 2.4432
+        },
+        {
+          "text": "giant",
+          "start": 2.4574,
+          "end": 2.8409
+        },
+        {
+          "text": "lock-in",
+          "start": 2.8551,
+          "end": 3.4943
+        },
+        {
+          "text": "And",
+          "start": 4.4744,
+          "end": 4.6591
+        },
+        {
+          "text": "the",
+          "start": 4.6733,
+          "end": 4.8011
+        },
+        {
+          "text": "only",
+          "start": 4.8153,
+          "end": 5.1562
+        },
+        {
+          "text": "rule",
+          "start": 5.1705,
+          "end": 5.4972
+        },
+        {
+          "text": "is",
+          "start": 5.5114,
+          "end": 5.8807
+        },
+        {
+          "text": "nobody",
+          "start": 6.0511,
+          "end": 6.5057
+        },
+        {
+          "text": "leaves",
+          "start": 6.5199,
+          "end": 6.804
+        },
+        {
+          "text": "until",
+          "start": 6.8182,
+          "end": 7.1022
+        },
+        {
+          "text": "morning",
+          "start": 7.1165,
+          "end": 7.6704
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "text": "On the left, the Luxe Academy kids. Brand-new sneakers, matching backpacks, and a supply room stacked with snacks. On the right, the Valley High crew. Duct-taped shoes, one flashlight, and a plan.",
+      "file": "audio/scene2_body.wav",
+      "start": 8.824,
+      "audio_dur": 17.568,
+      "speech_end": 25.4007,
+      "words": [
+        {
+          "text": "On",
+          "start": 8.9308,
+          "end": 9.1297
+        },
+        {
+          "text": "the",
+          "start": 9.1439,
+          "end": 9.2433
+        },
+        {
+          "text": "left",
+          "start": 9.2575,
+          "end": 9.7405
+        },
+        {
+          "text": "the",
+          "start": 9.8825,
+          "end": 10.0104
+        },
+        {
+          "text": "Luxe",
+          "start": 10.0246,
+          "end": 10.3513
+        },
+        {
+          "text": "Academy",
+          "start": 10.3655,
+          "end": 10.9194
+        },
+        {
+          "text": "kids",
+          "start": 10.9337,
+          "end": 11.6155
+        },
+        {
+          "text": "Brand-new",
+          "start": 12.6024,
+          "end": 13.0996
+        },
+        {
+          "text": "sneakers",
+          "start": 13.1138,
+          "end": 13.824
+        },
+        {
+          "text": "matching",
+          "start": 13.9518,
+          "end": 14.4064
+        },
+        {
+          "text": "backpacks",
+          "start": 14.4206,
+          "end": 15.216
+        },
+        {
+          "text": "and",
+          "start": 15.4149,
+          "end": 15.557
+        },
+        {
+          "text": "a",
+          "start": 15.5712,
+          "end": 15.628
+        },
+        {
+          "text": "supply",
+          "start": 15.6422,
+          "end": 16.1535
+        },
+        {
+          "text": "room",
+          "start": 16.1678,
+          "end": 16.4802
+        },
+        {
+          "text": "stacked",
+          "start": 16.4945,
+          "end": 16.9064
+        },
+        {
+          "text": "with",
+          "start": 16.9206,
+          "end": 17.0484
+        },
+        {
+          "text": "snacks",
+          "start": 17.0626,
+          "end": 17.8155
+        },
+        {
+          "text": "On",
+          "start": 18.7956,
+          "end": 18.9945
+        },
+        {
+          "text": "the",
+          "start": 19.0087,
+          "end": 19.1081
+        },
+        {
+          "text": "right",
+          "start": 19.1223,
+          "end": 19.5342
+        },
+        {
+          "text": "the",
+          "start": 19.7189,
+          "end": 19.8325
+        },
+        {
+          "text": "Valley",
+          "start": 19.8467,
+          "end": 20.216
+        },
+        {
+          "text": "High",
+          "start": 20.2302,
+          "end": 20.4717
+        },
+        {
+          "text": "crew",
+          "start": 20.4859,
+          "end": 21.0683
+        },
+        {
+          "text": "Duct-taped",
+          "start": 22.0484,
+          "end": 22.6308
+        },
+        {
+          "text": "shoes",
+          "start": 22.645,
+          "end": 23.2274
+        },
+        {
+          "text": "one",
+          "start": 23.3695,
+          "end": 23.6251
+        },
+        {
+          "text": "flashlight",
+          "start": 23.6393,
+          "end": 24.4064
+        },
+        {
+          "text": "and",
+          "start": 24.591,
+          "end": 24.7047
+        },
+        {
+          "text": "a",
+          "start": 24.7189,
+          "end": 24.7757
+        },
+        {
+          "text": "plan",
+          "start": 24.7899,
+          "end": 25.4007
+        }
+      ]
+    },
+    {
+      "id": "body2",
+      "text": "At midnight, the power goes out. The rich side has flashlights that need batteries nobody brought. The Valley crew pops open the vending machine with a hairpin, lights a glow stick, and shares the map.",
+      "file": "audio/scene3_body2.wav",
+      "start": 26.552,
+      "audio_dur": 15.216,
+      "speech_end": 40.785,
+      "words": [
+        {
+          "text": "At",
+          "start": 26.6588,
+          "end": 26.8577
+        },
+        {
+          "text": "midnight",
+          "start": 26.8719,
+          "end": 27.4542
+        },
+        {
+          "text": "the",
+          "start": 27.6389,
+          "end": 27.7525
+        },
+        {
+          "text": "power",
+          "start": 27.7668,
+          "end": 28.1503
+        },
+        {
+          "text": "goes",
+          "start": 28.1645,
+          "end": 28.4344
+        },
+        {
+          "text": "out",
+          "start": 28.4486,
+          "end": 28.9173
+        },
+        {
+          "text": "The",
+          "start": 29.9043,
+          "end": 30.0747
+        },
+        {
+          "text": "rich",
+          "start": 30.0889,
+          "end": 30.3588
+        },
+        {
+          "text": "side",
+          "start": 30.373,
+          "end": 30.7282
+        },
+        {
+          "text": "has",
+          "start": 30.7423,
+          "end": 30.9412
+        },
+        {
+          "text": "flashlights",
+          "start": 30.9554,
+          "end": 31.7225
+        },
+        {
+          "text": "that",
+          "start": 31.7367,
+          "end": 31.8929
+        },
+        {
+          "text": "need",
+          "start": 31.9071,
+          "end": 32.1344
+        },
+        {
+          "text": "batteries",
+          "start": 32.1486,
+          "end": 32.6884
+        },
+        {
+          "text": "nobody",
+          "start": 32.7026,
+          "end": 33.1145
+        },
+        {
+          "text": "brought",
+          "start": 33.1287,
+          "end": 33.7111
+        },
+        {
+          "text": "The",
+          "start": 34.6912,
+          "end": 34.8475
+        },
+        {
+          "text": "Valley",
+          "start": 34.8617,
+          "end": 35.2452
+        },
+        {
+          "text": "crew",
+          "start": 35.2594,
+          "end": 35.5292
+        },
+        {
+          "text": "pops",
+          "start": 35.5435,
+          "end": 35.927
+        },
+        {
+          "text": "open",
+          "start": 35.9412,
+          "end": 36.2253
+        },
+        {
+          "text": "the",
+          "start": 36.2395,
+          "end": 36.3389
+        },
+        {
+          "text": "vending",
+          "start": 36.3531,
+          "end": 36.7508
+        },
+        {
+          "text": "machine",
+          "start": 36.7651,
+          "end": 37.1912
+        },
+        {
+          "text": "with",
+          "start": 37.2054,
+          "end": 37.3475
+        },
+        {
+          "text": "a",
+          "start": 37.3617,
+          "end": 37.4043
+        },
+        {
+          "text": "hairpin",
+          "start": 37.4185,
+          "end": 38.015
+        },
+        {
+          "text": "lights",
+          "start": 38.2708,
+          "end": 38.5406
+        },
+        {
+          "text": "a",
+          "start": 38.5548,
+          "end": 38.6259
+        },
+        {
+          "text": "glow",
+          "start": 38.6401,
+          "end": 38.91
+        },
+        {
+          "text": "stick",
+          "start": 38.9242,
+          "end": 39.4497
+        },
+        {
+          "text": "and",
+          "start": 39.677,
+          "end": 39.7764
+        },
+        {
+          "text": "shares",
+          "start": 39.7906,
+          "end": 40.16
+        },
+        {
+          "text": "the",
+          "start": 40.1742,
+          "end": 40.2736
+        },
+        {
+          "text": "map",
+          "start": 40.2878,
+          "end": 40.785
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "text": "When the doors unlock at sunrise, the scoreboard doesn't care what's in your backpack. It only asks who's still smiling. And that's the thing nobody on the rich side saw coming.",
+      "file": "audio/scene4_finish.wav",
+      "start": 41.928,
+      "audio_dur": 13.176,
+      "speech_end": 54.1155,
+      "words": [
+        {
+          "text": "When",
+          "start": 42.0348,
+          "end": 42.2195
+        },
+        {
+          "text": "the",
+          "start": 42.2337,
+          "end": 42.3473
+        },
+        {
+          "text": "doors",
+          "start": 42.3615,
+          "end": 42.7025
+        },
+        {
+          "text": "unlock",
+          "start": 42.7166,
+          "end": 43.157
+        },
+        {
+          "text": "at",
+          "start": 43.1712,
+          "end": 43.299
+        },
+        {
+          "text": "sunrise",
+          "start": 43.3132,
+          "end": 44.066
+        },
+        {
+          "text": "the",
+          "start": 44.1939,
+          "end": 44.3075
+        },
+        {
+          "text": "scoreboard",
+          "start": 44.3217,
+          "end": 44.9183
+        },
+        {
+          "text": "doesn't",
+          "start": 44.9325,
+          "end": 45.2877
+        },
+        {
+          "text": "care",
+          "start": 45.3019,
+          "end": 45.6002
+        },
+        {
+          "text": "what's",
+          "start": 45.6144,
+          "end": 45.87
+        },
+        {
+          "text": "in",
+          "start": 45.8842,
+          "end": 45.9837
+        },
+        {
+          "text": "your",
+          "start": 45.9979,
+          "end": 46.1257
+        },
+        {
+          "text": "backpack",
+          "start": 46.1399,
+          "end": 46.9638
+        },
+        {
+          "text": "It",
+          "start": 47.9507,
+          "end": 48.1354
+        },
+        {
+          "text": "only",
+          "start": 48.1496,
+          "end": 48.4479
+        },
+        {
+          "text": "asks",
+          "start": 48.4621,
+          "end": 48.874
+        },
+        {
+          "text": "who's",
+          "start": 48.8882,
+          "end": 49.0729
+        },
+        {
+          "text": "still",
+          "start": 49.0871,
+          "end": 49.3427
+        },
+        {
+          "text": "smiling",
+          "start": 49.357,
+          "end": 50.0956
+        },
+        {
+          "text": "And",
+          "start": 51.0757,
+          "end": 51.2462
+        },
+        {
+          "text": "that's",
+          "start": 51.2604,
+          "end": 51.5445
+        },
+        {
+          "text": "the",
+          "start": 51.5587,
+          "end": 51.6581
+        },
+        {
+          "text": "thing",
+          "start": 51.6723,
+          "end": 51.8996
+        },
+        {
+          "text": "nobody",
+          "start": 51.9138,
+          "end": 52.3541
+        },
+        {
+          "text": "on",
+          "start": 52.3683,
+          "end": 52.4962
+        },
+        {
+          "text": "the",
+          "start": 52.5104,
+          "end": 52.6098
+        },
+        {
+          "text": "rich",
+          "start": 52.624,
+          "end": 52.8939
+        },
+        {
+          "text": "side",
+          "start": 52.9081,
+          "end": 53.2917
+        },
+        {
+          "text": "saw",
+          "start": 53.3058,
+          "end": 53.5047
+        },
+        {
+          "text": "coming",
+          "start": 53.5189,
+          "end": 54.1155
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Two",
+      "start": 0.1068,
+      "end": 0.3483
+    },
+    {
+      "text": "schools",
+      "start": 0.3625,
+      "end": 1.1295
+    },
+    {
+      "text": "One",
+      "start": 2.1165,
+      "end": 2.4432
+    },
+    {
+      "text": "giant",
+      "start": 2.4574,
+      "end": 2.8409
+    },
+    {
+      "text": "lock-in",
+      "start": 2.8551,
+      "end": 3.4943
+    },
+    {
+      "text": "And",
+      "start": 4.4744,
+      "end": 4.6591
+    },
+    {
+      "text": "the",
+      "start": 4.6733,
+      "end": 4.8011
+    },
+    {
+      "text": "only",
+      "start": 4.8153,
+      "end": 5.1562
+    },
+    {
+      "text": "rule",
+      "start": 5.1705,
+      "end": 5.4972
+    },
+    {
+      "text": "is",
+      "start": 5.5114,
+      "end": 5.8807
+    },
+    {
+      "text": "nobody",
+      "start": 6.0511,
+      "end": 6.5057
+    },
+    {
+      "text": "leaves",
+      "start": 6.5199,
+      "end": 6.804
+    },
+    {
+      "text": "until",
+      "start": 6.8182,
+      "end": 7.1022
+    },
+    {
+      "text": "morning",
+      "start": 7.1165,
+      "end": 7.6704
+    },
+    {
+      "text": "On",
+      "start": 8.9308,
+      "end": 9.1297
+    },
+    {
+      "text": "the",
+      "start": 9.1439,
+      "end": 9.2433
+    },
+    {
+      "text": "left",
+      "start": 9.2575,
+      "end": 9.7405
+    },
+    {
+      "text": "the",
+      "start": 9.8825,
+      "end": 10.0104
+    },
+    {
+      "text": "Luxe",
+      "start": 10.0246,
+      "end": 10.3513
+    },
+    {
+      "text": "Academy",
+      "start": 10.3655,
+      "end": 10.9194
+    },
+    {
+      "text": "kids",
+      "start": 10.9337,
+      "end": 11.6155
+    },
+    {
+      "text": "Brand-new",
+      "start": 12.6024,
+      "end": 13.0996
+    },
+    {
+      "text": "sneakers",
+      "start": 13.1138,
+      "end": 13.824
+    },
+    {
+      "text": "matching",
+      "start": 13.9518,
+      "end": 14.4064
+    },
+    {
+      "text": "backpacks",
+      "start": 14.4206,
+      "end": 15.216
+    },
+    {
+      "text": "and",
+      "start": 15.4149,
+      "end": 15.557
+    },
+    {
+      "text": "a",
+      "start": 15.5712,
+      "end": 15.628
+    },
+    {
+      "text": "supply",
+      "start": 15.6422,
+      "end": 16.1535
+    },
+    {
+      "text": "room",
+      "start": 16.1678,
+      "end": 16.4802
+    },
+    {
+      "text": "stacked",
+      "start": 16.4945,
+      "end": 16.9064
+    },
+    {
+      "text": "with",
+      "start": 16.9206,
+      "end": 17.0484
+    },
+    {
+      "text": "snacks",
+      "start": 17.0626,
+      "end": 17.8155
+    },
+    {
+      "text": "On",
+      "start": 18.7956,
+      "end": 18.9945
+    },
+    {
+      "text": "the",
+      "start": 19.0087,
+      "end": 19.1081
+    },
+    {
+      "text": "right",
+      "start": 19.1223,
+      "end": 19.5342
+    },
+    {
+      "text": "the",
+      "start": 19.7189,
+      "end": 19.8325
+    },
+    {
+      "text": "Valley",
+      "start": 19.8467,
+      "end": 20.216
+    },
+    {
+      "text": "High",
+      "start": 20.2302,
+      "end": 20.4717
+    },
+    {
+      "text": "crew",
+      "start": 20.4859,
+      "end": 21.0683
+    },
+    {
+      "text": "Duct-taped",
+      "start": 22.0484,
+      "end": 22.6308
+    },
+    {
+      "text": "shoes",
+      "start": 22.645,
+      "end": 23.2274
+    },
+    {
+      "text": "one",
+      "start": 23.3695,
+      "end": 23.6251
+    },
+    {
+      "text": "flashlight",
+      "start": 23.6393,
+      "end": 24.4064
+    },
+    {
+      "text": "and",
+      "start": 24.591,
+      "end": 24.7047
+    },
+    {
+      "text": "a",
+      "start": 24.7189,
+      "end": 24.7757
+    },
+    {
+      "text": "plan",
+      "start": 24.7899,
+      "end": 25.4007
+    },
+    {
+      "text": "At",
+      "start": 26.6588,
+      "end": 26.8577
+    },
+    {
+      "text": "midnight",
+      "start": 26.8719,
+      "end": 27.4542
+    },
+    {
+      "text": "the",
+      "start": 27.6389,
+      "end": 27.7525
+    },
+    {
+      "text": "power",
+      "start": 27.7668,
+      "end": 28.1503
+    },
+    {
+      "text": "goes",
+      "start": 28.1645,
+      "end": 28.4344
+    },
+    {
+      "text": "out",
+      "start": 28.4486,
+      "end": 28.9173
+    },
+    {
+      "text": "The",
+      "start": 29.9043,
+      "end": 30.0747
+    },
+    {
+      "text": "rich",
+      "start": 30.0889,
+      "end": 30.3588
+    },
+    {
+      "text": "side",
+      "start": 30.373,
+      "end": 30.7282
+    },
+    {
+      "text": "has",
+      "start": 30.7423,
+      "end": 30.9412
+    },
+    {
+      "text": "flashlights",
+      "start": 30.9554,
+      "end": 31.7225
+    },
+    {
+      "text": "that",
+      "start": 31.7367,
+      "end": 31.8929
+    },
+    {
+      "text": "need",
+      "start": 31.9071,
+      "end": 32.1344
+    },
+    {
+      "text": "batteries",
+      "start": 32.1486,
+      "end": 32.6884
+    },
+    {
+      "text": "nobody",
+      "start": 32.7026,
+      "end": 33.1145
+    },
+    {
+      "text": "brought",
+      "start": 33.1287,
+      "end": 33.7111
+    },
+    {
+      "text": "The",
+      "start": 34.6912,
+      "end": 34.8475
+    },
+    {
+      "text": "Valley",
+      "start": 34.8617,
+      "end": 35.2452
+    },
+    {
+      "text": "crew",
+      "start": 35.2594,
+      "end": 35.5292
+    },
+    {
+      "text": "pops",
+      "start": 35.5435,
+      "end": 35.927
+    },
+    {
+      "text": "open",
+      "start": 35.9412,
+      "end": 36.2253
+    },
+    {
+      "text": "the",
+      "start": 36.2395,
+      "end": 36.3389
+    },
+    {
+      "text": "vending",
+      "start": 36.3531,
+      "end": 36.7508
+    },
+    {
+      "text": "machine",
+      "start": 36.7651,
+      "end": 37.1912
+    },
+    {
+      "text": "with",
+      "start": 37.2054,
+      "end": 37.3475
+    },
+    {
+      "text": "a",
+      "start": 37.3617,
+      "end": 37.4043
+    },
+    {
+      "text": "hairpin",
+      "start": 37.4185,
+      "end": 38.015
+    },
+    {
+      "text": "lights",
+      "start": 38.2708,
+      "end": 38.5406
+    },
+    {
+      "text": "a",
+      "start": 38.5548,
+      "end": 38.6259
+    },
+    {
+      "text": "glow",
+      "start": 38.6401,
+      "end": 38.91
+    },
+    {
+      "text": "stick",
+      "start": 38.9242,
+      "end": 39.4497
+    },
+    {
+      "text": "and",
+      "start": 39.677,
+      "end": 39.7764
+    },
+    {
+      "text": "shares",
+      "start": 39.7906,
+      "end": 40.16
+    },
+    {
+      "text": "the",
+      "start": 40.1742,
+      "end": 40.2736
+    },
+    {
+      "text": "map",
+      "start": 40.2878,
+      "end": 40.785
+    },
+    {
+      "text": "When",
+      "start": 42.0348,
+      "end": 42.2195
+    },
+    {
+      "text": "the",
+      "start": 42.2337,
+      "end": 42.3473
+    },
+    {
+      "text": "doors",
+      "start": 42.3615,
+      "end": 42.7025
+    },
+    {
+      "text": "unlock",
+      "start": 42.7166,
+      "end": 43.157
+    },
+    {
+      "text": "at",
+      "start": 43.1712,
+      "end": 43.299
+    },
+    {
+      "text": "sunrise",
+      "start": 43.3132,
+      "end": 44.066
+    },
+    {
+      "text": "the",
+      "start": 44.1939,
+      "end": 44.3075
+    },
+    {
+      "text": "scoreboard",
+      "start": 44.3217,
+      "end": 44.9183
+    },
+    {
+      "text": "doesn't",
+      "start": 44.9325,
+      "end": 45.2877
+    },
+    {
+      "text": "care",
+      "start": 45.3019,
+      "end": 45.6002
+    },
+    {
+      "text": "what's",
+      "start": 45.6144,
+      "end": 45.87
+    },
+    {
+      "text": "in",
+      "start": 45.8842,
+      "end": 45.9837
+    },
+    {
+      "text": "your",
+      "start": 45.9979,
+      "end": 46.1257
+    },
+    {
+      "text": "backpack",
+      "start": 46.1399,
+      "end": 46.9638
+    },
+    {
+      "text": "It",
+      "start": 47.9507,
+      "end": 48.1354
+    },
+    {
+      "text": "only",
+      "start": 48.1496,
+      "end": 48.4479
+    },
+    {
+      "text": "asks",
+      "start": 48.4621,
+      "end": 48.874
+    },
+    {
+      "text": "who's",
+      "start": 48.8882,
+      "end": 49.0729
+    },
+    {
+      "text": "still",
+      "start": 49.0871,
+      "end": 49.3427
+    },
+    {
+      "text": "smiling",
+      "start": 49.357,
+      "end": 50.0956
+    },
+    {
+      "text": "And",
+      "start": 51.0757,
+      "end": 51.2462
+    },
+    {
+      "text": "that's",
+      "start": 51.2604,
+      "end": 51.5445
+    },
+    {
+      "text": "the",
+      "start": 51.5587,
+      "end": 51.6581
+    },
+    {
+      "text": "thing",
+      "start": 51.6723,
+      "end": 51.8996
+    },
+    {
+      "text": "nobody",
+      "start": 51.9138,
+      "end": 52.3541
+    },
+    {
+      "text": "on",
+      "start": 52.3683,
+      "end": 52.4962
+    },
+    {
+      "text": "the",
+      "start": 52.5104,
+      "end": 52.6098
+    },
+    {
+      "text": "rich",
+      "start": 52.624,
+      "end": 52.8939
+    },
+    {
+      "text": "side",
+      "start": 52.9081,
+      "end": 53.2917
+    },
+    {
+      "text": "saw",
+      "start": 53.3058,
+      "end": 53.5047
+    },
+    {
+      "text": "coming",
+      "start": 53.5189,
+      "end": 54.1155
+    }
+  ],
+  "total_audio": 55.264,
+  "speech_end": 54.1155
+}

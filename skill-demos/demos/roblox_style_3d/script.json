@@ -1,0 +1,23 @@
+{
+  "title": "Rich Side vs Poor Side: School Lock-In Showdown",
+  "voice": "en-US-JennyNeural",
+  "mix": "blocky",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Two schools. One giant lock-in. And the only rule is: nobody leaves until morning."
+    },
+    {
+      "id": "body",
+      "text": "On the left, the Luxe Academy kids. Brand-new sneakers, matching backpacks, and a supply room stacked with snacks. On the right, the Valley High crew. Duct-taped shoes, one flashlight, and a plan."
+    },
+    {
+      "id": "body2",
+      "text": "At midnight, the power goes out. The rich side has flashlights that need batteries nobody brought. The Valley crew pops open the vending machine with a hairpin, lights a glow stick, and shares the map."
+    },
+    {
+      "id": "finish",
+      "text": "When the doors unlock at sunrise, the scoreboard doesn't care what's in your backpack. It only asks who's still smiling. And that's the thing nobody on the rich side saw coming."
+    }
+  ]
+}

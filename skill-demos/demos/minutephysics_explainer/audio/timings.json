@@ -1,0 +1,1605 @@
+{
+  "title": "The Two-Fuse 45-Minute Timer",
+  "provider": "edge-tts",
+  "voice": "en-US-BrianNeural",
+  "rate": "-12%",
+  "pitch": "+0Hz",
+  "duration": 60.0,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You have two fuses. Each one takes exactly one hour to burn from end to end. But they don't burn evenly. How do you measure forty-five minutes?",
+      "file": "audio/scene1_hook.wav",
+      "start": 0.0,
+      "audio_dur": 10.128,
+      "speech_end": 9.7091,
+      "words": [
+        {
+          "text": "You",
+          "start": 0.1,
+          "end": 0.3131
+        },
+        {
+          "text": "have",
+          "start": 0.3273,
+          "end": 0.512
+        },
+        {
+          "text": "two",
+          "start": 0.5261,
+          "end": 0.7534
+        },
+        {
+          "text": "fuses",
+          "start": 0.7676,
+          "end": 1.421
+        },
+        {
+          "text": "Each",
+          "start": 1.8398,
+          "end": 2.1239
+        },
+        {
+          "text": "one",
+          "start": 2.1381,
+          "end": 2.3795
+        },
+        {
+          "text": "takes",
+          "start": 2.3937,
+          "end": 2.7062
+        },
+        {
+          "text": "exactly",
+          "start": 2.7205,
+          "end": 3.3739
+        },
+        {
+          "text": "one",
+          "start": 3.3881,
+          "end": 3.6864
+        },
+        {
+          "text": "hour",
+          "start": 3.7006,
+          "end": 4.0841
+        },
+        {
+          "text": "to",
+          "start": 4.0983,
+          "end": 4.1977
+        },
+        {
+          "text": "burn",
+          "start": 4.2119,
+          "end": 4.5386
+        },
+        {
+          "text": "from",
+          "start": 4.5528,
+          "end": 4.7659
+        },
+        {
+          "text": "end",
+          "start": 4.8369,
+          "end": 5.121
+        },
+        {
+          "text": "to",
+          "start": 5.1352,
+          "end": 5.2204
+        },
+        {
+          "text": "end",
+          "start": 5.2347,
+          "end": 5.6324
+        },
+        {
+          "text": "But",
+          "start": 6.0443,
+          "end": 6.2432
+        },
+        {
+          "text": "they",
+          "start": 6.2574,
+          "end": 6.3568
+        },
+        {
+          "text": "don't",
+          "start": 6.371,
+          "end": 6.5699
+        },
+        {
+          "text": "burn",
+          "start": 6.5841,
+          "end": 6.8255
+        },
+        {
+          "text": "evenly",
+          "start": 6.8682,
+          "end": 7.3795
+        },
+        {
+          "text": "How",
+          "start": 7.7915,
+          "end": 7.9903
+        },
+        {
+          "text": "do",
+          "start": 8.0045,
+          "end": 8.0897
+        },
+        {
+          "text": "you",
+          "start": 8.104,
+          "end": 8.2034
+        },
+        {
+          "text": "measure",
+          "start": 8.2176,
+          "end": 8.5727
+        },
+        {
+          "text": "forty-five",
+          "start": 8.5869,
+          "end": 9.2261
+        },
+        {
+          "text": "minutes",
+          "start": 9.2403,
+          "end": 9.7091
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "text": "Most people try cutting one in half. But if the fuse burns unevenly, half a fuse does not mean half an hour. The trick is to think about both ends at once. So instead of measuring the fuse, you light it in more than one place.",
+      "file": "audio/scene2_body.wav",
+      "start": 10.288,
+      "audio_dur": 13.968,
+      "speech_end": 23.8323,
+      "words": [
+        {
+          "text": "Most",
+          "start": 10.388,
+          "end": 10.7573
+        },
+        {
+          "text": "people",
+          "start": 10.7715,
+          "end": 11.0272
+        },
+        {
+          "text": "try",
+          "start": 11.0414,
+          "end": 11.2829
+        },
+        {
+          "text": "cutting",
+          "start": 11.2971,
+          "end": 11.6238
+        },
+        {
+          "text": "one",
+          "start": 11.638,
+          "end": 11.7943
+        },
+        {
+          "text": "in",
+          "start": 11.8085,
+          "end": 11.9079
+        },
+        {
+          "text": "half",
+          "start": 11.9221,
+          "end": 12.2914
+        },
+        {
+          "text": "But",
+          "start": 12.7102,
+          "end": 12.909
+        },
+        {
+          "text": "if",
+          "start": 12.9232,
+          "end": 13.0084
+        },
+        {
+          "text": "the",
+          "start": 13.0227,
+          "end": 13.1079
+        },
+        {
+          "text": "fuse",
+          "start": 13.1221,
+          "end": 13.4772
+        },
+        {
+          "text": "burns",
+          "start": 13.4914,
+          "end": 13.8607
+        },
+        {
+          "text": "unevenly",
+          "start": 13.8749,
+          "end": 14.4999
+        },
+        {
+          "text": "half",
+          "start": 14.5425,
+          "end": 14.7272
+        },
+        {
+          "text": "a",
+          "start": 14.7414,
+          "end": 14.7982
+        },
+        {
+          "text": "fuse",
+          "start": 14.8124,
+          "end": 15.2101
+        },
+        {
+          "text": "does",
+          "start": 15.2244,
+          "end": 15.409
+        },
+        {
+          "text": "not",
+          "start": 15.4232,
+          "end": 15.6789
+        },
+        {
+          "text": "mean",
+          "start": 15.6931,
+          "end": 15.8636
+        },
+        {
+          "text": "half",
+          "start": 15.8778,
+          "end": 16.1192
+        },
+        {
+          "text": "an",
+          "start": 16.1335,
+          "end": 16.2329
+        },
+        {
+          "text": "hour",
+          "start": 16.2471,
+          "end": 16.659
+        },
+        {
+          "text": "The",
+          "start": 17.071,
+          "end": 17.2556
+        },
+        {
+          "text": "trick",
+          "start": 17.2698,
+          "end": 17.5539
+        },
+        {
+          "text": "is",
+          "start": 17.5681,
+          "end": 17.696
+        },
+        {
+          "text": "to",
+          "start": 17.7102,
+          "end": 17.8096
+        },
+        {
+          "text": "think",
+          "start": 17.8238,
+          "end": 18.1079
+        },
+        {
+          "text": "about",
+          "start": 18.1363,
+          "end": 18.4204
+        },
+        {
+          "text": "both",
+          "start": 18.4346,
+          "end": 18.7613
+        },
+        {
+          "text": "ends",
+          "start": 18.7755,
+          "end": 19.0454
+        },
+        {
+          "text": "at",
+          "start": 19.0596,
+          "end": 19.1306
+        },
+        {
+          "text": "once",
+          "start": 19.1448,
+          "end": 19.5994
+        },
+        {
+          "text": "So",
+          "start": 20.0113,
+          "end": 20.3522
+        },
+        {
+          "text": "instead",
+          "start": 20.3664,
+          "end": 20.7073
+        },
+        {
+          "text": "of",
+          "start": 20.7215,
+          "end": 20.8067
+        },
+        {
+          "text": "measuring",
+          "start": 20.821,
+          "end": 21.3039
+        },
+        {
+          "text": "the",
+          "start": 21.3181,
+          "end": 21.4175
+        },
+        {
+          "text": "fuse",
+          "start": 21.4318,
+          "end": 21.9147
+        },
+        {
+          "text": "you",
+          "start": 21.9431,
+          "end": 22.0994
+        },
+        {
+          "text": "light",
+          "start": 22.1136,
+          "end": 22.355
+        },
+        {
+          "text": "it",
+          "start": 22.3693,
+          "end": 22.4687
+        },
+        {
+          "text": "in",
+          "start": 22.4829,
+          "end": 22.6107
+        },
+        {
+          "text": "more",
+          "start": 22.6249,
+          "end": 22.8664
+        },
+        {
+          "text": "than",
+          "start": 22.8806,
+          "end": 23.0795
+        },
+        {
+          "text": "one",
+          "start": 23.0937,
+          "end": 23.321
+        },
+        {
+          "text": "place",
+          "start": 23.3352,
+          "end": 23.8323
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "text": "Light fuse one at both ends, and fuse two at only one end. Since fuse one is burning from both sides, it finishes in exactly thirty minutes. The moment it goes out, fuse two has been burning for thirty minutes, so thirty minutes of its total one hour remain. Light its other end now, and it finishes in fifteen minutes. Thirty plus fifteen, forty-five.",
+      "file": "audio/scene3_proof.wav",
+      "start": 24.416,
+      "audio_dur": 23.424,
+      "speech_end": 47.4205,
+      "words": [
+        {
+          "text": "Light",
+          "start": 24.516,
+          "end": 24.8285
+        },
+        {
+          "text": "fuse",
+          "start": 24.8427,
+          "end": 25.1694
+        },
+        {
+          "text": "one",
+          "start": 25.1836,
+          "end": 25.3541
+        },
+        {
+          "text": "at",
+          "start": 25.3683,
+          "end": 25.4535
+        },
+        {
+          "text": "both",
+          "start": 25.4677,
+          "end": 25.7376
+        },
+        {
+          "text": "ends",
+          "start": 25.7518,
+          "end": 26.1211
+        },
+        {
+          "text": "and",
+          "start": 26.1637,
+          "end": 26.3057
+        },
+        {
+          "text": "fuse",
+          "start": 26.32,
+          "end": 26.7035
+        },
+        {
+          "text": "two",
+          "start": 26.7177,
+          "end": 26.9734
+        },
+        {
+          "text": "at",
+          "start": 26.9876,
+          "end": 27.1154
+        },
+        {
+          "text": "only",
+          "start": 27.1296,
+          "end": 27.3853
+        },
+        {
+          "text": "one",
+          "start": 27.3995,
+          "end": 27.641
+        },
+        {
+          "text": "end",
+          "start": 27.6552,
+          "end": 28.0103
+        },
+        {
+          "text": "Since",
+          "start": 28.4291,
+          "end": 28.8552
+        },
+        {
+          "text": "fuse",
+          "start": 28.8694,
+          "end": 29.2245
+        },
+        {
+          "text": "one",
+          "start": 29.2387,
+          "end": 29.537
+        },
+        {
+          "text": "is",
+          "start": 29.5512,
+          "end": 29.7359
+        },
+        {
+          "text": "burning",
+          "start": 29.7501,
+          "end": 30.1478
+        },
+        {
+          "text": "from",
+          "start": 30.162,
+          "end": 30.3467
+        },
+        {
+          "text": "both",
+          "start": 30.3609,
+          "end": 30.6734
+        },
+        {
+          "text": "sides",
+          "start": 30.6876,
+          "end": 31.2842
+        },
+        {
+          "text": "it",
+          "start": 31.3268,
+          "end": 31.4688
+        },
+        {
+          "text": "finishes",
+          "start": 31.483,
+          "end": 31.9944
+        },
+        {
+          "text": "in",
+          "start": 32.0086,
+          "end": 32.1933
+        },
+        {
+          "text": "exactly",
+          "start": 32.2075,
+          "end": 32.804
+        },
+        {
+          "text": "thirty",
+          "start": 32.8183,
+          "end": 33.1876
+        },
+        {
+          "text": "minutes",
+          "start": 33.2018,
+          "end": 33.6847
+        },
+        {
+          "text": "The",
+          "start": 34.0967,
+          "end": 34.2529
+        },
+        {
+          "text": "moment",
+          "start": 34.2671,
+          "end": 34.6648
+        },
+        {
+          "text": "it",
+          "start": 34.6791,
+          "end": 34.7501
+        },
+        {
+          "text": "goes",
+          "start": 34.7643,
+          "end": 35.091
+        },
+        {
+          "text": "out",
+          "start": 35.1052,
+          "end": 35.3751
+        },
+        {
+          "text": "fuse",
+          "start": 35.4177,
+          "end": 35.8154
+        },
+        {
+          "text": "two",
+          "start": 35.8296,
+          "end": 36.0711
+        },
+        {
+          "text": "has",
+          "start": 36.0853,
+          "end": 36.27
+        },
+        {
+          "text": "been",
+          "start": 36.2842,
+          "end": 36.4546
+        },
+        {
+          "text": "burning",
+          "start": 36.4688,
+          "end": 36.8524
+        },
+        {
+          "text": "for",
+          "start": 36.8666,
+          "end": 37.0228
+        },
+        {
+          "text": "thirty",
+          "start": 37.037,
+          "end": 37.4064
+        },
+        {
+          "text": "minutes",
+          "start": 37.4205,
+          "end": 37.9319
+        },
+        {
+          "text": "so",
+          "start": 38.0313,
+          "end": 38.2586
+        },
+        {
+          "text": "thirty",
+          "start": 38.2728,
+          "end": 38.6705
+        },
+        {
+          "text": "minutes",
+          "start": 38.6848,
+          "end": 39.0967
+        },
+        {
+          "text": "of",
+          "start": 39.1109,
+          "end": 39.2103
+        },
+        {
+          "text": "its",
+          "start": 39.2245,
+          "end": 39.3524
+        },
+        {
+          "text": "total",
+          "start": 39.3666,
+          "end": 39.7643
+        },
+        {
+          "text": "one",
+          "start": 39.7785,
+          "end": 40.0768
+        },
+        {
+          "text": "hour",
+          "start": 40.091,
+          "end": 40.4319
+        },
+        {
+          "text": "remain",
+          "start": 40.4461,
+          "end": 40.9149
+        },
+        {
+          "text": "Light",
+          "start": 41.3268,
+          "end": 41.6251
+        },
+        {
+          "text": "its",
+          "start": 41.6393,
+          "end": 41.7813
+        },
+        {
+          "text": "other",
+          "start": 41.7955,
+          "end": 42.108
+        },
+        {
+          "text": "end",
+          "start": 42.1223,
+          "end": 42.3069
+        },
+        {
+          "text": "now",
+          "start": 42.3211,
+          "end": 42.6194
+        },
+        {
+          "text": "and",
+          "start": 42.662,
+          "end": 42.8041
+        },
+        {
+          "text": "it",
+          "start": 42.8183,
+          "end": 42.9035
+        },
+        {
+          "text": "finishes",
+          "start": 42.9177,
+          "end": 43.4149
+        },
+        {
+          "text": "in",
+          "start": 43.4291,
+          "end": 43.6137
+        },
+        {
+          "text": "fifteen",
+          "start": 43.6279,
+          "end": 44.2245
+        },
+        {
+          "text": "minutes",
+          "start": 44.2387,
+          "end": 44.679
+        },
+        {
+          "text": "Thirty",
+          "start": 45.091,
+          "end": 45.4887
+        },
+        {
+          "text": "plus",
+          "start": 45.5029,
+          "end": 45.858
+        },
+        {
+          "text": "fifteen",
+          "start": 45.8723,
+          "end": 46.5399
+        },
+        {
+          "text": "forty-five",
+          "start": 46.6677,
+          "end": 47.4205
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "text": "You don't need a ruler. You just need to stop thinking about length, and start thinking about time.",
+      "file": "audio/scene4_finish.wav",
+      "start": 48.0,
+      "audio_dur": 5.664,
+      "speech_end": 53.2488,
+      "words": [
+        {
+          "text": "You",
+          "start": 48.1,
+          "end": 48.2989
+        },
+        {
+          "text": "don't",
+          "start": 48.3131,
+          "end": 48.5262
+        },
+        {
+          "text": "need",
+          "start": 48.5403,
+          "end": 48.6966
+        },
+        {
+          "text": "a",
+          "start": 48.7108,
+          "end": 48.7534
+        },
+        {
+          "text": "ruler",
+          "start": 48.7676,
+          "end": 49.2364
+        },
+        {
+          "text": "You",
+          "start": 49.6551,
+          "end": 49.854
+        },
+        {
+          "text": "just",
+          "start": 49.8682,
+          "end": 50.0812
+        },
+        {
+          "text": "need",
+          "start": 50.0955,
+          "end": 50.2233
+        },
+        {
+          "text": "to",
+          "start": 50.2375,
+          "end": 50.3227
+        },
+        {
+          "text": "stop",
+          "start": 50.3369,
+          "end": 50.6494
+        },
+        {
+          "text": "thinking",
+          "start": 50.6636,
+          "end": 51.0045
+        },
+        {
+          "text": "about",
+          "start": 51.0187,
+          "end": 51.2744
+        },
+        {
+          "text": "length",
+          "start": 51.2886,
+          "end": 51.658
+        },
+        {
+          "text": "and",
+          "start": 51.729,
+          "end": 51.8852
+        },
+        {
+          "text": "start",
+          "start": 51.8994,
+          "end": 52.1977
+        },
+        {
+          "text": "thinking",
+          "start": 52.2119,
+          "end": 52.5386
+        },
+        {
+          "text": "about",
+          "start": 52.5528,
+          "end": 52.8227
+        },
+        {
+          "text": "time",
+          "start": 52.8369,
+          "end": 53.2488
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "You",
+      "start": 0.1,
+      "end": 0.3131
+    },
+    {
+      "text": "have",
+      "start": 0.3273,
+      "end": 0.512
+    },
+    {
+      "text": "two",
+      "start": 0.5261,
+      "end": 0.7534
+    },
+    {
+      "text": "fuses",
+      "start": 0.7676,
+      "end": 1.421
+    },
+    {
+      "text": "Each",
+      "start": 1.8398,
+      "end": 2.1239
+    },
+    {
+      "text": "one",
+      "start": 2.1381,
+      "end": 2.3795
+    },
+    {
+      "text": "takes",
+      "start": 2.3937,
+      "end": 2.7062
+    },
+    {
+      "text": "exactly",
+      "start": 2.7205,
+      "end": 3.3739
+    },
+    {
+      "text": "one",
+      "start": 3.3881,
+      "end": 3.6864
+    },
+    {
+      "text": "hour",
+      "start": 3.7006,
+      "end": 4.0841
+    },
+    {
+      "text": "to",
+      "start": 4.0983,
+      "end": 4.1977
+    },
+    {
+      "text": "burn",
+      "start": 4.2119,
+      "end": 4.5386
+    },
+    {
+      "text": "from",
+      "start": 4.5528,
+      "end": 4.7659
+    },
+    {
+      "text": "end",
+      "start": 4.8369,
+      "end": 5.121
+    },
+    {
+      "text": "to",
+      "start": 5.1352,
+      "end": 5.2204
+    },
+    {
+      "text": "end",
+      "start": 5.2347,
+      "end": 5.6324
+    },
+    {
+      "text": "But",
+      "start": 6.0443,
+      "end": 6.2432
+    },
+    {
+      "text": "they",
+      "start": 6.2574,
+      "end": 6.3568
+    },
+    {
+      "text": "don't",
+      "start": 6.371,
+      "end": 6.5699
+    },
+    {
+      "text": "burn",
+      "start": 6.5841,
+      "end": 6.8255
+    },
+    {
+      "text": "evenly",
+      "start": 6.8682,
+      "end": 7.3795
+    },
+    {
+      "text": "How",
+      "start": 7.7915,
+      "end": 7.9903
+    },
+    {
+      "text": "do",
+      "start": 8.0045,
+      "end": 8.0897
+    },
+    {
+      "text": "you",
+      "start": 8.104,
+      "end": 8.2034
+    },
+    {
+      "text": "measure",
+      "start": 8.2176,
+      "end": 8.5727
+    },
+    {
+      "text": "forty-five",
+      "start": 8.5869,
+      "end": 9.2261
+    },
+    {
+      "text": "minutes",
+      "start": 9.2403,
+      "end": 9.7091
+    },
+    {
+      "text": "Most",
+      "start": 10.388,
+      "end": 10.7573
+    },
+    {
+      "text": "people",
+      "start": 10.7715,
+      "end": 11.0272
+    },
+    {
+      "text": "try",
+      "start": 11.0414,
+      "end": 11.2829
+    },
+    {
+      "text": "cutting",
+      "start": 11.2971,
+      "end": 11.6238
+    },
+    {
+      "text": "one",
+      "start": 11.638,
+      "end": 11.7943
+    },
+    {
+      "text": "in",
+      "start": 11.8085,
+      "end": 11.9079
+    },
+    {
+      "text": "half",
+      "start": 11.9221,
+      "end": 12.2914
+    },
+    {
+      "text": "But",
+      "start": 12.7102,
+      "end": 12.909
+    },
+    {
+      "text": "if",
+      "start": 12.9232,
+      "end": 13.0084
+    },
+    {
+      "text": "the",
+      "start": 13.0227,
+      "end": 13.1079
+    },
+    {
+      "text": "fuse",
+      "start": 13.1221,
+      "end": 13.4772
+    },
+    {
+      "text": "burns",
+      "start": 13.4914,
+      "end": 13.8607
+    },
+    {
+      "text": "unevenly",
+      "start": 13.8749,
+      "end": 14.4999
+    },
+    {
+      "text": "half",
+      "start": 14.5425,
+      "end": 14.7272
+    },
+    {
+      "text": "a",
+      "start": 14.7414,
+      "end": 14.7982
+    },
+    {
+      "text": "fuse",
+      "start": 14.8124,
+      "end": 15.2101
+    },
+    {
+      "text": "does",
+      "start": 15.2244,
+      "end": 15.409
+    },
+    {
+      "text": "not",
+      "start": 15.4232,
+      "end": 15.6789
+    },
+    {
+      "text": "mean",
+      "start": 15.6931,
+      "end": 15.8636
+    },
+    {
+      "text": "half",
+      "start": 15.8778,
+      "end": 16.1192
+    },
+    {
+      "text": "an",
+      "start": 16.1335,
+      "end": 16.2329
+    },
+    {
+      "text": "hour",
+      "start": 16.2471,
+      "end": 16.659
+    },
+    {
+      "text": "The",
+      "start": 17.071,
+      "end": 17.2556
+    },
+    {
+      "text": "trick",
+      "start": 17.2698,
+      "end": 17.5539
+    },
+    {
+      "text": "is",
+      "start": 17.5681,
+      "end": 17.696
+    },
+    {
+      "text": "to",
+      "start": 17.7102,
+      "end": 17.8096
+    },
+    {
+      "text": "think",
+      "start": 17.8238,
+      "end": 18.1079
+    },
+    {
+      "text": "about",
+      "start": 18.1363,
+      "end": 18.4204
+    },
+    {
+      "text": "both",
+      "start": 18.4346,
+      "end": 18.7613
+    },
+    {
+      "text": "ends",
+      "start": 18.7755,
+      "end": 19.0454
+    },
+    {
+      "text": "at",
+      "start": 19.0596,
+      "end": 19.1306
+    },
+    {
+      "text": "once",
+      "start": 19.1448,
+      "end": 19.5994
+    },
+    {
+      "text": "So",
+      "start": 20.0113,
+      "end": 20.3522
+    },
+    {
+      "text": "instead",
+      "start": 20.3664,
+      "end": 20.7073
+    },
+    {
+      "text": "of",
+      "start": 20.7215,
+      "end": 20.8067
+    },
+    {
+      "text": "measuring",
+      "start": 20.821,
+      "end": 21.3039
+    },
+    {
+      "text": "the",
+      "start": 21.3181,
+      "end": 21.4175
+    },
+    {
+      "text": "fuse",
+      "start": 21.4318,
+      "end": 21.9147
+    },
+    {
+      "text": "you",
+      "start": 21.9431,
+      "end": 22.0994
+    },
+    {
+      "text": "light",
+      "start": 22.1136,
+      "end": 22.355
+    },
+    {
+      "text": "it",
+      "start": 22.3693,
+      "end": 22.4687
+    },
+    {
+      "text": "in",
+      "start": 22.4829,
+      "end": 22.6107
+    },
+    {
+      "text": "more",
+      "start": 22.6249,
+      "end": 22.8664
+    },
+    {
+      "text": "than",
+      "start": 22.8806,
+      "end": 23.0795
+    },
+    {
+      "text": "one",
+      "start": 23.0937,
+      "end": 23.321
+    },
+    {
+      "text": "place",
+      "start": 23.3352,
+      "end": 23.8323
+    },
+    {
+      "text": "Light",
+      "start": 24.516,
+      "end": 24.8285
+    },
+    {
+      "text": "fuse",
+      "start": 24.8427,
+      "end": 25.1694
+    },
+    {
+      "text": "one",
+      "start": 25.1836,
+      "end": 25.3541
+    },
+    {
+      "text": "at",
+      "start": 25.3683,
+      "end": 25.4535
+    },
+    {
+      "text": "both",
+      "start": 25.4677,
+      "end": 25.7376
+    },
+    {
+      "text": "ends",
+      "start": 25.7518,
+      "end": 26.1211
+    },
+    {
+      "text": "and",
+      "start": 26.1637,
+      "end": 26.3057
+    },
+    {
+      "text": "fuse",
+      "start": 26.32,
+      "end": 26.7035
+    },
+    {
+      "text": "two",
+      "start": 26.7177,
+      "end": 26.9734
+    },
+    {
+      "text": "at",
+      "start": 26.9876,
+      "end": 27.1154
+    },
+    {
+      "text": "only",
+      "start": 27.1296,
+      "end": 27.3853
+    },
+    {
+      "text": "one",
+      "start": 27.3995,
+      "end": 27.641
+    },
+    {
+      "text": "end",
+      "start": 27.6552,
+      "end": 28.0103
+    },
+    {
+      "text": "Since",
+      "start": 28.4291,
+      "end": 28.8552
+    },
+    {
+      "text": "fuse",
+      "start": 28.8694,
+      "end": 29.2245
+    },
+    {
+      "text": "one",
+      "start": 29.2387,
+      "end": 29.537
+    },
+    {
+      "text": "is",
+      "start": 29.5512,
+      "end": 29.7359
+    },
+    {
+      "text": "burning",
+      "start": 29.7501,
+      "end": 30.1478
+    },
+    {
+      "text": "from",
+      "start": 30.162,
+      "end": 30.3467
+    },
+    {
+      "text": "both",
+      "start": 30.3609,
+      "end": 30.6734
+    },
+    {
+      "text": "sides",
+      "start": 30.6876,
+      "end": 31.2842
+    },
+    {
+      "text": "it",
+      "start": 31.3268,
+      "end": 31.4688
+    },
+    {
+      "text": "finishes",
+      "start": 31.483,
+      "end": 31.9944
+    },
+    {
+      "text": "in",
+      "start": 32.0086,
+      "end": 32.1933
+    },
+    {
+      "text": "exactly",
+      "start": 32.2075,
+      "end": 32.804
+    },
+    {
+      "text": "thirty",
+      "start": 32.8183,
+      "end": 33.1876
+    },
+    {
+      "text": "minutes",
+      "start": 33.2018,
+      "end": 33.6847
+    },
+    {
+      "text": "The",
+      "start": 34.0967,
+      "end": 34.2529
+    },
+    {
+      "text": "moment",
+      "start": 34.2671,
+      "end": 34.6648
+    },
+    {
+      "text": "it",
+      "start": 34.6791,
+      "end": 34.7501
+    },
+    {
+      "text": "goes",
+      "start": 34.7643,
+      "end": 35.091
+    },
+    {
+      "text": "out",
+      "start": 35.1052,
+      "end": 35.3751
+    },
+    {
+      "text": "fuse",
+      "start": 35.4177,
+      "end": 35.8154
+    },
+    {
+      "text": "two",
+      "start": 35.8296,
+      "end": 36.0711
+    },
+    {
+      "text": "has",
+      "start": 36.0853,
+      "end": 36.27
+    },
+    {
+      "text": "been",
+      "start": 36.2842,
+      "end": 36.4546
+    },
+    {
+      "text": "burning",
+      "start": 36.4688,
+      "end": 36.8524
+    },
+    {
+      "text": "for",
+      "start": 36.8666,
+      "end": 37.0228
+    },
+    {
+      "text": "thirty",
+      "start": 37.037,
+      "end": 37.4064
+    },
+    {
+      "text": "minutes",
+      "start": 37.4205,
+      "end": 37.9319
+    },
+    {
+      "text": "so",
+      "start": 38.0313,
+      "end": 38.2586
+    },
+    {
+      "text": "thirty",
+      "start": 38.2728,
+      "end": 38.6705
+    },
+    {
+      "text": "minutes",
+      "start": 38.6848,
+      "end": 39.0967
+    },
+    {
+      "text": "of",
+      "start": 39.1109,
+      "end": 39.2103
+    },
+    {
+      "text": "its",
+      "start": 39.2245,
+      "end": 39.3524
+    },
+    {
+      "text": "total",
+      "start": 39.3666,
+      "end": 39.7643
+    },
+    {
+      "text": "one",
+      "start": 39.7785,
+      "end": 40.0768
+    },
+    {
+      "text": "hour",
+      "start": 40.091,
+      "end": 40.4319
+    },
+    {
+      "text": "remain",
+      "start": 40.4461,
+      "end": 40.9149
+    },
+    {
+      "text": "Light",
+      "start": 41.3268,
+      "end": 41.6251
+    },
+    {
+      "text": "its",
+      "start": 41.6393,
+      "end": 41.7813
+    },
+    {
+      "text": "other",
+      "start": 41.7955,
+      "end": 42.108
+    },
+    {
+      "text": "end",
+      "start": 42.1223,
+      "end": 42.3069
+    },
+    {
+      "text": "now",
+      "start": 42.3211,
+      "end": 42.6194
+    },
+    {
+      "text": "and",
+      "start": 42.662,
+      "end": 42.8041
+    },
+    {
+      "text": "it",
+      "start": 42.8183,
+      "end": 42.9035
+    },
+    {
+      "text": "finishes",
+      "start": 42.9177,
+      "end": 43.4149
+    },
+    {
+      "text": "in",
+      "start": 43.4291,
+      "end": 43.6137
+    },
+    {
+      "text": "fifteen",
+      "start": 43.6279,
+      "end": 44.2245
+    },
+    {
+      "text": "minutes",
+      "start": 44.2387,
+      "end": 44.679
+    },
+    {
+      "text": "Thirty",
+      "start": 45.091,
+      "end": 45.4887
+    },
+    {
+      "text": "plus",
+      "start": 45.5029,
+      "end": 45.858
+    },
+    {
+      "text": "fifteen",
+      "start": 45.8723,
+      "end": 46.5399
+    },
+    {
+      "text": "forty-five",
+      "start": 46.6677,
+      "end": 47.4205
+    },
+    {
+      "text": "You",
+      "start": 48.1,
+      "end": 48.2989
+    },
+    {
+      "text": "don't",
+      "start": 48.3131,
+      "end": 48.5262
+    },
+    {
+      "text": "need",
+      "start": 48.5403,
+      "end": 48.6966
+    },
+    {
+      "text": "a",
+      "start": 48.7108,
+      "end": 48.7534
+    },
+    {
+      "text": "ruler",
+      "start": 48.7676,
+      "end": 49.2364
+    },
+    {
+      "text": "You",
+      "start": 49.6551,
+      "end": 49.854
+    },
+    {
+      "text": "just",
+      "start": 49.8682,
+      "end": 50.0812
+    },
+    {
+      "text": "need",
+      "start": 50.0955,
+      "end": 50.2233
+    },
+    {
+      "text": "to",
+      "start": 50.2375,
+      "end": 50.3227
+    },
+    {
+      "text": "stop",
+      "start": 50.3369,
+      "end": 50.6494
+    },
+    {
+      "text": "thinking",
+      "start": 50.6636,
+      "end": 51.0045
+    },
+    {
+      "text": "about",
+      "start": 51.0187,
+      "end": 51.2744
+    },
+    {
+      "text": "length",
+      "start": 51.2886,
+      "end": 51.658
+    },
+    {
+      "text": "and",
+      "start": 51.729,
+      "end": 51.8852
+    },
+    {
+      "text": "start",
+      "start": 51.8994,
+      "end": 52.1977
+    },
+    {
+      "text": "thinking",
+      "start": 52.2119,
+      "end": 52.5386
+    },
+    {
+      "text": "about",
+      "start": 52.5528,
+      "end": 52.8227
+    },
+    {
+      "text": "time",
+      "start": 52.8369,
+      "end": 53.2488
+    }
+  ],
+  "total_audio": 53.824,
+  "speech_end": 53.2488
+}

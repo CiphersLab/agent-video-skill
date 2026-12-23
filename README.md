@@ -1,0 +1,196 @@
+# Skill Video System — 13 AI video-production style kits
+
+A ready-to-clone toolkit for producing short-form animated videos with an AI coding agent. It ships **13 production skills** — each a complete "style bible + workflow" for a recognizable explainer/ad format — plus the shared tooling that makes them practical:
+
+- 🎙 **Voiceover:** ElevenLabs first-class support (word-level timestamps via `with-timestamps`, per-project voice ID, `--list-voices`), with `edge-tts` as a free fallback.
+- 🎨 **Brand Kits:** save a palette, caption style, chat skin, logo and voice once; reuse it on every video.
+- 🖥 **Browser preview & approval gate:** play/pause, scrubber, scene jumps, live theme/brand-kit colour picker, and an **Approve** button that can trigger the real render automatically.
+- 🧠 **Idea Intake workflow:** the user explains their idea/story → the agent asks for duration, aspect ratio, brand kit & voice → returns titles + a full script → builds after approval.
+- 📝 **Optional text storyboard gate (default No):** at intake the agent asks if the user wants to review the scene visuals as editable text first — cheap wording/prop/camera changes before any graphics are made (`VISUAL_TREATMENT.md`).
+- 📣 **Optional social posting pack:** the agent also asks whether you need a post caption, description and/or hashtags for publishing — drafted, editable and saved as `social-posting.md` alongside the MP4 (`SOCIAL_POSTING.md`).
+- ⚡ **Deterministic rendering:** code-built scenes, word-timed captions, headless-Chrome or native Canvas capture, FFmpeg master at −14 LUFS.
+- 🎬 **13 demo videos (60 s each):** one complete example per skill so you can see what each style produces.
+
+> **Note:** the `zackd`/`vox`/`cgp-grey`/`fern`/`zelva`/`minutephysics`/`paint`/`rick-clips`/`roblox`/`3d-map`/`all-answers`/`engineered-within` names describe visual styles inspired by popular video formats. This project is not affiliated with or endorsed by those creators.
+
+---
+
+## The 13 skills
+
+Every skill lives in `skills/<name>/SKILL.md` and follows the same 4-step / 6-stage workflow.
+
+| Skill | Default format | What it produces |
+|---|---|---|
+| [`zackd_films_explainer`](skills/zackd_films_explainer/SKILL.md) | 9:16 vertical | Clean stylized 3D PBR objects & physics — ultra-tight hooks, macro push-ins, pop-in captions |
+| [`vox_style_explainer`](skills/vox_style_explainer/SKILL.md) | 16:9 | Editorial mixed-media collage: paper texture, yellow highlighter swipes, animated charts/maps, serif hierarchy |
+| [`cgp-grey-style`](skills/cgp-grey-style/SKILL.md) | 16:9 | Deadpan vector infotainment: flat cartoon host, pull-down lecture screen, maps & code cards |
+| [`3d-map-explainer`](skills/3d-map-explainer/SKILL.md) | 9:16 vertical | Satellite/relief maps on cobalt blueprint desks, die-cut stickers, marker labels, stamps, camera flights |
+| [`all_answers_science`](skills/all_answers_science/SKILL.md) | 9:16 vertical | Blueprint-vector math/logic proofs with live counters, naive-trap vs proof comparisons |
+| [`engineered_within_3d`](skills/engineered_within_3d/SKILL.md) | 9:16 vertical | 3D mechanical cutaways & exploded views: gears, springs, X-ray shells, glowing energy/fluid flows |
+| [`fern_3d_documentary`](skills/fern_3d_documentary/SKILL.md) | 16:9 | Noir investigative documentary: atmospheric dioramas, tactical 3D maps, HUD dossiers |
+| [`minutephysics_explainer`](skills/minutephysics_explainer/SKILL.md) | 16:9 | Hand-drawn whiteboard markers on warm paper, sparse colour coding, live stroke drawing |
+| [`paint_explainer`](skills/paint_explainer/SKILL.md) | 16:9 | Crude MS-Paint comic listicles: oversized meme faces, outlined callouts, rapid entries |
+| [`rick_clips_3d_explainer`](skills/rick_clips_3d_explainer/SKILL.md) | 9:16 vertical | 2D ink-outlined comic characters inside hand-painted, contour-lined 3D worlds |
+| [`roblox_style_3d`](skills/roblox_style_3d/SKILL.md) | 9:16 vertical | Blocky articulated characters, swappable expressive faces, dramatic faction storytime |
+| [`zelva_parallax_story`](skills/zelva_parallax_story/SKILL.md) | 9:16 vertical | 2.5D ink-wash hand-drawn parallax layers, true-story/historical storytelling |
+| [`chat_flow_explainer`](skills/chat_flow_explainer/SKILL.md) | 9:16 vertical | **NEW.** Generic, channel-agnostic chat-UI case study: any chat skin (WhatsApp/DM/web/SMS/generic), any niche, brand-kit driven captions/backdrop, how-to / A-B / listicle |
+
+---
+
+## The workflow every skill follows
+
+```
+Step 0  Environment & companion-skills audit
+Step 1  Reference inspection & Style Bible lock
+Step 2  Idea Intake  (user gate #1)
+        • user describes idea/story (or pastes script / asks for pitches)
+        • assistant asks: duration, aspect ratio & resolution, language, voice ID, brand kit
+        • choose or create & save a Brand Kit
+        • asks: review scene visuals as text first?  No (default) / Yes
+        • asks: need social posting copy — caption / description / hashtags? (optional)
+        • returns 3–5 title options + recommended title + full script/beat outline
+        • if opted in → delivers editable Text Scene-Visual Treatment (per-beat written storyboard); approves wording/props/camera before graphics
+        • waits for explicit approval, locks project.json + scenes.json (+ visual-treatment.md if opted in)
+Step 3  6-Stage Production
+        Stage 1  Format, Title/Script Lock & optional topic pitches
+        Stage 2  Beat sheet, Voiceover (ElevenLabs default / edge-tts fallback), SFX & −14 LUFS mix
+        Stage 3  Modular Vite visual engine + theme/brand-kit config
+        Stage 4  Visual, technical & sync QA (self-check, 0 console errors, seek test)
+        Stage 5  Browser Preview, Theme & Approval Gate  (user gate #2)
+                 play/pause • scrubber • scene jumps • brand-kit/colour picker
+                 💾 Save as brand kit • ✓ Approve this cut → render command
+        Stage 6  Final Render, Verification & Handoff
+```
+
+### Using a skill with an AI agent
+Point your coding agent at the skill file, e.g.:
+
+> Read `skills/chat_flow_explainer/SKILL.md` and follow it. My idea is: “How dental clinics book patients on WhatsApp with an AI agent.” Use the `lime-studio` brand kit preset (or save your own kit first). Vertical 9:16, 60 seconds, edge-tts.
+
+The agent will run the environment check, inspect references, ask the intake questions, draft titles + script, build the Vite project, show you the browser preview, and render the MP4 after you approve.
+
+---
+
+## Requirements
+
+| Tool | Needed for |
+|---|---|
+| **Node.js 18+ & npm** | Vite projects, preview server, Playwright/Chrome capture |
+| **Python 3.10+ & pip** | TTS wrappers, brand-kit CLI, audio mixing, demo renderer |
+| **FFmpeg & ffprobe** on PATH | Audio mastering, MP4 muxing, verification |
+| **Chrome / Chromium** (or Playwright Chromium) | Headless frame capture for skill projects |
+| **`edge-tts`** (`pip install --user edge-tts`) | Free TTS fallback (used for the 13 demos) |
+| **ElevenLabs API key** (optional, default provider) | Premium TTS with word alignment |
+| `yt-dlp` (optional) | Reference-video inspection in Step 1 |
+| Python packages for demos | `numpy`, Pillow (see `skill-demos/`) + `npm install` in `skill-demos` for `@napi-rs/canvas` |
+
+---
+
+## Quick start
+
+### 1. Voiceovers — ElevenLabs (default) or edge-tts
+
+```bash
+export ELEVENLABS_API_KEY="sk_..."          # or put it in a git-ignored .env
+export ELEVENLABS_VOICE_ID="<voice-id>"     # per-project voice ID; or pass --voice-id
+python3 tools/tts/vo.py --list-voices       # list voices on your account
+
+# Prepare a scenes.json: {"title": "...", "scenes": [{"id": "hook", "text": "..."}]}
+python3 tools/tts/vo.py --input scenes.json --out-dir audio --rate +15%
+# -> audio/scene1_hook.wav ... + audio/timings_raw.json (word-level timings)
+
+# Free fallback (or --fallback for automatic fallback if ElevenLabs fails):
+python3 tools/tts/vo.py --input scenes.json --out-dir audio --provider edge-tts --rate +15%
+```
+
+- ElevenLabs uses the `with-timestamps` endpoint and converts character alignment → the same word-level `timings_raw.json` schema as edge-tts, so all visual code is provider-agnostic.
+- Voice ID precedence: `--voice-id` › `ELEVENLABS_VOICE_ID` › `scenes.json → voice_id`. Keys are read only from the environment / `.env` — never written into project files.
+- See [`TTS_PROVIDERS.md`](TTS_PROVIDERS.md) for the full contract, caching, error handling and voice settings. Tests: `python3 tools/tts/test_tts.py` (9 tests, offline mock ElevenLabs server).
+
+### 2. Brand Kits — save your look once
+
+```bash
+python3 tools/brand/brand_kit.py list
+python3 tools/brand/brand_kit.py validate lime-studio emerald-navy
+python3 tools/brand/brand_kit.py new acme-dental --from emerald-navy --name "Acme Dental"
+python3 tools/brand/brand_kit.py set acme-dental palette.caption.highlight_bg '"#ffd166"'
+python3 tools/brand/brand_kit.py apply --project ./my-video --brand acme-dental
+```
+
+Starter presets in `brand-kits/_presets/`: **lime-studio** (the chat-case-study look), **emerald-navy**, **midnight-amber**, **warm-sand**, **berry-rose**. Kits you create are saved in `brand-kits/<slug>/brand-kit.json` (with optional logo) and reused across videos. A kit controls backdrop gradients (incl. per-scene overrides), primary/accent/highlight, **caption pill/outline + active-word colours**, chat-UI colours, logo/fonts, ElevenLabs voice/model/speed, CTA keyword and default runtime/ratio/channel. See [`BRAND_KITS.md`](BRAND_KITS.md).
+
+### 3. Demo gallery — 13 skills × 60 s
+
+`skill-demos/` contains a fast native-Canvas renderer (`@napi-rs/canvas`) that produced one 60 s demo per skill with **edge-tts** voiceovers, each with an original title + script.
+
+- Open **`skill-demos/out/gallery.html`** in a browser (posters, titles, scripts, and downloadable MP4s when present).
+- Every project you generate with a skill follows its Stage 5 browser preview + approval contract (play/pause, scrubber, scene jumps, brand-kit/theme picker, Save as brand kit, ✓ Approve → render command).
+- Manifest with titles/scripts: `skill-demos/out/manifest.json`.
+- The MP4s are excluded from git by default (to keep the repo light). Regenerate them locally:
+
+```bash
+cd skill-demos
+npm install                                   # @napi-rs/canvas
+python3 lib/build_audio.py                    # edge-tts VO + procedural mix for all 13 (-14 LUFS)
+python3 lib/render_all.py                     # render 13 × 1800 frames → out/<skill>-60s.mp4
+python3 lib/make_gallery.py                   # rebuild posters + manifest + gallery.html
+```
+
+| # | Skill | Title | Format |
+|---|---|---|---|
+| 1 | zackd_films_explainer | What Happens If You Never Brush Your Teeth? | 9:16 |
+| 2 | vox_style_explainer | Why Airplane Seats Keep Getting Smaller | 16:9 |
+| 3 | cgp-grey-style | Why Airport Codes Make No Sense | 16:9 |
+| 4 | 3d-map-explainer | The Tiny Island That Sold Its Own Ground | 9:16 |
+| 5 | all_answers_science | The Three-Door Problem (Why Switching Wins) | 9:16 |
+| 6 | engineered_within_3d | How a Ballpoint Pen Actually Works | 9:16 |
+| 7 | fern_3d_documentary | The $81 Million Heist That Began With a Printer | 16:9 |
+| 8 | minutephysics_explainer | The Two-Fuse 45-Minute Timer | 16:9 |
+| 9 | paint_explainer | 3 Heists Ruined by Tiny Mistakes | 16:9 |
+| 10 | rick_clips_3d_explainer | Why Rome Had Traffic Jams 2,000 Years Ago | 9:16 |
+| 11 | roblox_style_3d | Rich Side vs Poor Side: School Lock-In Showdown | 9:16 |
+| 12 | zelva_parallax_story | The Lighthouse Keeper Who Saved Three Ships Without a Lamp | 9:16 |
+| 13 | chat_flow_explainer | How Dental Clinics Book Patients on WhatsApp with an AI Agent | 9:16 |
+
+> Demo scripts and figures (prices, fake transfer amounts, illustrative charts) are fictional/representative and intended only to demonstrate each visual style.
+
+---
+
+## Repository layout
+
+```
+skills/                       13 SKILL.md style bibles + workflows
+brand-kits/                   starter presets + saved kits (JSON + logo)
+tools/
+  tts/vo.py                   unified VO generator (ElevenLabs default, edge-tts fallback) + tests
+  tts/test_tts.py             offline tests (mock ElevenLabs API + alignment mapping)
+  brand/brand_kit.py          brand-kit CLI (list/show/validate/new/set/apply/export/import)
+skill-demos/                  native Canvas demo engine + 13 demos (scripts, audio, visuals, gallery)
+  lib/                        gen_vo.py, mix.py, render.mjs, draw/kit helpers, render_all.py
+  demos/<skill>/              script.json, visual.mjs, audio/(timings.json, mix.wav, scene wavs)
+  assets/fonts/               bundled Inter font + SIL OFL license
+  out/                        gallery.html, manifest.json, posters/, rendered MP4s (git-ignored)
+TTS_PROVIDERS.md              TTS provider contract, voice ID usage, alignment mapping
+VISUAL_TREATMENT.md           optional text scene-visual storyboard step (asked at intake, default No)
+SOCIAL_POSTING.md             optional post caption / description / hashtags pack + platform guidance
+BRAND_KITS.md                 brand kit schema, presets, CLI, how kits drive captions & backdrops
+IDEA_INTAKE.md                idea → duration/ratio → titles/script → project.json + scenes.json
+CONTRIBUTING.md               how to add a skill / brand kit / TTS provider and open PRs
+.env.example                  env variable template (never commit real keys)
+```
+
+### Adding your own skill or brand kit
+1. Copy a `skills/<existing>/SKILL.md` to `skills/<your-skill>/SKILL.md`, keep the shared workflow sections (Step 0/1/2/3, gates, preview/approval, brand kits, TTS policy, Do-Not list) and replace the Style Bible pillars + tool links.
+2. Create a preset in `brand-kits/_presets/<name>.json` and validate with `python3 tools/brand/brand_kit.py validate <name>`.
+3. If you add a renderer for `skill-demos`, drop `script.json` + `visual.mjs` into `skill-demos/demos/<skill>/` and run the audio + render scripts.
+
+---
+
+## Security & responsible use
+- Never commit `.env`, API keys, customer data or private assets. `.gitignore` excludes `.env`, `node_modules`, caches, frames and rendered videos.
+- ElevenLabs calls consume your account quota. `vo.py` prints the character count and caches every scene (`.tts_cache/`) so unchanged scenes are not billed twice.
+- Generated voiceovers, scripts and visuals are your responsibility. Verify factual claims, avoid real brand logos/testimonials without permission, disclose synthetic voice where required, and follow ElevenLabs'/edge-tts' terms and each video platform's policies.
+- Facebook reel links in skill files are third-party references used only for style analysis; do not copy their footage, audio or scripts.
+
+## License
+MIT — see [`LICENSE`](LICENSE). You may use, modify and redistribute the toolkit; attribution is appreciated.

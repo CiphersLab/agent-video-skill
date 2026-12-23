@@ -1,0 +1,68 @@
+{
+  "slug": "midnight-amber",
+  "name": "Midnight Blue + Amber",
+  "description": "Deep navy stage with amber/cyan accents; cinematic tech look.",
+  "logo": null,
+  "palette": {
+    "backdrop": {
+      "stops": [
+        "#17335c",
+        "#0e213f",
+        "#08162b",
+        "#040b17"
+      ],
+      "scene_overrides": {
+        "problem": [
+          "#3a2b1d",
+          "#261c13",
+          "#18100b",
+          "#0c0705"
+        ]
+      }
+    },
+    "primary": "#ffb454",
+    "accent": "#54d7ff",
+    "highlight": "#ffc56b",
+    "surface": "#0a1220",
+    "ink": "#f3f8ff",
+    "caption": {
+      "style": "pill",
+      "bg": "#ffffff",
+      "text": "#07131f",
+      "highlight_bg": "#ffc56b",
+      "highlight_text": "#1a1022",
+      "outline": "#02050c"
+    },
+    "chat": {
+      "header_from": "#12325c",
+      "header_to": "#2a6fba",
+      "bubble_out": "#2a6fba",
+      "bubble_in": "#ffffff",
+      "chat_bg": "#eaf1f8",
+      "ink": "#0d1b2c"
+    }
+  },
+  "typography": {
+    "display": "Inter",
+    "display_weight": 800,
+    "ui": "Inter"
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_id": null,
+    "model_id": "eleven_multilingual_v2",
+    "speed": 1.0
+  },
+  "audio": {
+    "bed": "synth-tense",
+    "sfx": "crisp-digital"
+  },
+  "defaults": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "duration": 60,
+    "channel_skin": "generic",
+    "cta_keyword": "START",
+    "tone": "authoritative, techy"
+  }
+}

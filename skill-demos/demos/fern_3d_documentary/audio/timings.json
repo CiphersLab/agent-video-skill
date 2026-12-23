@@ -1,0 +1,1515 @@
+{
+  "title": "The $81 Million Heist That Began With a Printer",
+  "provider": "edge-tts",
+  "voice": "en-US-AndrewNeural",
+  "rate": "-7%",
+  "pitch": "+0Hz",
+  "duration": 60.0,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "At nine p.m. on a February night, a single printer inside Bangladesh's central bank started spitting out orders. By the weekend, eighty-one million dollars had vanished.",
+      "file": "audio/scene1_hook.wav",
+      "start": 0.0,
+      "audio_dur": 11.064,
+      "speech_end": 10.6683,
+      "words": [
+        {
+          "text": "At",
+          "start": 0.1,
+          "end": 0.315
+        },
+        {
+          "text": "nine",
+          "start": 0.3285,
+          "end": 0.5839
+        },
+        {
+          "text": "p.m.",
+          "start": 0.5973,
+          "end": 1.0677
+        },
+        {
+          "text": "on",
+          "start": 1.0812,
+          "end": 1.2021
+        },
+        {
+          "text": "a",
+          "start": 1.2156,
+          "end": 1.2693
+        },
+        {
+          "text": "February",
+          "start": 1.2828,
+          "end": 1.8607
+        },
+        {
+          "text": "night",
+          "start": 1.8742,
+          "end": 2.2237
+        },
+        {
+          "text": "a",
+          "start": 2.6,
+          "end": 2.6403
+        },
+        {
+          "text": "single",
+          "start": 2.6538,
+          "end": 3.0839
+        },
+        {
+          "text": "printer",
+          "start": 3.0973,
+          "end": 3.5274
+        },
+        {
+          "text": "inside",
+          "start": 3.5678,
+          "end": 4.1322
+        },
+        {
+          "text": "Bangladesh's",
+          "start": 4.1457,
+          "end": 4.8581
+        },
+        {
+          "text": "central",
+          "start": 4.8715,
+          "end": 5.3016
+        },
+        {
+          "text": "bank",
+          "start": 5.315,
+          "end": 5.5973
+        },
+        {
+          "text": "started",
+          "start": 5.6511,
+          "end": 6.014
+        },
+        {
+          "text": "spitting",
+          "start": 6.0274,
+          "end": 6.3903
+        },
+        {
+          "text": "out",
+          "start": 6.4037,
+          "end": 6.6054
+        },
+        {
+          "text": "orders",
+          "start": 6.6188,
+          "end": 7.1161
+        },
+        {
+          "text": "By",
+          "start": 7.5097,
+          "end": 7.7113
+        },
+        {
+          "text": "the",
+          "start": 7.7248,
+          "end": 7.8188
+        },
+        {
+          "text": "weekend",
+          "start": 7.8323,
+          "end": 8.343
+        },
+        {
+          "text": "eighty-one",
+          "start": 8.8,
+          "end": 9.1898
+        },
+        {
+          "text": "million",
+          "start": 9.2032,
+          "end": 9.5527
+        },
+        {
+          "text": "dollars",
+          "start": 9.5661,
+          "end": 9.9828
+        },
+        {
+          "text": "had",
+          "start": 9.9962,
+          "end": 10.1307
+        },
+        {
+          "text": "vanished",
+          "start": 10.1441,
+          "end": 10.6683
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "text": "Investigators traced the first move to a quiet back office in New York. Malware had learned the bank's routines, how its operators logged in, when they sent payment instructions, and exactly which technician they trusted.",
+      "file": "audio/scene2_body.wav",
+      "start": 11.224,
+      "audio_dur": 13.344,
+      "speech_end": 24.1638,
+      "words": [
+        {
+          "text": "Investigators",
+          "start": 11.324,
+          "end": 12.2514
+        },
+        {
+          "text": "traced",
+          "start": 12.2649,
+          "end": 12.6681
+        },
+        {
+          "text": "the",
+          "start": 12.6815,
+          "end": 12.7756
+        },
+        {
+          "text": "first",
+          "start": 12.789,
+          "end": 13.2192
+        },
+        {
+          "text": "move",
+          "start": 13.2326,
+          "end": 13.488
+        },
+        {
+          "text": "to",
+          "start": 13.5014,
+          "end": 13.6224
+        },
+        {
+          "text": "a",
+          "start": 13.6358,
+          "end": 13.7299
+        },
+        {
+          "text": "quiet",
+          "start": 13.7434,
+          "end": 14.1466
+        },
+        {
+          "text": "back",
+          "start": 14.16,
+          "end": 14.4154
+        },
+        {
+          "text": "office",
+          "start": 14.4288,
+          "end": 14.8052
+        },
+        {
+          "text": "in",
+          "start": 14.8186,
+          "end": 14.9127
+        },
+        {
+          "text": "New",
+          "start": 14.9262,
+          "end": 15.074
+        },
+        {
+          "text": "York",
+          "start": 15.0875,
+          "end": 15.5041
+        },
+        {
+          "text": "Malware",
+          "start": 15.8977,
+          "end": 16.3278
+        },
+        {
+          "text": "had",
+          "start": 16.3412,
+          "end": 16.489
+        },
+        {
+          "text": "learned",
+          "start": 16.5025,
+          "end": 16.7579
+        },
+        {
+          "text": "the",
+          "start": 16.7713,
+          "end": 16.8385
+        },
+        {
+          "text": "bank's",
+          "start": 16.852,
+          "end": 17.188
+        },
+        {
+          "text": "routines",
+          "start": 17.2014,
+          "end": 17.8197
+        },
+        {
+          "text": "how",
+          "start": 18.0751,
+          "end": 18.1826
+        },
+        {
+          "text": "its",
+          "start": 18.196,
+          "end": 18.3439
+        },
+        {
+          "text": "operators",
+          "start": 18.3708,
+          "end": 18.9756
+        },
+        {
+          "text": "logged",
+          "start": 18.989,
+          "end": 19.3922
+        },
+        {
+          "text": "in",
+          "start": 19.4057,
+          "end": 19.6476
+        },
+        {
+          "text": "when",
+          "start": 19.9837,
+          "end": 20.0777
+        },
+        {
+          "text": "they",
+          "start": 20.0912,
+          "end": 20.1853
+        },
+        {
+          "text": "sent",
+          "start": 20.1988,
+          "end": 20.5348
+        },
+        {
+          "text": "payment",
+          "start": 20.5482,
+          "end": 20.938
+        },
+        {
+          "text": "instructions",
+          "start": 20.9514,
+          "end": 21.731
+        },
+        {
+          "text": "and",
+          "start": 21.946,
+          "end": 22.0805
+        },
+        {
+          "text": "exactly",
+          "start": 22.0939,
+          "end": 22.6718
+        },
+        {
+          "text": "which",
+          "start": 22.6853,
+          "end": 22.9138
+        },
+        {
+          "text": "technician",
+          "start": 22.9272,
+          "end": 23.5052
+        },
+        {
+          "text": "they",
+          "start": 23.5186,
+          "end": 23.6127
+        },
+        {
+          "text": "trusted",
+          "start": 23.6262,
+          "end": 24.1638
+        }
+      ]
+    },
+    {
+      "id": "body2",
+      "text": "The attackers didn't break a wall. They simply sent normal-looking transfer requests, and then watched the money land in accounts across the Philippines and Sri Lanka. By the time anyone noticed the missing funds, the trail had already crossed three countries.",
+      "file": "audio/scene3_body2.wav",
+      "start": 24.728,
+      "audio_dur": 15.24,
+      "speech_end": 39.5764,
+      "words": [
+        {
+          "text": "The",
+          "start": 24.828,
+          "end": 25.0296
+        },
+        {
+          "text": "attackers",
+          "start": 25.043,
+          "end": 25.5672
+        },
+        {
+          "text": "didn't",
+          "start": 25.5941,
+          "end": 25.8495
+        },
+        {
+          "text": "break",
+          "start": 25.863,
+          "end": 26.078
+        },
+        {
+          "text": "a",
+          "start": 26.0915,
+          "end": 26.1318
+        },
+        {
+          "text": "wall",
+          "start": 26.1452,
+          "end": 26.5215
+        },
+        {
+          "text": "They",
+          "start": 26.9151,
+          "end": 27.1167
+        },
+        {
+          "text": "simply",
+          "start": 27.1302,
+          "end": 27.5468
+        },
+        {
+          "text": "sent",
+          "start": 27.5603,
+          "end": 27.8425
+        },
+        {
+          "text": "normal-looking",
+          "start": 27.856,
+          "end": 28.5145
+        },
+        {
+          "text": "transfer",
+          "start": 28.528,
+          "end": 29.0656
+        },
+        {
+          "text": "requests",
+          "start": 29.0791,
+          "end": 29.7242
+        },
+        {
+          "text": "and",
+          "start": 30.0603,
+          "end": 30.1812
+        },
+        {
+          "text": "then",
+          "start": 30.1947,
+          "end": 30.3156
+        },
+        {
+          "text": "watched",
+          "start": 30.3291,
+          "end": 30.6785
+        },
+        {
+          "text": "the",
+          "start": 30.692,
+          "end": 30.7726
+        },
+        {
+          "text": "money",
+          "start": 30.7861,
+          "end": 31.0818
+        },
+        {
+          "text": "land",
+          "start": 31.0952,
+          "end": 31.4178
+        },
+        {
+          "text": "in",
+          "start": 31.4312,
+          "end": 31.4984
+        },
+        {
+          "text": "accounts",
+          "start": 31.5119,
+          "end": 31.9554
+        },
+        {
+          "text": "across",
+          "start": 31.9689,
+          "end": 32.3318
+        },
+        {
+          "text": "the",
+          "start": 32.3452,
+          "end": 32.4662
+        },
+        {
+          "text": "Philippines",
+          "start": 32.4796,
+          "end": 33.1651
+        },
+        {
+          "text": "and",
+          "start": 33.1785,
+          "end": 33.2995
+        },
+        {
+          "text": "Sri",
+          "start": 33.313,
+          "end": 33.6087
+        },
+        {
+          "text": "Lanka",
+          "start": 33.6221,
+          "end": 34.106
+        },
+        {
+          "text": "By",
+          "start": 34.4957,
+          "end": 34.6705
+        },
+        {
+          "text": "the",
+          "start": 34.6839,
+          "end": 34.778
+        },
+        {
+          "text": "time",
+          "start": 34.7915,
+          "end": 35.114
+        },
+        {
+          "text": "anyone",
+          "start": 35.1543,
+          "end": 35.5575
+        },
+        {
+          "text": "noticed",
+          "start": 35.571,
+          "end": 35.9339
+        },
+        {
+          "text": "the",
+          "start": 35.9474,
+          "end": 36.028
+        },
+        {
+          "text": "missing",
+          "start": 36.0415,
+          "end": 36.364
+        },
+        {
+          "text": "funds",
+          "start": 36.3775,
+          "end": 36.9017
+        },
+        {
+          "text": "the",
+          "start": 37.1302,
+          "end": 37.2108
+        },
+        {
+          "text": "trail",
+          "start": 37.2242,
+          "end": 37.6275
+        },
+        {
+          "text": "had",
+          "start": 37.6409,
+          "end": 37.8022
+        },
+        {
+          "text": "already",
+          "start": 37.8156,
+          "end": 38.2592
+        },
+        {
+          "text": "crossed",
+          "start": 38.2726,
+          "end": 38.7162
+        },
+        {
+          "text": "three",
+          "start": 38.7296,
+          "end": 38.9581
+        },
+        {
+          "text": "countries",
+          "start": 38.9715,
+          "end": 39.5764
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "text": "The theft exposed a new truth for every bank on Earth: in a connected world, the weakest door isn't the vault. It's the person on the other side of a perfectly ordinary message. Because in the digital age, trust itself is the attack surface.",
+      "file": "audio/scene4_finish.wav",
+      "start": 40.128,
+      "audio_dur": 14.76,
+      "speech_end": 54.4925,
+      "words": [
+        {
+          "text": "The",
+          "start": 40.228,
+          "end": 40.4162
+        },
+        {
+          "text": "theft",
+          "start": 40.4296,
+          "end": 40.7388
+        },
+        {
+          "text": "exposed",
+          "start": 40.7522,
+          "end": 41.263
+        },
+        {
+          "text": "a",
+          "start": 41.2764,
+          "end": 41.3167
+        },
+        {
+          "text": "new",
+          "start": 41.3302,
+          "end": 41.6124
+        },
+        {
+          "text": "truth",
+          "start": 41.6258,
+          "end": 42.029
+        },
+        {
+          "text": "for",
+          "start": 42.0425,
+          "end": 42.2441
+        },
+        {
+          "text": "every",
+          "start": 42.2845,
+          "end": 42.5533
+        },
+        {
+          "text": "bank",
+          "start": 42.5667,
+          "end": 42.9027
+        },
+        {
+          "text": "on",
+          "start": 42.9162,
+          "end": 43.064
+        },
+        {
+          "text": "Earth",
+          "start": 43.0775,
+          "end": 43.3732
+        },
+        {
+          "text": "in",
+          "start": 43.6823,
+          "end": 43.7898
+        },
+        {
+          "text": "a",
+          "start": 43.8033,
+          "end": 43.857
+        },
+        {
+          "text": "connected",
+          "start": 43.8705,
+          "end": 44.3275
+        },
+        {
+          "text": "world",
+          "start": 44.3409,
+          "end": 44.7172
+        },
+        {
+          "text": "the",
+          "start": 44.9861,
+          "end": 45.0667
+        },
+        {
+          "text": "weakest",
+          "start": 45.0802,
+          "end": 45.4431
+        },
+        {
+          "text": "door",
+          "start": 45.4565,
+          "end": 45.685
+        },
+        {
+          "text": "isn't",
+          "start": 45.7119,
+          "end": 45.9404
+        },
+        {
+          "text": "the",
+          "start": 45.9538,
+          "end": 46.021
+        },
+        {
+          "text": "vault",
+          "start": 46.0345,
+          "end": 46.4108
+        },
+        {
+          "text": "It's",
+          "start": 46.8043,
+          "end": 47.0462
+        },
+        {
+          "text": "the",
+          "start": 47.0597,
+          "end": 47.1672
+        },
+        {
+          "text": "person",
+          "start": 47.1807,
+          "end": 47.6108
+        },
+        {
+          "text": "on",
+          "start": 47.6242,
+          "end": 47.6915
+        },
+        {
+          "text": "the",
+          "start": 47.7049,
+          "end": 47.8124
+        },
+        {
+          "text": "other",
+          "start": 47.8258,
+          "end": 48.0812
+        },
+        {
+          "text": "side",
+          "start": 48.0947,
+          "end": 48.471
+        },
+        {
+          "text": "of",
+          "start": 48.4845,
+          "end": 48.5785
+        },
+        {
+          "text": "a",
+          "start": 48.592,
+          "end": 48.6726
+        },
+        {
+          "text": "perfectly",
+          "start": 48.6861,
+          "end": 49.3178
+        },
+        {
+          "text": "ordinary",
+          "start": 49.3312,
+          "end": 49.8016
+        },
+        {
+          "text": "message",
+          "start": 49.8151,
+          "end": 50.3662
+        },
+        {
+          "text": "Because",
+          "start": 50.756,
+          "end": 51.1054
+        },
+        {
+          "text": "in",
+          "start": 51.1189,
+          "end": 51.1861
+        },
+        {
+          "text": "the",
+          "start": 51.1995,
+          "end": 51.2936
+        },
+        {
+          "text": "digital",
+          "start": 51.307,
+          "end": 51.7372
+        },
+        {
+          "text": "age",
+          "start": 51.7506,
+          "end": 52.1672
+        },
+        {
+          "text": "trust",
+          "start": 52.3017,
+          "end": 52.6511
+        },
+        {
+          "text": "itself",
+          "start": 52.6645,
+          "end": 53.135
+        },
+        {
+          "text": "is",
+          "start": 53.2425,
+          "end": 53.3366
+        },
+        {
+          "text": "the",
+          "start": 53.35,
+          "end": 53.4576
+        },
+        {
+          "text": "attack",
+          "start": 53.471,
+          "end": 53.8608
+        },
+        {
+          "text": "surface",
+          "start": 53.8742,
+          "end": 54.4925
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "At",
+      "start": 0.1,
+      "end": 0.315
+    },
+    {
+      "text": "nine",
+      "start": 0.3285,
+      "end": 0.5839
+    },
+    {
+      "text": "p.m.",
+      "start": 0.5973,
+      "end": 1.0677
+    },
+    {
+      "text": "on",
+      "start": 1.0812,
+      "end": 1.2021
+    },
+    {
+      "text": "a",
+      "start": 1.2156,
+      "end": 1.2693
+    },
+    {
+      "text": "February",
+      "start": 1.2828,
+      "end": 1.8607
+    },
+    {
+      "text": "night",
+      "start": 1.8742,
+      "end": 2.2237
+    },
+    {
+      "text": "a",
+      "start": 2.6,
+      "end": 2.6403
+    },
+    {
+      "text": "single",
+      "start": 2.6538,
+      "end": 3.0839
+    },
+    {
+      "text": "printer",
+      "start": 3.0973,
+      "end": 3.5274
+    },
+    {
+      "text": "inside",
+      "start": 3.5678,
+      "end": 4.1322
+    },
+    {
+      "text": "Bangladesh's",
+      "start": 4.1457,
+      "end": 4.8581
+    },
+    {
+      "text": "central",
+      "start": 4.8715,
+      "end": 5.3016
+    },
+    {
+      "text": "bank",
+      "start": 5.315,
+      "end": 5.5973
+    },
+    {
+      "text": "started",
+      "start": 5.6511,
+      "end": 6.014
+    },
+    {
+      "text": "spitting",
+      "start": 6.0274,
+      "end": 6.3903
+    },
+    {
+      "text": "out",
+      "start": 6.4037,
+      "end": 6.6054
+    },
+    {
+      "text": "orders",
+      "start": 6.6188,
+      "end": 7.1161
+    },
+    {
+      "text": "By",
+      "start": 7.5097,
+      "end": 7.7113
+    },
+    {
+      "text": "the",
+      "start": 7.7248,
+      "end": 7.8188
+    },
+    {
+      "text": "weekend",
+      "start": 7.8323,
+      "end": 8.343
+    },
+    {
+      "text": "eighty-one",
+      "start": 8.8,
+      "end": 9.1898
+    },
+    {
+      "text": "million",
+      "start": 9.2032,
+      "end": 9.5527
+    },
+    {
+      "text": "dollars",
+      "start": 9.5661,
+      "end": 9.9828
+    },
+    {
+      "text": "had",
+      "start": 9.9962,
+      "end": 10.1307
+    },
+    {
+      "text": "vanished",
+      "start": 10.1441,
+      "end": 10.6683
+    },
+    {
+      "text": "Investigators",
+      "start": 11.324,
+      "end": 12.2514
+    },
+    {
+      "text": "traced",
+      "start": 12.2649,
+      "end": 12.6681
+    },
+    {
+      "text": "the",
+      "start": 12.6815,
+      "end": 12.7756
+    },
+    {
+      "text": "first",
+      "start": 12.789,
+      "end": 13.2192
+    },
+    {
+      "text": "move",
+      "start": 13.2326,
+      "end": 13.488
+    },
+    {
+      "text": "to",
+      "start": 13.5014,
+      "end": 13.6224
+    },
+    {
+      "text": "a",
+      "start": 13.6358,
+      "end": 13.7299
+    },
+    {
+      "text": "quiet",
+      "start": 13.7434,
+      "end": 14.1466
+    },
+    {
+      "text": "back",
+      "start": 14.16,
+      "end": 14.4154
+    },
+    {
+      "text": "office",
+      "start": 14.4288,
+      "end": 14.8052
+    },
+    {
+      "text": "in",
+      "start": 14.8186,
+      "end": 14.9127
+    },
+    {
+      "text": "New",
+      "start": 14.9262,
+      "end": 15.074
+    },
+    {
+      "text": "York",
+      "start": 15.0875,
+      "end": 15.5041
+    },
+    {
+      "text": "Malware",
+      "start": 15.8977,
+      "end": 16.3278
+    },
+    {
+      "text": "had",
+      "start": 16.3412,
+      "end": 16.489
+    },
+    {
+      "text": "learned",
+      "start": 16.5025,
+      "end": 16.7579
+    },
+    {
+      "text": "the",
+      "start": 16.7713,
+      "end": 16.8385
+    },
+    {
+      "text": "bank's",
+      "start": 16.852,
+      "end": 17.188
+    },
+    {
+      "text": "routines",
+      "start": 17.2014,
+      "end": 17.8197
+    },
+    {
+      "text": "how",
+      "start": 18.0751,
+      "end": 18.1826
+    },
+    {
+      "text": "its",
+      "start": 18.196,
+      "end": 18.3439
+    },
+    {
+      "text": "operators",
+      "start": 18.3708,
+      "end": 18.9756
+    },
+    {
+      "text": "logged",
+      "start": 18.989,
+      "end": 19.3922
+    },
+    {
+      "text": "in",
+      "start": 19.4057,
+      "end": 19.6476
+    },
+    {
+      "text": "when",
+      "start": 19.9837,
+      "end": 20.0777
+    },
+    {
+      "text": "they",
+      "start": 20.0912,
+      "end": 20.1853
+    },
+    {
+      "text": "sent",
+      "start": 20.1988,
+      "end": 20.5348
+    },
+    {
+      "text": "payment",
+      "start": 20.5482,
+      "end": 20.938
+    },
+    {
+      "text": "instructions",
+      "start": 20.9514,
+      "end": 21.731
+    },
+    {
+      "text": "and",
+      "start": 21.946,
+      "end": 22.0805
+    },
+    {
+      "text": "exactly",
+      "start": 22.0939,
+      "end": 22.6718
+    },
+    {
+      "text": "which",
+      "start": 22.6853,
+      "end": 22.9138
+    },
+    {
+      "text": "technician",
+      "start": 22.9272,
+      "end": 23.5052
+    },
+    {
+      "text": "they",
+      "start": 23.5186,
+      "end": 23.6127
+    },
+    {
+      "text": "trusted",
+      "start": 23.6262,
+      "end": 24.1638
+    },
+    {
+      "text": "The",
+      "start": 24.828,
+      "end": 25.0296
+    },
+    {
+      "text": "attackers",
+      "start": 25.043,
+      "end": 25.5672
+    },
+    {
+      "text": "didn't",
+      "start": 25.5941,
+      "end": 25.8495
+    },
+    {
+      "text": "break",
+      "start": 25.863,
+      "end": 26.078
+    },
+    {
+      "text": "a",
+      "start": 26.0915,
+      "end": 26.1318
+    },
+    {
+      "text": "wall",
+      "start": 26.1452,
+      "end": 26.5215
+    },
+    {
+      "text": "They",
+      "start": 26.9151,
+      "end": 27.1167
+    },
+    {
+      "text": "simply",
+      "start": 27.1302,
+      "end": 27.5468
+    },
+    {
+      "text": "sent",
+      "start": 27.5603,
+      "end": 27.8425
+    },
+    {
+      "text": "normal-looking",
+      "start": 27.856,
+      "end": 28.5145
+    },
+    {
+      "text": "transfer",
+      "start": 28.528,
+      "end": 29.0656
+    },
+    {
+      "text": "requests",
+      "start": 29.0791,
+      "end": 29.7242
+    },
+    {
+      "text": "and",
+      "start": 30.0603,
+      "end": 30.1812
+    },
+    {
+      "text": "then",
+      "start": 30.1947,
+      "end": 30.3156
+    },
+    {
+      "text": "watched",
+      "start": 30.3291,
+      "end": 30.6785
+    },
+    {
+      "text": "the",
+      "start": 30.692,
+      "end": 30.7726
+    },
+    {
+      "text": "money",
+      "start": 30.7861,
+      "end": 31.0818
+    },
+    {
+      "text": "land",
+      "start": 31.0952,
+      "end": 31.4178
+    },
+    {
+      "text": "in",
+      "start": 31.4312,
+      "end": 31.4984
+    },
+    {
+      "text": "accounts",
+      "start": 31.5119,
+      "end": 31.9554
+    },
+    {
+      "text": "across",
+      "start": 31.9689,
+      "end": 32.3318
+    },
+    {
+      "text": "the",
+      "start": 32.3452,
+      "end": 32.4662
+    },
+    {
+      "text": "Philippines",
+      "start": 32.4796,
+      "end": 33.1651
+    },
+    {
+      "text": "and",
+      "start": 33.1785,
+      "end": 33.2995
+    },
+    {
+      "text": "Sri",
+      "start": 33.313,
+      "end": 33.6087
+    },
+    {
+      "text": "Lanka",
+      "start": 33.6221,
+      "end": 34.106
+    },
+    {
+      "text": "By",
+      "start": 34.4957,
+      "end": 34.6705
+    },
+    {
+      "text": "the",
+      "start": 34.6839,
+      "end": 34.778
+    },
+    {
+      "text": "time",
+      "start": 34.7915,
+      "end": 35.114
+    },
+    {
+      "text": "anyone",
+      "start": 35.1543,
+      "end": 35.5575
+    },
+    {
+      "text": "noticed",
+      "start": 35.571,
+      "end": 35.9339
+    },
+    {
+      "text": "the",
+      "start": 35.9474,
+      "end": 36.028
+    },
+    {
+      "text": "missing",
+      "start": 36.0415,
+      "end": 36.364
+    },
+    {
+      "text": "funds",
+      "start": 36.3775,
+      "end": 36.9017
+    },
+    {
+      "text": "the",
+      "start": 37.1302,
+      "end": 37.2108
+    },
+    {
+      "text": "trail",
+      "start": 37.2242,
+      "end": 37.6275
+    },
+    {
+      "text": "had",
+      "start": 37.6409,
+      "end": 37.8022
+    },
+    {
+      "text": "already",
+      "start": 37.8156,
+      "end": 38.2592
+    },
+    {
+      "text": "crossed",
+      "start": 38.2726,
+      "end": 38.7162
+    },
+    {
+      "text": "three",
+      "start": 38.7296,
+      "end": 38.9581
+    },
+    {
+      "text": "countries",
+      "start": 38.9715,
+      "end": 39.5764
+    },
+    {
+      "text": "The",
+      "start": 40.228,
+      "end": 40.4162
+    },
+    {
+      "text": "theft",
+      "start": 40.4296,
+      "end": 40.7388
+    },
+    {
+      "text": "exposed",
+      "start": 40.7522,
+      "end": 41.263
+    },
+    {
+      "text": "a",
+      "start": 41.2764,
+      "end": 41.3167
+    },
+    {
+      "text": "new",
+      "start": 41.3302,
+      "end": 41.6124
+    },
+    {
+      "text": "truth",
+      "start": 41.6258,
+      "end": 42.029
+    },
+    {
+      "text": "for",
+      "start": 42.0425,
+      "end": 42.2441
+    },
+    {
+      "text": "every",
+      "start": 42.2845,
+      "end": 42.5533
+    },
+    {
+      "text": "bank",
+      "start": 42.5667,
+      "end": 42.9027
+    },
+    {
+      "text": "on",
+      "start": 42.9162,
+      "end": 43.064
+    },
+    {
+      "text": "Earth",
+      "start": 43.0775,
+      "end": 43.3732
+    },
+    {
+      "text": "in",
+      "start": 43.6823,
+      "end": 43.7898
+    },
+    {
+      "text": "a",
+      "start": 43.8033,
+      "end": 43.857
+    },
+    {
+      "text": "connected",
+      "start": 43.8705,
+      "end": 44.3275
+    },
+    {
+      "text": "world",
+      "start": 44.3409,
+      "end": 44.7172
+    },
+    {
+      "text": "the",
+      "start": 44.9861,
+      "end": 45.0667
+    },
+    {
+      "text": "weakest",
+      "start": 45.0802,
+      "end": 45.4431
+    },
+    {
+      "text": "door",
+      "start": 45.4565,
+      "end": 45.685
+    },
+    {
+      "text": "isn't",
+      "start": 45.7119,
+      "end": 45.9404
+    },
+    {
+      "text": "the",
+      "start": 45.9538,
+      "end": 46.021
+    },
+    {
+      "text": "vault",
+      "start": 46.0345,
+      "end": 46.4108
+    },
+    {
+      "text": "It's",
+      "start": 46.8043,
+      "end": 47.0462
+    },
+    {
+      "text": "the",
+      "start": 47.0597,
+      "end": 47.1672
+    },
+    {
+      "text": "person",
+      "start": 47.1807,
+      "end": 47.6108
+    },
+    {
+      "text": "on",
+      "start": 47.6242,
+      "end": 47.6915
+    },
+    {
+      "text": "the",
+      "start": 47.7049,
+      "end": 47.8124
+    },
+    {
+      "text": "other",
+      "start": 47.8258,
+      "end": 48.0812
+    },
+    {
+      "text": "side",
+      "start": 48.0947,
+      "end": 48.471
+    },
+    {
+      "text": "of",
+      "start": 48.4845,
+      "end": 48.5785
+    },
+    {
+      "text": "a",
+      "start": 48.592,
+      "end": 48.6726
+    },
+    {
+      "text": "perfectly",
+      "start": 48.6861,
+      "end": 49.3178
+    },
+    {
+      "text": "ordinary",
+      "start": 49.3312,
+      "end": 49.8016
+    },
+    {
+      "text": "message",
+      "start": 49.8151,
+      "end": 50.3662
+    },
+    {
+      "text": "Because",
+      "start": 50.756,
+      "end": 51.1054
+    },
+    {
+      "text": "in",
+      "start": 51.1189,
+      "end": 51.1861
+    },
+    {
+      "text": "the",
+      "start": 51.1995,
+      "end": 51.2936
+    },
+    {
+      "text": "digital",
+      "start": 51.307,
+      "end": 51.7372
+    },
+    {
+      "text": "age",
+      "start": 51.7506,
+      "end": 52.1672
+    },
+    {
+      "text": "trust",
+      "start": 52.3017,
+      "end": 52.6511
+    },
+    {
+      "text": "itself",
+      "start": 52.6645,
+      "end": 53.135
+    },
+    {
+      "text": "is",
+      "start": 53.2425,
+      "end": 53.3366
+    },
+    {
+      "text": "the",
+      "start": 53.35,
+      "end": 53.4576
+    },
+    {
+      "text": "attack",
+      "start": 53.471,
+      "end": 53.8608
+    },
+    {
+      "text": "surface",
+      "start": 53.8742,
+      "end": 54.4925
+    }
+  ],
+  "total_audio": 55.048,
+  "speech_end": 54.4925
+}

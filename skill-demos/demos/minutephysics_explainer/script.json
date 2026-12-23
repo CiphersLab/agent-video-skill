@@ -1,0 +1,23 @@
+{
+  "title": "The Two-Fuse 45-Minute Timer",
+  "voice": "en-US-BrianNeural",
+  "mix": "whimsical",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "You have two fuses. Each one takes exactly one hour to burn from end to end. But they don't burn evenly. How do you measure forty-five minutes?"
+    },
+    {
+      "id": "body",
+      "text": "Most people try cutting one in half. But if the fuse burns unevenly, half a fuse does not mean half an hour. The trick is to think about both ends at once. So instead of measuring the fuse, you light it in more than one place."
+    },
+    {
+      "id": "proof",
+      "text": "Light fuse one at both ends, and fuse two at only one end. Since fuse one is burning from both sides, it finishes in exactly thirty minutes. The moment it goes out, fuse two has been burning for thirty minutes, so thirty minutes of its total one hour remain. Light its other end now, and it finishes in fifteen minutes. Thirty plus fifteen, forty-five."
+    },
+    {
+      "id": "finish",
+      "text": "You don't need a ruler. You just need to stop thinking about length, and start thinking about time."
+    }
+  ]
+}

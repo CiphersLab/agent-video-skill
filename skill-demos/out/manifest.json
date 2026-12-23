@@ -1,0 +1,374 @@
+[
+  {
+    "skill": "3d-map-explainer",
+    "title": "The Tiny Island That Sold Its Own Ground",
+    "format": "9:16 \u00b7 60s",
+    "description": "Satellite relief map of Nauru, cobalt blueprint desk, hand-lettered markers, stamps, telemetry.",
+    "duration": 60.0,
+    "voice": "en-US-BrianNeural",
+    "video": "3d-map-explainer-60s.mp4",
+    "poster": "posters/3d-map-explainer.jpg",
+    "script": [
+      {
+        "id": "hook",
+        "text": "This is Nauru. Twenty-one square kilometers. One road. One runway. And for a few golden decades, it may have been the richest place on Earth."
+      },
+      {
+        "id": "map",
+        "text": "In the twentieth century, geologists found phosphate here: the fossilized droppings of ancient seabirds, piled up over thousands of years. It was the perfect ingredient for fertilizer, and the world couldn't get enough."
+      },
+      {
+        "id": "problem",
+        "text": "So the island dug itself up. The profits were enormous, palaces of luxury. But the land was strip-mined down to coral rock. When the reserves ran dry, the money ran out too. Today, the interior is a maze of limestone pinnacles, and most of its phosphate is gone."
+      },
+      {
+        "id": "finish",
+        "text": "Today, Nauru is one of the least-visited countries on the planet, and its future is being rebuilt on satellite links, aid, and a very unlikely second act. Small islands don't always get infinite choices."
+      }
+    ]
+  },
+  {
+    "skill": "all_answers_science",
+    "title": "The Three-Door Problem (Why Switching Wins)",
+    "format": "9:16 \u00b7 60s",
+    "description": "Blueprint vector probability proof with live counters, naive-trap vs proof cards, 100-door grid.",
+    "duration": 60.0,
+    "voice": "en-US-GuyNeural",
+    "video": "all_answers_science-60s.mp4",
+    "poster": "posters/all_answers_science.jpg",
+    "script": [
+      {
+        "id": "hook",
+        "text": "Three doors. One sports car. Two goats. You pick door one, and the host opens door three to reveal a goat. Should you switch?"
+      },
+      {
+        "id": "trap",
+        "text": "Most people say it doesn't matter. Two doors left, fifty-fifty. That's the trap. The host knows where the car is, and he never opens the goat door by accident."
+      },
+      {
+        "id": "proof",
+        "text": "Your first choice had a one-third chance of being right. Which means there was a two-thirds chance the car was behind one of the other two doors. When the host removes the goat door, that entire two-thirds collapses onto the only remaining door. Switching gives you two chances out of three. Staying gives you one."
+      },
+      {
+        "id": "finish",
+        "text": "So always switch. And if anyone argues, remember: probability doesn't care what feels fair."
+      }
+    ]
+  },
+  {
+    "skill": "cgp-grey-style",
+    "title": "Why Airport Codes Make No Sense",
+    "format": "16:9 \u00b7 60s",
+    "description": "Deadpan flat-vector host with glasses, pull-down lecture screen, code cards & silly airport codes.",
+    "duration": 60.0,
+    "voice": "en-GB-RyanNeural",
+    "video": "cgp-grey-style-60s.mp4",
+    "poster": "posters/cgp-grey-style.jpg",
+    "script": [
+      {
+        "id": "hook",
+        "text": "Somewhere in the world is an airport called X-W-Q, and it is definitely not pronounced how you think."
+      },
+      {
+        "id": "body",
+        "text": "Airport identifiers are three-letter IATA codes. Most follow the first three letters of the city: London, L-O-N, London, Ontario. But wait, there's also London, England, which claimed L-H-R because its old airport code was taken, and that's when things get weird."
+      },
+      {
+        "id": "body2",
+        "text": "Some airports are named after the people who built them. Others are named after the people who opposed the people who built them. And some get promoted from the code of the town next door because the airline lobby got there first."
+      },
+      {
+        "id": "finish",
+        "text": "But the real reason airport codes are a mess is simpler: every new code has to be unique, and eventually every good one was taken. Which is why the next airport near you might end up as something like P-H-O-O. Good luck explaining that one."
+      }
+    ]
+  },
+  {
+    "skill": "chat_flow_explainer",
+    "title": "How Dental Clinics Book Patients on WhatsApp with an AI Agent \ud83e\uddb7\ud83e\udd16",
+    "format": "9:16 \u00b7 60s",
+    "description": "NEW generic chat-UI style: lime brand-kit studio, floating phone mockup, live calendar & deposit flow, karaoke captions, Comment READY CTA.",
+    "duration": 60.0,
+    "voice": "en-US-AndrewNeural",
+    "video": "chat_flow_explainer-60s.mp4",
+    "poster": "posters/chat_flow_explainer.jpg",
+    "script": [
+      {
+        "id": "hook",
+        "text": "Every clinic has the same problem: a patient messages at nine p.m. Nobody answers until morning. By then, they've booked somewhere else."
+      },
+      {
+        "id": "body",
+        "text": "Now watch what happens with an AI agent on your clinic's chat. The patient says hello. Three buttons appear: book, prices, emergency. They tap book, and the agent shows every treatment, from checkups to implants."
+      },
+      {
+        "id": "body2",
+        "text": "They choose a cleaning. The AI asks one quick question, checks the live calendar, and offers the first available slots. They pick Tuesday at ten. It sends a deposit link right in the chat."
+      },
+      {
+        "id": "body3",
+        "text": "The deposit clears. The clinic calendar updates, the patient gets a reminder, and when they reply, the AI reschedules them in seconds. No phone tag. No missed messages."
+      },
+      {
+        "id": "finish",
+        "text": "That same chat can turn every missed message into a booked appointment. Comment READY and we'll set it up for your clinic."
+      }
+    ]
+  },
+  {
+    "skill": "engineered_within_3d",
+    "title": "How a Ballpoint Pen Actually Works",
+    "format": "9:16 \u00b7 60s",
+    "description": "Dark studio X-ray cutaway of a ballpoint pen: spring, cam & ball-tip mechanics with callouts.",
+    "duration": 60.0,
+    "voice": "en-US-BrianNeural",
+    "video": "engineered_within_3d-60s.mp4",
+    "poster": "posters/engineered_within_3d.jpg",
+    "script": [
+      {
+        "id": "hook",
+        "text": "Click. Click. You've done it ten thousand times. But inside that tiny plastic tube, three clever mechanisms are working together. It's one of the most-used objects on Earth, and most of us have no idea how it works."
+      },
+      {
+        "id": "body",
+        "text": "Click the button and a spring-loaded cam pushes the ink cartridge downward. The tiny ball at the tip is held in a metal socket. As you write, that ball rolls, picking up ink from the tube behind it and leaving it on the paper. Notice the tiny grooves on the side of the cartridge: they follow the rotating cam like a rail."
+      },
+      {
+        "id": "body2",
+        "text": "When you click again, the cam rotates into a groove, the spring pushes the cartridge back up, and the ball seats against the socket, sealing the ink so it doesn't dry out or soak your pocket."
+      },
+      {
+        "id": "finish",
+        "text": "Simple, reliable, and almost never reinvented. The next time a pen dies at the bottom of your bag, remember: the best design is the one you never need to think about."
+      }
+    ]
+  },
+  {
+    "skill": "fern_3d_documentary",
+    "title": "The $81 Million Heist That Began With a Printer",
+    "format": "16:9 \u00b7 60s",
+    "description": "Noir ops-room diorama, HUD dossier, tactical map with transfer arcs, serif closing quote.",
+    "duration": 60.0,
+    "voice": "en-US-AndrewNeural",
+    "video": "fern_3d_documentary-60s.mp4",
+    "poster": "posters/fern_3d_documentary.jpg",
+    "script": [
+      {
+        "id": "hook",
+        "text": "At nine p.m. on a February night, a single printer inside Bangladesh's central bank started spitting out orders. By the weekend, eighty-one million dollars had vanished."
+      },
+      {
+        "id": "body",
+        "text": "Investigators traced the first move to a quiet back office in New York. Malware had learned the bank's routines, how its operators logged in, when they sent payment instructions, and exactly which technician they trusted."
+      },
+      {
+        "id": "body2",
+        "text": "The attackers didn't break a wall. They simply sent normal-looking transfer requests, and then watched the money land in accounts across the Philippines and Sri Lanka. By the time anyone noticed the missing funds, the trail had already crossed three countries."
+      },
+      {
+        "id": "finish",
+        "text": "The theft exposed a new truth for every bank on Earth: in a connected world, the weakest door isn't the vault. It's the person on the other side of a perfectly ordinary message. Because in the digital age, trust itself is the attack surface."
+      }
+    ]
+  },
+  {
+    "skill": "minutephysics_explainer",
+    "title": "The Two-Fuse 45-Minute Timer",
+    "format": "16:9 \u00b7 60s",
+    "description": "Warm paper canvas, live marker doodles, fuses burning from both ends, 30+15=45 proof.",
+    "duration": 60.0,
+    "voice": "en-US-BrianNeural",
+    "video": "minutephysics_explainer-60s.mp4",
+    "poster": "posters/minutephysics_explainer.jpg",
+    "script": [
+      {
+        "id": "hook",
+        "text": "You have two fuses. Each one takes exactly one hour to burn from end to end. But they don't burn evenly. How do you measure forty-five minutes?"
+      },
+      {
+        "id": "body",
+        "text": "Most people try cutting one in half. But if the fuse burns unevenly, half a fuse does not mean half an hour. The trick is to think about both ends at once. So instead of measuring the fuse, you light it in more than one place."
+      },
+      {
+        "id": "proof",
+        "text": "Light fuse one at both ends, and fuse two at only one end. Since fuse one is burning from both sides, it finishes in exactly thirty minutes. The moment it goes out, fuse two has been burning for thirty minutes, so thirty minutes of its total one hour remain. Light its other end now, and it finishes in fifteen minutes. Thirty plus fifteen, forty-five."
+      },
+      {
+        "id": "finish",
+        "text": "You don't need a ruler. You just need to stop thinking about length, and start thinking about time."
+      }
+    ]
+  },
+  {
+    "skill": "paint_explainer",
+    "title": "3 Heists Ruined by Tiny Mistakes",
+    "format": "16:9 \u00b7 60s",
+    "description": "Crude MS-Paint comic listicle: meme heads, outlined callouts, 3 heists ruined by tiny mistakes.",
+    "duration": 60.0,
+    "voice": "en-US-GuyNeural",
+    "video": "paint_explainer-60s.mp4",
+    "poster": "posters/paint_explainer.jpg",
+    "script": [
+      {
+        "id": "hook",
+        "text": "Three real heists that were almost perfect. Almost."
+      },
+      {
+        "id": "list1",
+        "text": "Number one. A crew drills straight into a bank vault. It works. But on the way out, one robber locks the getaway car keys inside the bank."
+      },
+      {
+        "id": "list2",
+        "text": "Number two. A thief steals a priceless painting, cuts it out of the frame, and hides it behind his couch. Then his mom finds it while cleaning, and calls the police to report him."
+      },
+      {
+        "id": "list3",
+        "text": "Number three. A man walks out with a suitcase of cash. He gets away clean, makes it onto a plane, and posts the entire victory selfie online, using his real name."
+      },
+      {
+        "id": "finish",
+        "text": "And that's why most criminals don't get caught by detectives. They get caught by themselves. Three crimes. Three tiny, preventable mistakes."
+      }
+    ]
+  },
+  {
+    "skill": "rick_clips_3d_explainer",
+    "title": "Why Rome Had Traffic Jams 2,000 Years Ago",
+    "format": "9:16 \u00b7 60s",
+    "description": "Hand-painted Roman alley with ink contours, 2D comic characters, speech bubbles & night noise.",
+    "duration": 60.0,
+    "voice": "en-US-AriaNeural",
+    "video": "rick_clips_3d_explainer-60s.mp4",
+    "poster": "posters/rick_clips_3d_explainer.jpg",
+    "script": [
+      {
+        "id": "hook",
+        "text": "Ancient Rome had no cars, no trucks, and no red lights. And yet, its streets were absolutely jammed every single day."
+      },
+      {
+        "id": "body",
+        "text": "The problem was carts. Merchants hauling wine, grain, and marble needed the streets to move their goods. But Rome's roads were narrow, and its population had exploded past one million people."
+      },
+      {
+        "id": "body2",
+        "text": "So Caesar passed a simple rule: no wheeled carts allowed inside the city during daylight hours. Which sounds brilliant, until you notice what happened next."
+      },
+      {
+        "id": "finish",
+        "text": "Every cart had to roll in at night, and with them, the noise. Stone wheels on stone streets. Drivers shouting at each other. People started leaving Rome for the suburbs just to sleep. No traffic during the day, and no sleep at night. Rome was centuries ahead of us."
+      }
+    ]
+  },
+  {
+    "skill": "roblox_style_3d",
+    "title": "Rich Side vs Poor Side: School Lock-In Showdown",
+    "format": "9:16 \u00b7 60s",
+    "description": "Blocky articulated 3D characters, rich-vs-poor split screen, lock-in twist, bright game-like palette.",
+    "duration": 60.0,
+    "voice": "en-US-JennyNeural",
+    "video": "roblox_style_3d-60s.mp4",
+    "poster": "posters/roblox_style_3d.jpg",
+    "script": [
+      {
+        "id": "hook",
+        "text": "Two schools. One giant lock-in. And the only rule is: nobody leaves until morning."
+      },
+      {
+        "id": "body",
+        "text": "On the left, the Luxe Academy kids. Brand-new sneakers, matching backpacks, and a supply room stacked with snacks. On the right, the Valley High crew. Duct-taped shoes, one flashlight, and a plan."
+      },
+      {
+        "id": "body2",
+        "text": "At midnight, the power goes out. The rich side has flashlights that need batteries nobody brought. The Valley crew pops open the vending machine with a hairpin, lights a glow stick, and shares the map."
+      },
+      {
+        "id": "finish",
+        "text": "When the doors unlock at sunrise, the scoreboard doesn't care what's in your backpack. It only asks who's still smiling. And that's the thing nobody on the rich side saw coming."
+      }
+    ]
+  },
+  {
+    "skill": "vox_style_explainer",
+    "title": "Why Airplane Seats Keep Getting Smaller",
+    "format": "16:9 \u00b7 60s",
+    "description": "Editorial collage on paper texture, Vox-yellow highlighter swipes, animated chart, serif/sans hierarchy.",
+    "duration": 60.0,
+    "voice": "en-US-AriaNeural",
+    "video": "vox_style_explainer-60s.mp4",
+    "poster": "posters/vox_style_explainer.jpg",
+    "script": [
+      {
+        "id": "hook",
+        "text": "Airplane seats look a little smaller every year. But here's the strange part: the seats themselves aren't actually shrinking. The space around them is."
+      },
+      {
+        "id": "history",
+        "text": "Since the nineteen-eighties, average seat width has stayed close to eighteen inches. But seat pitch, the gap in front of your knees, has dropped from about thirty-four inches to around thirty. That's a handful of inches, and it changed everything."
+      },
+      {
+        "id": "charts",
+        "text": "Airlines didn't do this by accident. Economists call it unbundling. Bare fares got cheaper, and extras, seat selection, checked bags, meals, became add-ons. The chart shows the shift: ticket revenue moved, while fees became a bigger slice of the pie."
+      },
+      {
+        "id": "finish",
+        "text": "So the next time you squeeze into row twenty-four, remember: you're not sitting in a smaller seat. You're sitting in a cheaper ticket, with your knees picking up the difference."
+      }
+    ]
+  },
+  {
+    "skill": "zackd_films_explainer",
+    "title": "What Happens If You Never Brush Your Teeth?",
+    "format": "9:16 \u00b7 60s",
+    "description": "Clean 3D PBR studio, macro push-ins, pop-in 1\u20133 word captions, tactile foley.",
+    "duration": 60.0,
+    "voice": "en-US-AndrewNeural",
+    "video": "zackd_films_explainer-60s.mp4",
+    "poster": "posters/zackd_films_explainer.jpg",
+    "script": [
+      {
+        "id": "hook",
+        "text": "Imagine skipping the toothbrush tonight. And tomorrow night. And every night after that. Your mouth is about to turn into a construction site."
+      },
+      {
+        "id": "plaque",
+        "text": "Within twenty-four hours, a sticky film called plaque starts building on your teeth. Every sugar cookie you eat feeds the bacteria inside it, and they pump out acid that begins to dissolve your enamel."
+      },
+      {
+        "id": "erosion",
+        "text": "After a few weeks, that acid burns tiny holes called cavities. Your gums turn red and swell as plaque hardens into tartar, and brushing can't scrape it off anymore. And the scary part? Enamel doesn't grow back."
+      },
+      {
+        "id": "finish",
+        "text": "A year of skipped brushing can mean root damage, extractions, and bills ten times bigger than a simple cleaning. You don't need to brush perfectly. You just need to keep the construction crew from moving in. Not a drill. Not a filling. Just two minutes, twice a day."
+      }
+    ]
+  },
+  {
+    "skill": "zelva_parallax_story",
+    "title": "The Lighthouse Keeper Who Saved Three Ships Without a Lamp",
+    "format": "9:16 \u00b7 60s",
+    "description": "2.5D ink-wash parallax layers, stormy lighthouse, keeper fire, dawn resolution, book-like captions.",
+    "duration": 60.0,
+    "voice": "en-GB-SoniaNeural",
+    "video": "zelva_parallax_story-60s.mp4",
+    "poster": "posters/zelva_parallax_story.jpg",
+    "script": [
+      {
+        "id": "hook",
+        "text": "In the winter of eighteen ninety-three, a storm swallowed the coast, and the lighthouse lamp on Gull Point went dark."
+      },
+      {
+        "id": "body",
+        "text": "The keeper was a quiet man named Elias. The lens had cracked the night before, and the supply boat could not reach the island in the gale. Three ships were still at sea, heading straight for the rocks."
+      },
+      {
+        "id": "body2",
+        "text": "So he climbed to the gallery with a bucket of tar, a pile of driftwood, and a box of matches. He built a fire on the stone ledge and kept it alive until dawn, four hours in the wind."
+      },
+      {
+        "id": "finish",
+        "text": "All three ships passed safely. He never asked for a medal. He simply said: the light is supposed to be there. The next spring, the village rebuilt the lens. He climbed the tower every night. And the light is still burning today."
+      }
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "title": "The $81 Million Heist That Began With a Printer",
+  "voice": "en-US-AndrewNeural",
+  "mix": "noir",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "At nine p.m. on a February night, a single printer inside Bangladesh's central bank started spitting out orders. By the weekend, eighty-one million dollars had vanished."
+    },
+    {
+      "id": "body",
+      "text": "Investigators traced the first move to a quiet back office in New York. Malware had learned the bank's routines, how its operators logged in, when they sent payment instructions, and exactly which technician they trusted."
+    },
+    {
+      "id": "body2",
+      "text": "The attackers didn't break a wall. They simply sent normal-looking transfer requests, and then watched the money land in accounts across the Philippines and Sri Lanka. By the time anyone noticed the missing funds, the trail had already crossed three countries."
+    },
+    {
+      "id": "finish",
+      "text": "The theft exposed a new truth for every bank on Earth: in a connected world, the weakest door isn't the vault. It's the person on the other side of a perfectly ordinary message. Because in the digital age, trust itself is the attack surface."
+    }
+  ]
+}
