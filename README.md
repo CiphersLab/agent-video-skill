@@ -240,7 +240,6 @@ tools/
   tts/vo.py                   unified VO generator (ElevenLabs default, edge-tts fallback) + tests
   tts/test_tts.py             offline tests (mock ElevenLabs API + alignment mapping)
   brand/brand_kit.py          brand-kit CLI (list/show/validate/new/set/apply/export/import)
-<<<<<<< HEAD
   artpack/art_pack.py         art-pack CLI (list/show/validate/new/set/apply/export/import/prompt)
   imagegen/openrouter.py      OpenRouter image generation (list-models/generate/batch, dry-run, cache, log)
   imagegen/cutout.py          plain-background → transparent PNG cutout for character sheets/props
