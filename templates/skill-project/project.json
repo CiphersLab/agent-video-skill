@@ -1,0 +1,15 @@
+{
+  "title": "Skill Project Starter — Word-Timed Video Engine",
+  "slug": "skill-project-demo",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "duration": 32,
+  "fps": 30,
+  "language": "en",
+  "tts_provider": "elevenlabs",
+  "elevenlabs_voice_id": null,
+  "brand_kit": "lime-studio",
+  "cta_keyword": "READY",
+  "visual_text_preview": false,
+  "social_pack": { "caption": false, "description": false, "hashtags": false }
+}

@@ -4,6 +4,7 @@ Thanks for improving the Skill Video System! Issues and pull requests are welcom
 
 ## Ways to contribute
 - **New style skill:** copy an existing `skills/<name>/SKILL.md`, keep the shared workflow sections intact (Step 0 environment, Step 1 references/Style Bible, **Step 2 Idea Intake** incl. optional text scene-visual treatment, **Step 3 6-stage pipeline** with browser-preview approval gate, TTS policy, brand-kit section, Do-Not list) and replace the style pillars, defaults and topic guidance. Add reference links and test by producing one 60 s demo.
+- **Project starter / production engine:** `templates/skill-project/` is the runnable Stage 3–6 contract (brand-kit theme, `DirectorTimeline`, captions, preview/approval panel, QA, render/encode). Keep `npm run build` + `npm run qa` passing and its `timings_raw.json` + render command contracts intact when editing it; see `templates/skill-project/README.md`.
 - **Brand kit preset:** add `brand-kits/_presets/<slug>.json` and validate:
   `python3 tools/brand/brand_kit.py validate <slug>`
 - **Art-direction pack preset:** add `art-packs/_presets/<slug>.json` and validate:

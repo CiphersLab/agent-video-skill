@@ -1,0 +1,29 @@
+{
+  "rate": "+15%",
+  "scenes": [
+    {
+      "id": "hook",
+      "headline": "One clear idea",
+      "action": "Script in scenes.json → word-timed narration out of vo.py",
+      "text": "Every great explainer starts with one clear idea, one sharp script, and timing you can trust."
+    },
+    {
+      "id": "body",
+      "headline": "One shared timeline",
+      "action": "Headlines, cards and karaoke captions all read the same word timings",
+      "text": "This starter turns your script into word-timed narration, then drives every headline, caption and card from the same timeline."
+    },
+    {
+      "id": "body2",
+      "headline": "Your brand kit, live",
+      "action": "Pick a kit, tune the colours in the preview, save the look for next time",
+      "text": "Pick a brand kit, tweak the colours live in the preview, and save the look for every video you make next."
+    },
+    {
+      "id": "finish",
+      "headline": "Approve, render, post",
+      "action": "Approve the cut → capture frames → mux a mastered MP4 at −14 LUFS",
+      "text": "Approve the cut, render the frames, and get a mastered MP4 ready to post. Comment READY to try it yourself."
+    }
+  ]
+}

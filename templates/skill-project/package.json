@@ -1,0 +1,20 @@
+{
+  "name": "skill-project-starter",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Vite starter implementing the skill production contract: brand-kit theme, deterministic timeline, karaoke captions, preview/approval gate, headless render, QA and FFmpeg mux.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "snap": "node scripts/render.mjs --snap=2,10,24",
+    "qa": "node scripts/qa.mjs",
+    "render": "node scripts/render.mjs && node scripts/encode.mjs",
+    "encode": "node scripts/encode.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.5"
+  }
+}

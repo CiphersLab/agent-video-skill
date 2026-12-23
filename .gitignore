@@ -33,6 +33,10 @@ __pycache__/
 skill-demos/qa/
 skill-demos/out/*.mp4
 skill-demos/out/*.log
+templates/skill-project/frames/
+templates/skill-project/out/
+templates/skill-project/qa/
+templates/skill-project/approval.json
 
 # Keep demo posters/gallery/manifest in git (small previews)
 !skill-demos/out/gallery.html

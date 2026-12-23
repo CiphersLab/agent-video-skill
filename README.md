@@ -74,6 +74,56 @@ The agent will run the environment check, inspect references, ask the intake que
 
 ---
 
+## Use with OpenCode + DeepSeek V4.1 Flash (free)
+
+This repo is ready to run with **[OpenCode](https://opencode.ai)** (V2), the open-source coding agent, using the **free** `opencode/deepseek-v4.1-flash-free` model (**DeepSeek V4.1 Flash 1214 Free** — $0 input / $0 output in OpenCode's Console model catalog). The included [`opencode.json`](opencode.json) sets that model as the default and registers all 13 skills via `"skills": ["./skills"]`, so no API key or paid subscription is needed — only a free OpenCode account connected through `/connect`.
+
+### Setup steps
+
+1. **Install OpenCode** (pick one):
+
+   ```bash
+   curl -fsSL https://opencode.ai/v2/install | bash    # Linux / macOS
+   # or: npm install -g @opencode/cli
+   # or: brew install anomalyco/tap/opencode-v2
+   ```
+
+   Windows: download the OpenCode Desktop build or CLI zip from <https://opencode.ai/docs/>.
+
+2. **Open this repo and connect the `opencode` provider** (once per machine):
+
+   ```bash
+   cd agent-video-skill
+   opencode
+   ```
+
+   In the TUI run `/connect`, select **OpenCode**, and sign in / create your free OpenCode account. (CLI equivalent: `opencode auth login` → choose **OpenCode**; verify with `opencode auth list`.)
+
+3. **Use the free DeepSeek V4.1 Flash model** — `opencode.json` already selects it. To switch per session run `/models` and pick `opencode/deepseek-v4.1-flash-free` (**DeepSeek V4.1 Flash 1214 Free**). For a one-off run without the config:
+
+   ```bash
+   opencode run --model opencode/deepseek-v4.1-flash-free "Read skills/chat_flow_explainer/SKILL.md and follow it. My idea is: 'How dental clinics book patients on WhatsApp with an AI agent.'"
+   ```
+
+4. **Run a skill from the repo root** so `./skills` resolves:
+
+   ```text
+   opencode
+   > @chat_flow_explainer My idea is: "How dental clinics book patients on WhatsApp with an AI agent." Use the lime-studio brand kit, 9:16, 60 s, edge-tts.
+   ```
+
+   OpenCode discovers every `skills/<name>/SKILL.md` automatically (mention it as `@<skill-id>`, e.g. `@chat_flow_explainer`, `@vox_style_explainer`, `@3d-map-explainer`, or just describe the video). For a runnable project, point it at `templates/skill-project/` — see [`templates/skill-project/README.md`](templates/skill-project/README.md). Any LLM-backed OpenCode provider/model works the same way; the repo config just defaults to the free DeepSeek V4.1 Flash option.
+
+5. **If the free model is missing from `/models`:**
+   - Make sure you are signed in to the **OpenCode** provider (`/connect` → OpenCode; signed out, the `opencode` provider is absent).
+   - Make sure `OPENCODE_DISABLE_FREE_MODELS` is not set in the environment (it hides free OpenCode models; for the shared server run `opencode service unset env OPENCODE_DISABLE_FREE_MODELS`).
+   - Update OpenCode and run `opencode` from the repo root so `opencode.json` is loaded; edit config and use `/reload` if needed (no restart required).
+   - Free catalog entries are controlled by OpenCode and can change — run `/models` to see the current list; free-tier chat models require the OpenCode client (third-party clients need a paid model or OpenCode Go).
+
+> OpenCode stores its own login/tokens outside the repo. Keep `ELEVENLABS_API_KEY` in your shell or git-ignored `.env` as before; never commit secrets.
+
+---
+
 ## Requirements
 
 | Tool | Needed for |
@@ -190,10 +240,14 @@ tools/
   tts/vo.py                   unified VO generator (ElevenLabs default, edge-tts fallback) + tests
   tts/test_tts.py             offline tests (mock ElevenLabs API + alignment mapping)
   brand/brand_kit.py          brand-kit CLI (list/show/validate/new/set/apply/export/import)
+<<<<<<< HEAD
   artpack/art_pack.py         art-pack CLI (list/show/validate/new/set/apply/export/import/prompt)
   imagegen/openrouter.py      OpenRouter image generation (list-models/generate/batch, dry-run, cache, log)
   imagegen/cutout.py          plain-background → transparent PNG cutout for character sheets/props
   imagegen/test_openrouter.py offline tests (mock OpenRouter server + prompt composition + cutout)
+templates/
+  skill-project/              Vite production starter: brand-kit theme, DirectorTimeline,
+                              karaoke captions, Stage 5 preview/approval, render/QA/encode
 skill-demos/                  native Canvas demo engine + 13 demos (scripts, audio, visuals, gallery)
   lib/                        gen_vo.py, mix.py, render.mjs, draw/kit helpers, render_all.py
   demos/<skill>/              script.json, visual.mjs, audio/(timings.json, mix.wav, scene wavs)
@@ -208,12 +262,14 @@ IMAGE_GENERATION.md           OpenRouter image gen: setup, models, dry-run, plan
 IDEA_INTAKE.md                idea → duration/ratio → titles/script → project.json + scenes.json
 CONTRIBUTING.md               how to add a skill / brand kit / TTS provider and open PRs
 .env.example                  env variable template (never commit real keys)
+opencode.json                 OpenCode V2 project config: free DeepSeek V4.1 Flash model + ./skills discovery
 ```
 
 ### Adding your own skill or brand kit
 1. Copy a `skills/<existing>/SKILL.md` to `skills/<your-skill>/SKILL.md`, keep the shared workflow sections (Step 0/1/2/3, gates, preview/approval, brand kits, TTS policy, Do-Not list) and replace the Style Bible pillars + tool links.
 2. Create a preset in `brand-kits/_presets/<name>.json` and validate with `python3 tools/brand/brand_kit.py validate <name>`; for 2D cartoon looks add an editable `art-packs/_presets/<slug>.json` and validate with `python3 tools/artpack/art_pack.py validate <slug>`.
-3. If you add a renderer for `skill-demos`, drop `script.json` + `visual.mjs` into `skill-demos/demos/<skill>/` and run the audio + render scripts.
+3. For a runnable video project, copy `templates/skill-project/` to your project folder and replace `src/visuals.js` with the skill's visuals — the starter already implements the brand-kit theme, `timings_raw.json` timeline, karaoke captions, Stage 5 preview/approval panel, QA and render/encode scripts (see `templates/skill-project/README.md`).
+4. If you add a renderer for `skill-demos`, drop `script.json` + `visual.mjs` into `skill-demos/demos/<skill>/` and run the audio + render scripts.
 
 ---
 
