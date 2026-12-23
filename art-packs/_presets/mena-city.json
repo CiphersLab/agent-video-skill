@@ -1,0 +1,57 @@
+{
+  "slug": "mena-city",
+  "name": "MENA City / Neighbourhood",
+  "description": "Warm Middle East & North Africa neighbourhood cartoon look \u2014 editable starting point.",
+  "region": "Middle East & North Africa (editable starting point \u2014 choose the specific country, language and era)",
+  "palette": [
+    "#EAD3B0",
+    "#B5653B",
+    "#2E6E63",
+    "#E3A73C",
+    "#2B3A4A",
+    "#96613F"
+  ],
+  "line_style": "clean dark outline, flat cel shading",
+  "character_guide": {
+    "skin_tones": [
+      "olive, tan, wheatish and brown skin tones; varied across characters"
+    ],
+    "hair": [
+      "dark wavy or curly hair, short cuts, braids, headscarves/hijabs when the user chooses, turbans, grey elders' hair"
+    ],
+    "outfits": [
+      "modern shirts, trousers, dresses, abayas/long dresses, kaftans, cardigans, aprons, uniforms \u2014 chosen per character, modest by default"
+    ],
+    "avoid": [
+      "no stereotypes, no caricature, no sacred symbols used disrespectfully"
+    ]
+  },
+  "environment_guide": {
+    "architecture": [
+      "sand-coloured plaster and stone houses, arched doorways, wooden shutters, small shops, mosque/community building only if the user asks"
+    ],
+    "street": [
+      "paved neighbourhood lane, market stalls, palms/olive trees, caf\u00e9 tables, bus, handcart"
+    ],
+    "interior": [
+      "majlis-style or simple family room with floor cushions/sofa, patterned rug, low table, brass tray, plants; kitchen with tagine/pots and tea set"
+    ]
+  },
+  "props_food": [
+    "mint tea glasses, bread, dates, tagine/pots, brass tray, woven basket, lantern, school bag"
+  ],
+  "music_ambience": "light oud/ney-flavoured pad + soft hand percussion bed; caf\u00e9, street, kitchen ambience",
+  "fonts": {
+    "title": "Archivo",
+    "captions": "Inter",
+    "script": "Arabic/Persian etc. as chosen; RTL-aware rendering",
+    "direction": "ltr"
+  },
+  "prompt_fragments": {
+    "style_lock": "2D digital cartoon illustration for a family-friendly animated story video, clean dark-brown outlines of consistent weight, flat two-tone cel shading, warm hand-painted 2D background art, expressive faces, full-body cutout character style, original characters, no 3D, no photorealism, no text.",
+    "character_suffix": "Full-body character reference sheet on a plain solid white background, standing neutral front/three-quarter pose, entire body from head to feet visible, friendly natural proportions, clean outline, flat cel colours, no scenery, no ground shadow, no text.",
+    "background_suffix": "Empty 2D cartoon background plate, no people, no characters, no text, no lettering, full-bleed 16:9 widescreen scenery, clean outlines, warm hand-painted colours, soft depth, uncluttered staging area in the lower-centre where full-body characters will stand.",
+    "prop_suffix": "Clean 2D cartoon prop/prop group illustration on a plain solid white background, clean dark outline, flat cel colours, readable silhouette, no text.",
+    "negative": "3d render, CGI, photorealistic, photograph, text, letters, caption, watermark, logo, signature, UI frame, border, extra limbs, extra fingers, deformed hands, cropped head, cut-off feet, cluttered composition, horror, gore"
+  }
+}

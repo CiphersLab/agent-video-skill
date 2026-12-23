@@ -1,0 +1,57 @@
+{
+  "slug": "east-asian-town",
+  "name": "East Asian Town / Village",
+  "description": "Calm East Asian small-town cartoon look \u2014 editable starting point (Chinese/Japanese/Korean etc. details are yours to set).",
+  "region": "East Asia (editable starting point \u2014 choose Chinese, Japanese, Korean or another specific setting and era)",
+  "palette": [
+    "#EADFC8",
+    "#B7463C",
+    "#3D6B5E",
+    "#D9A441",
+    "#2F4858",
+    "#8FA77B"
+  ],
+  "line_style": "clean dark outline, flat cel shading",
+  "character_guide": {
+    "skin_tones": [
+      "fair to deep natural skin tones; varied across characters"
+    ],
+    "hair": [
+      "straight black hair, short cuts, bobs, buns, braids, grey/white elders' hair"
+    ],
+    "outfits": [
+      "modern everyday clothes: simple shirts, trousers, dresses, hoodies, cardigans, aprons, school uniforms; traditional outfits only when the story calls for them"
+    ],
+    "avoid": [
+      "no stereotypes, no exaggerated features, no mixing unrelated national dress"
+    ]
+  },
+  "environment_guide": {
+    "architecture": [
+      "tiled-roof houses, lane walls, small shopfronts, tea house, clinic, school, station, apartment blocks"
+    ],
+    "street": [
+      "clean narrow lane or market street, shop signs (drawn as blank colour shapes, no real text), bicycles, trees"
+    ],
+    "interior": [
+      "compact family home: low table, floor cushions/chairs, shelf, window, kitchen with rice cooker and pots, small shop counter"
+    ]
+  },
+  "props_food": [
+    "steamed buns, noodles, dumplings, tea set, rice bowls, shopping tote, bicycle, lantern, school bag"
+  ],
+  "music_ambience": "light guzheng/pipa-style plucks or soft lo-fi piano bed; quiet street, cicadas, kitchen sounds",
+  "fonts": {
+    "title": "Archivo",
+    "captions": "Inter",
+    "script": "CJK fonts: Noto Sans CJK SC/JP/KR as chosen",
+    "direction": "ltr"
+  },
+  "prompt_fragments": {
+    "style_lock": "2D digital cartoon illustration for a family-friendly animated story video, clean dark-brown outlines of consistent weight, flat two-tone cel shading, warm hand-painted 2D background art, expressive faces, full-body cutout character style, original characters, no 3D, no photorealism, no text.",
+    "character_suffix": "Full-body character reference sheet on a plain solid white background, standing neutral front/three-quarter pose, entire body from head to feet visible, friendly natural proportions, clean outline, flat cel colours, no scenery, no ground shadow, no text.",
+    "background_suffix": "Empty 2D cartoon background plate, no people, no characters, no text, no lettering, full-bleed 16:9 widescreen scenery, clean outlines, warm hand-painted colours, soft depth, uncluttered staging area in the lower-centre where full-body characters will stand.",
+    "prop_suffix": "Clean 2D cartoon prop/prop group illustration on a plain solid white background, clean dark outline, flat cel colours, readable silhouette, no text.",
+    "negative": "3d render, CGI, photorealistic, photograph, text, letters, caption, watermark, logo, signature, UI frame, border, extra limbs, extra fingers, deformed hands, cropped head, cut-off feet, cluttered composition, horror, gore"
+  }
+}

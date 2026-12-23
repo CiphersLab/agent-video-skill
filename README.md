@@ -1,21 +1,22 @@
-# Skill Video System — 13 AI video-production style kits
+# Skill Video System — 14 AI video-production style kits
 
-A ready-to-clone toolkit for producing short-form animated videos with an AI coding agent. It ships **13 production skills** — each a complete "style bible + workflow" for a recognizable explainer/ad format — plus the shared tooling that makes them practical:
+A ready-to-clone toolkit for producing short-form animated videos with an AI coding agent. It ships **14 production skills** — each a complete "style bible + workflow" for a recognizable explainer/ad/story format — plus the shared tooling that makes them practical:
 
 - 🎙 **Voiceover:** ElevenLabs first-class support (word-level timestamps via `with-timestamps`, per-project voice ID, `--list-voices`), with `edge-tts` as a free fallback.
 - 🎨 **Brand Kits:** save a palette, caption style, chat skin, logo and voice once; reuse it on every video.
+- 🌍 **Art-Direction Packs + OpenRouter image generation:** for 2D cartoon stories, save a region/origin or generic-neutral world (characters, backgrounds, props, fonts, music) once and generate consistent 2D art via OpenRouter (dry-run → approve → generate, cached + cost-logged).
 - 🖥 **Browser preview & approval gate:** play/pause, scrubber, scene jumps, live theme/brand-kit colour picker, and an **Approve** button that can trigger the real render automatically.
 - 🧠 **Idea Intake workflow:** the user explains their idea/story → the agent asks for duration, aspect ratio, brand kit & voice → returns titles + a full script → builds after approval.
 - 📝 **Optional text storyboard gate (default No):** at intake the agent asks if the user wants to review the scene visuals as editable text first — cheap wording/prop/camera changes before any graphics are made (`VISUAL_TREATMENT.md`).
 - 📣 **Optional social posting pack:** the agent also asks whether you need a post caption, description and/or hashtags for publishing — drafted, editable and saved as `social-posting.md` alongside the MP4 (`SOCIAL_POSTING.md`).
 - ⚡ **Deterministic rendering:** code-built scenes, word-timed captions, headless-Chrome or native Canvas capture, FFmpeg master at −14 LUFS.
-- 🎬 **13 demo videos (60 s each):** one complete example per skill so you can see what each style produces.
+- 🎬 **13 demo videos (60 s each):** one complete example for the 13 explainer/ad styles; the new `cartoon_story_2d` skill ships with the full workflow + OpenRouter tooling (its demo needs an OpenRouter key).
 
 > **Note:** the `zackd`/`vox`/`cgp-grey`/`fern`/`zelva`/`minutephysics`/`paint`/`rick-clips`/`roblox`/`3d-map`/`all-answers`/`engineered-within` names describe visual styles inspired by popular video formats. This project is not affiliated with or endorsed by those creators.
 
 ---
 
-## The 13 skills
+## The 14 skills
 
 Every skill lives in `skills/<name>/SKILL.md` and follows the same 4-step / 6-stage workflow.
 
@@ -33,7 +34,8 @@ Every skill lives in `skills/<name>/SKILL.md` and follows the same 4-step / 6-st
 | [`rick_clips_3d_explainer`](skills/rick_clips_3d_explainer/SKILL.md) | 9:16 vertical | 2D ink-outlined comic characters inside hand-painted, contour-lined 3D worlds |
 | [`roblox_style_3d`](skills/roblox_style_3d/SKILL.md) | 9:16 vertical | Blocky articulated characters, swappable expressive faces, dramatic faction storytime |
 | [`zelva_parallax_story`](skills/zelva_parallax_story/SKILL.md) | 9:16 vertical | 2.5D ink-wash hand-drawn parallax layers, true-story/historical storytelling |
-| [`chat_flow_explainer`](skills/chat_flow_explainer/SKILL.md) | 9:16 vertical | **NEW.** Generic, channel-agnostic chat-UI case study: any chat skin (WhatsApp/DM/web/SMS/generic), any niche, brand-kit driven captions/backdrop, how-to / A-B / listicle |
+| [`chat_flow_explainer`](skills/chat_flow_explainer/SKILL.md) | 9:16 vertical | Generic, channel-agnostic chat-UI case study: any chat skin (WhatsApp/DM/web/SMS/generic), any niche, brand-kit driven captions/backdrop, how-to / A-B / listicle |
+| [`cartoon_story_2d`](skills/cartoon_story_2d/SKILL.md) | 16:9 widescreen | **NEW.** Region-agnostic 2D cartoon moral/family story: flat cel-shaded painted world, full-body cutout puppets with mouth flaps/expressions, art-direction packs (own origin or generic neutral), OpenRouter character/background/prop generation, 60–90 s story or long-form chapters |
 
 ---
 
@@ -46,6 +48,7 @@ Step 2  Idea Intake  (user gate #1)
         • user describes idea/story (or pastes script / asks for pitches)
         • assistant asks: duration, aspect ratio & resolution, language, voice ID, brand kit
         • choose or create & save a Brand Kit
+        • choose an Art Pack (generic neutral / your region-origin / saved) for 2D cartoon stories
         • asks: review scene visuals as text first?  No (default) / Yes
         • asks: need social posting copy — caption / description / hashtags? (optional)
         • returns 3–5 title options + recommended title + full script/beat outline
@@ -80,9 +83,10 @@ The agent will run the environment check, inspect references, ask the intake que
 | **FFmpeg & ffprobe** on PATH | Audio mastering, MP4 muxing, verification |
 | **Chrome / Chromium** (or Playwright Chromium) | Headless frame capture for skill projects |
 | **`edge-tts`** (`pip install --user edge-tts`) | Free TTS fallback (used for the 13 demos) |
+| **OpenRouter API key** (optional, `cartoon_story_2d`) | Image generation for character sheets, backgrounds, props & thumbnails — dry-run/approval gated |
 | **ElevenLabs API key** (optional, default provider) | Premium TTS with word alignment |
 | `yt-dlp` (optional) | Reference-video inspection in Step 1 |
-| Python packages for demos | `numpy`, Pillow (see `skill-demos/`) + `npm install` in `skill-demos` for `@napi-rs/canvas` |
+| Python packages | `numpy`, Pillow (cutout tool + demos) + `npm install` in `skill-demos` for `@napi-rs/canvas` |
 
 ---
 
@@ -119,7 +123,27 @@ python3 tools/brand/brand_kit.py apply --project ./my-video --brand acme-dental
 
 Starter presets in `brand-kits/_presets/`: **lime-studio** (the chat-case-study look), **emerald-navy**, **midnight-amber**, **warm-sand**, **berry-rose**. Kits you create are saved in `brand-kits/<slug>/brand-kit.json` (with optional logo) and reused across videos. A kit controls backdrop gradients (incl. per-scene overrides), primary/accent/highlight, **caption pill/outline + active-word colours**, chat-UI colours, logo/fonts, ElevenLabs voice/model/speed, CTA keyword and default runtime/ratio/channel. See [`BRAND_KITS.md`](BRAND_KITS.md).
 
-### 3. Demo gallery — 13 skills × 60 s
+### 3. Art Packs & OpenRouter image generation — 2D cartoon stories (`cartoon_story_2d`)
+
+```bash
+# 1) Pick or create an art-direction pack (generic neutral default, or user's own region/origin)
+python3 tools/artpack/art_pack.py list
+python3 tools/artpack/art_pack.py new my-town --from generic-neutral --name "My Town" --region "Small town, 2020s"
+python3 tools/artpack/art_pack.py validate generic-neutral east-african-town
+python3 tools/artpack/art_pack.py prompt my-town --type background --text "Bus stop in the rain"
+
+# 2) Plan assets and preview every prompt with NO credits spent
+export OPENROUTER_API_KEY="sk-or-..."            # needed only for real generation; never commit
+python3 tools/imagegen/openrouter.py list-models  # live image-output models + pricing
+python3 tools/imagegen/openrouter.py batch --plan assets-plan.json --out-dir assets --dry-run
+# review assets/dry-run-plan.json, get user approval, then:
+python3 tools/imagegen/openrouter.py batch --plan assets-plan.json --out-dir assets --model google/gemini-3.1-flash-image
+python3 tools/imagegen/cutout.py --in assets/characters/amina_sheet.png --out assets/characters/amina.png
+```
+
+Starter art packs in `art-packs/_presets/`: **generic-neutral** (default, no region), **east-african-town**, **west-african-city**, **south-asian-village**, **east-asian-town**, **mena-city**, **latin-american-town**, **european-town** — all editable starting points, not stereotypes. Saved packs live in `art-packs/<slug>/art-pack.json`. See [`ART_PACKS.md`](ART_PACKS.md) and [`IMAGE_GENERATION.md`](IMAGE_GENERATION.md). Offline tests: `python3 tools/imagegen/test_openrouter.py`.
+
+### 4. Demo gallery — 13 skills × 60 s
 
 `skill-demos/` contains a fast native-Canvas renderer (`@napi-rs/canvas`) that produced one 60 s demo per skill with **edge-tts** voiceovers, each with an original title + script.
 
@@ -159,12 +183,17 @@ python3 lib/make_gallery.py                   # rebuild posters + manifest + gal
 ## Repository layout
 
 ```
-skills/                       13 SKILL.md style bibles + workflows
+skills/                       14 SKILL.md style bibles + workflows
 brand-kits/                   starter presets + saved kits (JSON + logo)
+art-packs/                    art-direction presets (generic-neutral + regional starting points) + saved packs
 tools/
   tts/vo.py                   unified VO generator (ElevenLabs default, edge-tts fallback) + tests
   tts/test_tts.py             offline tests (mock ElevenLabs API + alignment mapping)
   brand/brand_kit.py          brand-kit CLI (list/show/validate/new/set/apply/export/import)
+  artpack/art_pack.py         art-pack CLI (list/show/validate/new/set/apply/export/import/prompt)
+  imagegen/openrouter.py      OpenRouter image generation (list-models/generate/batch, dry-run, cache, log)
+  imagegen/cutout.py          plain-background → transparent PNG cutout for character sheets/props
+  imagegen/test_openrouter.py offline tests (mock OpenRouter server + prompt composition + cutout)
 skill-demos/                  native Canvas demo engine + 13 demos (scripts, audio, visuals, gallery)
   lib/                        gen_vo.py, mix.py, render.mjs, draw/kit helpers, render_all.py
   demos/<skill>/              script.json, visual.mjs, audio/(timings.json, mix.wav, scene wavs)
@@ -174,6 +203,8 @@ TTS_PROVIDERS.md              TTS provider contract, voice ID usage, alignment m
 VISUAL_TREATMENT.md           optional text scene-visual storyboard step (asked at intake, default No)
 SOCIAL_POSTING.md             optional post caption / description / hashtags pack + platform guidance
 BRAND_KITS.md                 brand kit schema, presets, CLI, how kits drive captions & backdrops
+ART_PACKS.md                  art-direction pack schema, regional/generic presets, CLI, guardrails
+IMAGE_GENERATION.md           OpenRouter image gen: setup, models, dry-run, plans, consistency, costs
 IDEA_INTAKE.md                idea → duration/ratio → titles/script → project.json + scenes.json
 CONTRIBUTING.md               how to add a skill / brand kit / TTS provider and open PRs
 .env.example                  env variable template (never commit real keys)
@@ -181,7 +212,7 @@ CONTRIBUTING.md               how to add a skill / brand kit / TTS provider and 
 
 ### Adding your own skill or brand kit
 1. Copy a `skills/<existing>/SKILL.md` to `skills/<your-skill>/SKILL.md`, keep the shared workflow sections (Step 0/1/2/3, gates, preview/approval, brand kits, TTS policy, Do-Not list) and replace the Style Bible pillars + tool links.
-2. Create a preset in `brand-kits/_presets/<name>.json` and validate with `python3 tools/brand/brand_kit.py validate <name>`.
+2. Create a preset in `brand-kits/_presets/<name>.json` and validate with `python3 tools/brand/brand_kit.py validate <name>`; for 2D cartoon looks add an editable `art-packs/_presets/<slug>.json` and validate with `python3 tools/artpack/art_pack.py validate <slug>`.
 3. If you add a renderer for `skill-demos`, drop `script.json` + `visual.mjs` into `skill-demos/demos/<skill>/` and run the audio + render scripts.
 
 ---
@@ -189,6 +220,7 @@ CONTRIBUTING.md               how to add a skill / brand kit / TTS provider and 
 ## Security & responsible use
 - Never commit `.env`, API keys, customer data or private assets. `.gitignore` excludes `.env`, `node_modules`, caches, frames and rendered videos.
 - ElevenLabs calls consume your account quota. `vo.py` prints the character count and caches every scene (`.tts_cache/`) so unchanged scenes are not billed twice.
+- OpenRouter image generation spends credits per asset. Always review `--dry-run` prompts/count and get user approval before generating; assets are cached (`.openrouter-cache/`) and logged (`imagegen-log.jsonl`), and `OPENROUTER_API_KEY` stays in env/`.env` only.
 - Generated voiceovers, scripts and visuals are your responsibility. Verify factual claims, avoid real brand logos/testimonials without permission, disclose synthetic voice where required, and follow ElevenLabs'/edge-tts' terms and each video platform's policies.
 - Facebook reel links in skill files are third-party references used only for style analysis; do not copy their footage, audio or scripts.
 

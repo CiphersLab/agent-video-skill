@@ -6,6 +6,8 @@ Thanks for improving the Skill Video System! Issues and pull requests are welcom
 - **New style skill:** copy an existing `skills/<name>/SKILL.md`, keep the shared workflow sections intact (Step 0 environment, Step 1 references/Style Bible, **Step 2 Idea Intake** incl. optional text scene-visual treatment, **Step 3 6-stage pipeline** with browser-preview approval gate, TTS policy, brand-kit section, Do-Not list) and replace the style pillars, defaults and topic guidance. Add reference links and test by producing one 60 s demo.
 - **Brand kit preset:** add `brand-kits/_presets/<slug>.json` and validate:
   `python3 tools/brand/brand_kit.py validate <slug>`
+- **Art-direction pack preset:** add `art-packs/_presets/<slug>.json` and validate:
+  `python3 tools/artpack/art_pack.py validate <slug>`
 - **TTS provider / alignment improvements:** edit `tools/tts/vo.py`; keep the `timings_raw.json` output contract unchanged and add tests to `tools/tts/test_tts.py` (`python3 tools/tts/test_tts.py`).
 - **Demo visuals / engine:** demos live in `skill-demos/demos/<skill>/{script.json,visual.mjs}`. Render stills with `node skill-demos/lib/render.mjs <skill> --snap=3,15,30` and full clips with `cd skill-demos && python3 lib/render_all.py`.
 
@@ -18,7 +20,9 @@ Thanks for improving the Skill Video System! Issues and pull requests are welcom
 
 ## Pull request checklist
 - [ ] `python3 tools/tts/test_tts.py` passes.
+- [ ] `python3 tools/imagegen/test_openrouter.py` passes for imagegen/art-pack changes.
 - [ ] `python3 tools/brand/brand_kit.py validate <slug>` passes for any new/changed kits.
+- [ ] `python3 tools/artpack/art_pack.py validate <slug>` passes for any new/changed art packs.
 - [ ] Skill file includes: ElevenLabs default + voice ID + edge-tts fallback, Idea Intake, brand-kit step, **optional text scene-visual preview question (default No) + §2.5 treatment gate**, **optional social posting pack question + §2.6 caption/description/hashtags**, Stage 5 preview/approval gate, Do-Not list.
 - [ ] No secrets or large binaries staged (`git status`).
 - [ ] If you added a demo, include its `script.json` / `visual.mjs` and poster (`skill-demos/out/posters/<skill>.jpg`), not the MP4.

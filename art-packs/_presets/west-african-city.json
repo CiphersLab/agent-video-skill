@@ -1,0 +1,57 @@
+{
+  "slug": "west-african-city",
+  "name": "West African City / Market Town",
+  "description": "Colourful West African market-town cartoon look \u2014 editable starting point.",
+  "region": "West Africa (editable starting point \u2014 edit for your specific country, language and setting)",
+  "palette": [
+    "#E9A23B",
+    "#C44536",
+    "#1D7A6E",
+    "#F5E7C6",
+    "#2B3A67",
+    "#7D9F3C"
+  ],
+  "line_style": "clean dark outline, flat cel shading",
+  "character_guide": {
+    "skin_tones": [
+      "rich dark-brown, deep-brown and brown skin tones; varied across characters"
+    ],
+    "hair": [
+      "short coily hair, braids, wraps/gele, head-ties, fades, grey hair for elders"
+    ],
+    "outfits": [
+      "ankara/aso-oke prints, bubas, kaftans, blouses with wrappers, T-shirts, jeans, aprons, uniforms"
+    ],
+    "avoid": [
+      "no caricature, no folkloric exaggeration, no stereotypes"
+    ]
+  },
+  "environment_guide": {
+    "architecture": [
+      "painted concrete houses with courtyards, shops, market stalls, school, bus park, community square"
+    ],
+    "street": [
+      "busy market lane, colourful stalls, trees, danfo/bus, tricycles, handcarts"
+    ],
+    "interior": [
+      "family room with patterned curtains, plastic chairs, wooden cabinet, wall photos; kitchen with pots and gas stove"
+    ]
+  },
+  "props_food": [
+    "jollof/rice bowls, soup pots, plantains, market baskets, fabric rolls, school bags, lantern, mobile phone"
+  ],
+  "music_ambience": "warm talking-drum/guitar/afrobeat-light percussion + soft keys bed; market, birds, cooking ambience",
+  "fonts": {
+    "title": "Archivo",
+    "captions": "Inter",
+    "script": "Latin",
+    "direction": "ltr"
+  },
+  "prompt_fragments": {
+    "style_lock": "2D digital cartoon illustration for a family-friendly animated story video, clean dark-brown outlines of consistent weight, flat two-tone cel shading, warm hand-painted 2D background art, expressive faces, full-body cutout character style, original characters, no 3D, no photorealism, no text.",
+    "character_suffix": "Full-body character reference sheet on a plain solid white background, standing neutral front/three-quarter pose, entire body from head to feet visible, friendly natural proportions, clean outline, flat cel colours, no scenery, no ground shadow, no text.",
+    "background_suffix": "Empty 2D cartoon background plate, no people, no characters, no text, no lettering, full-bleed 16:9 widescreen scenery, clean outlines, warm hand-painted colours, soft depth, uncluttered staging area in the lower-centre where full-body characters will stand.",
+    "prop_suffix": "Clean 2D cartoon prop/prop group illustration on a plain solid white background, clean dark outline, flat cel colours, readable silhouette, no text.",
+    "negative": "3d render, CGI, photorealistic, photograph, text, letters, caption, watermark, logo, signature, UI frame, border, extra limbs, extra fingers, deformed hands, cropped head, cut-off feet, cluttered composition, horror, gore"
+  }
+}

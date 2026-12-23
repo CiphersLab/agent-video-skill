@@ -6,7 +6,7 @@ A cheap, text-only review step: before any graphics/VO are produced, the user ca
   > “Do you want to review the planned scene visuals as written text (a scene-by-scene storyboard/treatment) before I build any graphics? **No (default) / Yes**.”
 - **Default = No.** If the user says No, is silent, or just wants you to proceed, **skip this step entirely** and follow the normal flow (script → build → browser preview gate).
 - **If Yes:** after the title + script draft, produce the treatment in chat, iterate on text edits, and get explicit approval **before** locking `scenes.json`/starting Stage 2 voiceover or Stage 3 graphics build.
-- Works for **all 13 skills** (`skills/*/SKILL.md` §2.5).
+- Works for **all 14 skills** (`skills/*/SKILL.md` §2.5).
 
 ---
 
@@ -44,6 +44,7 @@ Keep blocks short and scannable. One primary visual action per beat (1.5–4 s).
 | **Chat-UI / product flow** (`chat_flow_explainer`) | Phone mockup + channel skin, chat bubbles in order, buttons, list/carousel, slot chips, payment/calendar cards, dark ops dashboard, stickers/callouts | Section headline, bubble copy, button labels, card values, CTA keyword | Flow state per beat, tap/highlight timing, which sticker appears when |
 | **Noir documentary** (`fern_3d_documentary`) | Diorama/set, silhouettes, tactical map nodes & arcs, HUD dossier panels, CCTV inset, lighting shafts | Dossier labels, counters, quote lines, captions | Camera push-in/parallax, grain/vignette, colour accent (cyan/amber/red) |
 | **Storytime / paranoia / parallax** (`rick_clips_3d_explainer`, `roblox_style_3d`, `zelva_parallax_story`) | Painted set layers, character poses/expressions, props, speech bubbles, story beat action | Speech-bubble text, comic SFX words ("CLANK!"), chapter card, captions | Character acting on stressed words, layer parallax speed, day→night lighting |
+| **2D cartoon story** (`cartoon_story_2d`) | Character sheets/cutouts on stage (which character, expression, arm gesture, position/depth), painted background plate + props, camera push/pan, story beat action | Title/chapter card, optional subtitles/speaker lines, moral + CTA end card, thumbnail title text | Art pack styling (region/generic), puppet mouth/expression sync on word timings, scene transition, asset needs (sheet/variant/background/prop) |
 
 ---
 

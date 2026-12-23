@@ -1,0 +1,57 @@
+{
+  "slug": "european-town",
+  "name": "European Town",
+  "description": "Clean European small-town cartoon look \u2014 editable starting point.",
+  "region": "Europe (editable starting point \u2014 edit for your specific country, language and setting)",
+  "palette": [
+    "#E6DED0",
+    "#8A4B3B",
+    "#3E6A70",
+    "#D9A441",
+    "#2F3E4C",
+    "#7A966B"
+  ],
+  "line_style": "clean dark outline, flat cel shading",
+  "character_guide": {
+    "skin_tones": [
+      "fair, olive, tan and brown skin tones; varied across characters"
+    ],
+    "hair": [
+      "blonde, brown, black, red, grey hair \u2014 straight, wavy or short cuts"
+    ],
+    "outfits": [
+      "everyday shirts, sweaters, coats, dresses, trousers, aprons, uniforms"
+    ],
+    "avoid": [
+      "no stereotypes or national costume caricature"
+    ]
+  },
+  "environment_guide": {
+    "architecture": [
+      "brick/stone townhouses, shopfronts, bakery, school, clinic, narrow lane, small square"
+    ],
+    "street": [
+      "cobbled or paved lane, trees, bicycles, bus, market stalls"
+    ],
+    "interior": [
+      "family home with kitchen table, cabinets, stove, curtains, framed pictures, sofa"
+    ]
+  },
+  "props_food": [
+    "bread, soup pot, coffee cups, basket, bicycle, lantern, school bag"
+  ],
+  "music_ambience": "light piano/accordion-flavoured folk bed; birds, caf\u00e9, kitchen ambience",
+  "fonts": {
+    "title": "Archivo",
+    "captions": "Inter",
+    "script": "Latin (adjust for local language)",
+    "direction": "ltr"
+  },
+  "prompt_fragments": {
+    "style_lock": "2D digital cartoon illustration for a family-friendly animated story video, clean dark-brown outlines of consistent weight, flat two-tone cel shading, warm hand-painted 2D background art, expressive faces, full-body cutout character style, original characters, no 3D, no photorealism, no text.",
+    "character_suffix": "Full-body character reference sheet on a plain solid white background, standing neutral front/three-quarter pose, entire body from head to feet visible, friendly natural proportions, clean outline, flat cel colours, no scenery, no ground shadow, no text.",
+    "background_suffix": "Empty 2D cartoon background plate, no people, no characters, no text, no lettering, full-bleed 16:9 widescreen scenery, clean outlines, warm hand-painted colours, soft depth, uncluttered staging area in the lower-centre where full-body characters will stand.",
+    "prop_suffix": "Clean 2D cartoon prop/prop group illustration on a plain solid white background, clean dark outline, flat cel colours, readable silhouette, no text.",
+    "negative": "3d render, CGI, photorealistic, photograph, text, letters, caption, watermark, logo, signature, UI frame, border, extra limbs, extra fingers, deformed hands, cropped head, cut-off feet, cluttered composition, horror, gore"
+  }
+}

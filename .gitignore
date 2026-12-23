@@ -28,6 +28,8 @@ __pycache__/
 *.wav
 *.flac
 **/audio/.tts_cache/
+**/.openrouter-cache/
+**/imagegen-log.jsonl
 skill-demos/qa/
 skill-demos/out/*.mp4
 skill-demos/out/*.log

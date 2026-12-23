@@ -1,0 +1,57 @@
+{
+  "slug": "east-african-town",
+  "name": "East African Town",
+  "description": "Sunny East African small-town cartoon look \u2014 starting point to edit for your specific culture, city and language.",
+  "region": "East Africa (editable starting point \u2014 edit for your specific country, language and setting)",
+  "palette": [
+    "#E8C27A",
+    "#B84A32",
+    "#2F7D6B",
+    "#F2EFE4",
+    "#264653",
+    "#7FA650"
+  ],
+  "line_style": "clean dark outline, flat cel shading",
+  "character_guide": {
+    "skin_tones": [
+      "deep-brown, dark-brown and brown skin tones; varied across characters"
+    ],
+    "hair": [
+      "short coily hair, afros, braids, cornrows, headwraps, short grey hair for elders"
+    ],
+    "outfits": [
+      "kitenge/ankara print dresses, blouses, shirts, khangas, trousers, aprons, school uniforms, caps/hats \u2014 everyday modern or traditional"
+    ],
+    "avoid": [
+      "no tribal caricature, no animalistic features, no stereotypes"
+    ]
+  },
+  "environment_guide": {
+    "architecture": [
+      "plaster and brick homes with corrugated roofs, small shopfronts, community hall, school, clinic, bus stage, church/mosque only if user requests"
+    ],
+    "street": [
+      "red-earth or paved road, acacia/umbrella trees, market stalls, matatu/bus, bicycles, handcarts"
+    ],
+    "interior": [
+      "simple family room with cloth curtains, wooden chairs, cabinet, wall clock, kitchen with charcoal stove/pots and woven mats"
+    ]
+  },
+  "props_food": [
+    "chapati, mandazi, tea, ugali, fruit, woven kiondo basket, metal cooking pot, lantern, school bag, handcart"
+  ],
+  "music_ambience": "warm marimba/kalimba & soft guitar bed with gentle town ambience (birds, market, cooking, bus)",
+  "fonts": {
+    "title": "Archivo",
+    "captions": "Inter",
+    "script": "Latin (add local-script fonts if needed)",
+    "direction": "ltr"
+  },
+  "prompt_fragments": {
+    "style_lock": "2D digital cartoon illustration for a family-friendly animated story video, clean dark-brown outlines of consistent weight, flat two-tone cel shading, warm hand-painted 2D background art, expressive faces, full-body cutout character style, original characters, no 3D, no photorealism, no text.",
+    "character_suffix": "Full-body character reference sheet on a plain solid white background, standing neutral front/three-quarter pose, entire body from head to feet visible, friendly natural proportions, clean outline, flat cel colours, no scenery, no ground shadow, no text.",
+    "background_suffix": "Empty 2D cartoon background plate, no people, no characters, no text, no lettering, full-bleed 16:9 widescreen scenery, clean outlines, warm hand-painted colours, soft depth, uncluttered staging area in the lower-centre where full-body characters will stand.",
+    "prop_suffix": "Clean 2D cartoon prop/prop group illustration on a plain solid white background, clean dark outline, flat cel colours, readable silhouette, no text.",
+    "negative": "3d render, CGI, photorealistic, photograph, text, letters, caption, watermark, logo, signature, UI frame, border, extra limbs, extra fingers, deformed hands, cropped head, cut-off feet, cluttered composition, horror, gore"
+  }
+}

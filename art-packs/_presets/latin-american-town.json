@@ -1,0 +1,57 @@
+{
+  "slug": "latin-american-town",
+  "name": "Latin American Town",
+  "description": "Colourful Latin American town cartoon look \u2014 editable starting point.",
+  "region": "Latin America (editable starting point \u2014 edit for your specific country, language and setting)",
+  "palette": [
+    "#F2D7A3",
+    "#C8503C",
+    "#2A7F7A",
+    "#E7A62D",
+    "#3C3F58",
+    "#7BA652"
+  ],
+  "line_style": "clean dark outline, flat cel shading",
+  "character_guide": {
+    "skin_tones": [
+      "light-tan, tan, brown and deep-brown skin tones; varied across characters"
+    ],
+    "hair": [
+      "black or brown hair: straight, wavy, curly, braids, short cuts, grey elders' hair"
+    ],
+    "outfits": [
+      "everyday shirts, dresses, skirts, trousers, ponchos/hoodies when appropriate, aprons, uniforms"
+    ],
+    "avoid": [
+      "no stereotypes, no caricature, no folkloric costume caricatures"
+    ]
+  },
+  "environment_guide": {
+    "architecture": [
+      "colourful painted plaster houses, shopfronts, plaza, church/community hall only if user requests, school, market"
+    ],
+    "street": [
+      "cobbled or paved street, plaza, trees, buses, bicycles, market stalls"
+    ],
+    "interior": [
+      "family room with tiled floor, chairs, wall photos, tv/radio, curtains; kitchen with stove and pots"
+    ]
+  },
+  "props_food": [
+    "tortillas, empanadas, fruit, coffee pot, clay pots, woven bag, school bag, lantern"
+  ],
+  "music_ambience": "light guitar/charango or marimba plucks + soft pad bed; plaza, birds, kitchen ambience",
+  "fonts": {
+    "title": "Archivo",
+    "captions": "Inter",
+    "script": "Latin",
+    "direction": "ltr"
+  },
+  "prompt_fragments": {
+    "style_lock": "2D digital cartoon illustration for a family-friendly animated story video, clean dark-brown outlines of consistent weight, flat two-tone cel shading, warm hand-painted 2D background art, expressive faces, full-body cutout character style, original characters, no 3D, no photorealism, no text.",
+    "character_suffix": "Full-body character reference sheet on a plain solid white background, standing neutral front/three-quarter pose, entire body from head to feet visible, friendly natural proportions, clean outline, flat cel colours, no scenery, no ground shadow, no text.",
+    "background_suffix": "Empty 2D cartoon background plate, no people, no characters, no text, no lettering, full-bleed 16:9 widescreen scenery, clean outlines, warm hand-painted colours, soft depth, uncluttered staging area in the lower-centre where full-body characters will stand.",
+    "prop_suffix": "Clean 2D cartoon prop/prop group illustration on a plain solid white background, clean dark outline, flat cel colours, readable silhouette, no text.",
+    "negative": "3d render, CGI, photorealistic, photograph, text, letters, caption, watermark, logo, signature, UI frame, border, extra limbs, extra fingers, deformed hands, cropped head, cut-off feet, cluttered composition, horror, gore"
+  }
+}

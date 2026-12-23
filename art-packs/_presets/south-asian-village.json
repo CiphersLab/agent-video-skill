@@ -1,0 +1,57 @@
+{
+  "slug": "south-asian-village",
+  "name": "South Asian Village / Small Town",
+  "description": "Warm South Asian village & small-town cartoon look inspired by Hindi kahani channels (starting point \u2014 edit freely to match your story).",
+  "region": "South Asia (editable starting point \u2014 adjust to the specific region, language and era)",
+  "palette": [
+    "#F3D7A6",
+    "#C96A4B",
+    "#6B9E78",
+    "#E7B44C",
+    "#3D5A6C",
+    "#A63D40"
+  ],
+  "line_style": "clean dark outline, flat cel shading",
+  "character_guide": {
+    "skin_tones": [
+      "wheatish, tan, brown and deep-brown skin tones; varied across characters"
+    ],
+    "hair": [
+      "black or dark-brown hair: braids, buns, short cuts, turbans, headscarves, grey/white hair for elders"
+    ],
+    "outfits": [
+      "sarees, salwar kameez, kurtas, dhotis, pyjamas, dupattas, shawls, turbans, school uniforms, simple bangles \u2014 modest everyday wear"
+    ],
+    "avoid": [
+      "no caricature, no exaggerated poverty imagery, no sacred symbols used disrespectfully"
+    ]
+  },
+  "environment_guide": {
+    "architecture": [
+      "plaster village houses with tiled roofs, clay walls, small temple/shrine, shopfront, bus shelter, archway gate"
+    ],
+    "street": [
+      "dusty lane or rain-wet road, banyan tree, handcart, ration shop, cycle, auto-rickshaw, bus"
+    ],
+    "interior": [
+      "open-front village kitchen with earthen stove, steel utensils; modest home room with charpai, trunk, wall shelf, framed family photo"
+    ]
+  },
+  "props_food": [
+    "parathas, poori-sabzi, tea in small glasses, steel plates, pressure cooker, brass pot, handcart, school bag, woven basket"
+  ],
+  "music_ambience": "light tabla/tanpura-flavoured world percussion + warm harmonium/pad bed; village morning birds, rain, kitchen sizzle, cart bells",
+  "fonts": {
+    "title": "Archivo",
+    "captions": "Inter",
+    "script": "Devanagari (fallback: Latin)",
+    "direction": "ltr"
+  },
+  "prompt_fragments": {
+    "style_lock": "2D digital cartoon illustration for a family-friendly animated story video, clean dark-brown outlines of consistent weight, flat two-tone cel shading, warm hand-painted 2D background art, expressive faces, full-body cutout character style, original characters, no 3D, no photorealism, no text.",
+    "character_suffix": "Full-body character reference sheet on a plain solid white background, standing neutral front/three-quarter pose, entire body from head to feet visible, friendly natural proportions, clean outline, flat cel colours, no scenery, no ground shadow, no text.",
+    "background_suffix": "Empty 2D cartoon background plate, no people, no characters, no text, no lettering, full-bleed 16:9 widescreen scenery, clean outlines, warm hand-painted colours, soft depth, uncluttered staging area in the lower-centre where full-body characters will stand.",
+    "prop_suffix": "Clean 2D cartoon prop/prop group illustration on a plain solid white background, clean dark outline, flat cel colours, readable silhouette, no text.",
+    "negative": "3d render, CGI, photorealistic, photograph, text, letters, caption, watermark, logo, signature, UI frame, border, extra limbs, extra fingers, deformed hands, cropped head, cut-off feet, cluttered composition, horror, gore"
+  }
+}

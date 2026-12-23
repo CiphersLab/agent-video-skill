@@ -11,6 +11,7 @@ Every skill in `skills/` now starts with a mandatory **Step 2 — Idea Intake** 
 | **Aspect ratio & resolution** | `9:16` `1080×1920` (Shorts/Reels/TikTok), `16:9` `1920×1080`, `1:1` `1080×1080` — the skill's default pre-selected |
 | **Language / accent / voice** | Language + ElevenLabs voice id (or per-project env `ELEVENLABS_VOICE_ID`; `python3 tools/tts/vo.py --list-voices` lists account voices). `edge-tts` only with user approval |
 | **Theme / brand palette (optional)** | Skill's default style palette, or a theme preset / custom accent colours applied live in the browser preview |
+| **Art pack (2D cartoon story)** | `generic-neutral` (default, no region) · user's own region/origin styling · saved art pack · user-uploaded references — see [`ART_PACKS.md`](ART_PACKS.md) |
 | **Text scene-visual preview?** | **No (default)** / **Yes** — if Yes, review the scene-by-scene visuals as editable text (storyboard/treatment) before any graphics are built. See [`VISUAL_TREATMENT.md`](VISUAL_TREATMENT.md) |
 | **Social posting pack (optional)** | Ask if they need posting copy: **post caption**, **description**, and/or **hashtags** for social media (or none). Separate from on-screen captions; see [`SOCIAL_POSTING.md`](SOCIAL_POSTING.md) |
 
@@ -39,6 +40,8 @@ Save to the project folder:
   "tts_provider": "elevenlabs",
   "elevenlabs_voice_id": "<voice_id>",
   "brand_kit": "lime-studio",
+  "art_pack": "generic-neutral",
+  "image_model": "google/gemini-3.1-flash-image",
   "visual_text_preview": false,
   "social_pack": { "caption": false, "description": false, "hashtags": false }
 }
@@ -68,7 +71,8 @@ Then continue with the skill's **Step 3 → 6-Stage Production**:
 
 ## Reference implementations
 
-- `skill-demos/` proves the intake-to-output loop for all 13 skills with original titles/scripts, **edge-tts** voiceovers, a native Canvas renderer and the gallery at `skill-demos/out/gallery.html` (manifest: `skill-demos/out/manifest.json`).
+- `skill-demos/` proves the intake-to-output loop for the 13 explainer/ad skills with original titles/scripts, **edge-tts** voiceovers, a native Canvas renderer and the gallery at `skill-demos/out/gallery.html` (manifest: `skill-demos/out/manifest.json`).
+- `cartoon_story_2d` uses art packs (`tools/artpack/art_pack.py`), OpenRouter image generation (`tools/imagegen/openrouter.py`, dry-run + approval gated) and cutout assets (`tools/imagegen/cutout.py`) — see [`ART_PACKS.md`](ART_PACKS.md) and [`IMAGE_GENERATION.md`](IMAGE_GENERATION.md).
 - Each production project built with a skill implements the Stage 5 browser preview/approval panel: play/pause, scrubber, scene jump buttons, brand-kit/theme colour picker, **💾 Save as brand kit**, and **✓ Approve this cut** → render command.
 - Voiceover tooling: `tools/tts/vo.py` (ElevenLabs default + voice id, edge-tts fallback); see `TTS_PROVIDERS.md`.
 - Brand kit tooling: `tools/brand/brand_kit.py`; see `BRAND_KITS.md`.

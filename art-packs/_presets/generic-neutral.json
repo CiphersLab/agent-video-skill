@@ -1,0 +1,57 @@
+{
+  "slug": "generic-neutral",
+  "name": "Generic Neutral (no region)",
+  "description": "Region-agnostic modern/timeless 2D cartoon world \u2014 no cultural markers unless the user adds them. Best default for any audience.",
+  "region": "generic / neutral, not tied to one culture or country",
+  "palette": [
+    "#F4E9D8",
+    "#6C8EA4",
+    "#D98F5A",
+    "#7BA05B",
+    "#3C4A57",
+    "#E9C46A"
+  ],
+  "line_style": "clean dark outline, flat cel shading",
+  "character_guide": {
+    "skin_tones": [
+      "light to deep brown, olive, tan, any natural human skin tones reflecting the user's characters"
+    ],
+    "hair": [
+      "straight, wavy, curly, short, long, braided, grey or white hair; any natural colour"
+    ],
+    "outfits": [
+      "simple modern everyday clothes: plain kurtas/tees, shirts, trousers, hoodies, dresses, aprons, uniforms \u2014 chosen to fit each character's role"
+    ],
+    "avoid": [
+      "no cultural stereotypes, no exaggerated features, no costume caricatures"
+    ]
+  },
+  "environment_guide": {
+    "architecture": [
+      "timeless small-town and city buildings: plaster and brick homes, shopfronts, school, clinic, community hall, bus stop"
+    ],
+    "street": [
+      "clean paved lane with trees, small market stalls, parked bus, street lamps"
+    ],
+    "interior": [
+      "simple family living room with sofa, table, plants, shelf, window; kitchen with pots and stove; modest shop interior"
+    ]
+  },
+  "props_food": [
+    "steel tiffin boxes, tea cups, bread and local fruit, handcart, notebook, bicycle, lantern, school bag, umbrella"
+  ],
+  "music_ambience": "neutral light acoustic pluck / soft piano bed with gentle everyday ambience (birds, cups, street)",
+  "fonts": {
+    "title": "Archivo",
+    "captions": "Inter",
+    "script": "Latin",
+    "direction": "ltr"
+  },
+  "prompt_fragments": {
+    "style_lock": "2D digital cartoon illustration for a family-friendly animated story video, clean dark-brown outlines of consistent weight, flat two-tone cel shading, warm hand-painted 2D background art, expressive faces, full-body cutout character style, original characters, no 3D, no photorealism, no text.",
+    "character_suffix": "Full-body character reference sheet on a plain solid white background, standing neutral front/three-quarter pose, entire body from head to feet visible, friendly natural proportions, clean outline, flat cel colours, no scenery, no ground shadow, no text.",
+    "background_suffix": "Empty 2D cartoon background plate, no people, no characters, no text, no lettering, full-bleed 16:9 widescreen scenery, clean outlines, warm hand-painted colours, soft depth, uncluttered staging area in the lower-centre where full-body characters will stand.",
+    "prop_suffix": "Clean 2D cartoon prop/prop group illustration on a plain solid white background, clean dark outline, flat cel colours, readable silhouette, no text.",
+    "negative": "3d render, CGI, photorealistic, photograph, text, letters, caption, watermark, logo, signature, UI frame, border, extra limbs, extra fingers, deformed hands, cropped head, cut-off feet, cluttered composition, horror, gore"
+  }
+}
