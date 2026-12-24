@@ -11,7 +11,8 @@
     "snap": "node scripts/render.mjs --snap=2,10,24",
     "qa": "node scripts/qa.mjs",
     "render": "node scripts/render.mjs && node scripts/encode.mjs",
-    "encode": "node scripts/encode.mjs"
+    "encode": "node scripts/encode.mjs",
+    "deliver": "node scripts/render.mjs --brand=alonah && node scripts/encode.mjs --clean"
   },
   "dependencies": {
     "playwright-core": "^1.66.1",

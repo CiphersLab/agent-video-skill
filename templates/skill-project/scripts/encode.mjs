@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Stage 6 — mux captured frames + mastered audio into the final MP4 and verify it.
 //
-//   npm run encode
+//   npm run encode            (or: npm run deliver → render + encode --clean → auto-purge temp files)
 //   node scripts/encode.mjs [--out=out/video.mp4] [--crf=18] [--preset=medium] [--frames-dir=frames] [--silent]
 //
 // Reads frames/meta.json (written by render.mjs) and uses audio/mix.wav when present.
@@ -144,3 +144,20 @@ console.log(
     `video ${v.codec_name} @ ${v.r_frame_rate} · audio ${a ? `${a.codec_name} ${a.sample_rate}Hz ${a.channels}ch` : "none"}`,
 );
 console.log(`[encode] verify → ${path.relative(PROJECT_ROOT, verifyFile)}`);
+
+// --clean (or DELIVER_CLEAN=1): after a verified delivery, purge temporary build artifacts.
+// Kept deliverables: out/ (mp4 + verify.json + contact sheet), qa/, audio/mix.wav, audio/timings_raw.json,
+// audio/scene*.wav, sources, README, approval.json.
+if ((getArg("clean", null) || process.env.DELIVER_CLEAN === "1") && verify.ok) {
+  const tempPaths = [framesDir, path.join(PROJECT_ROOT, "dist"), path.join(PROJECT_ROOT, "scripts", "__pycache__"), path.join(PROJECT_ROOT, "audio", ".tts_cache")];
+  let freed = 0;
+  for (const p of tempPaths) {
+    if (!fs.existsSync(p)) continue;
+    try {
+      const r = spawnSync("du", ["-sk", p], { encoding: "utf8" });
+      freed += (Number((r.stdout || "0").split(/\s+/)[0]) || 0) * 1024;
+      fs.rmSync(p, { recursive: true, force: true });
+    } catch {}
+  }
+  console.log(`[encode] clean ✓ removed temporary build artifacts (${(freed / 1048576).toFixed(1)} MB) — deliverables kept: out/, qa/, audio/mix.wav, audio/timings_raw.json`);
+}

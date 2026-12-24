@@ -53,7 +53,7 @@ function leftScene(ctx, t, bright = true) {
   // lockers row
   for (let i = 0; i < 4; i++) { const x = 24 + i * 126; fillRR(ctx, x, 560, 110, 470, 12, bright ? lin(ctx, x, 560, x + 110, 1030, [[0, "#ffd97a"], [1, "#e2a63a"]]) : "#3a3424", INK, 7); fillRR(ctx, x + 18, 590, 74, 60, 8, hexA("#000", 0.12)); circle(ctx, x + 88, 810, 8, INK); line(ctx, x + 12, 700, x + 98, 700); ctx.strokeStyle = INK; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(x + 12, 700); ctx.lineTo(x + 98, 700); ctx.stroke(); }
   // pennant
-  poly(ctx, [[60, 180], [300, 180], [180, 300]], bright ? "#ffcf4d" : "#5a4a22", INK, 7); text(ctx, "LUXE", 150, 240, { font: "700 34px Archivo", color: INK, align: "center" });
+  poly(ctx, [[60, 250], [300, 250], [180, 370]], bright ? "#ffcf4d" : "#5a4a22", INK, 7); text(ctx, "LUXE", 150, 310, { font: "700 34px Archivo", color: INK, align: "center" });
   // snack table
   fillRR(ctx, 300, 1150, 220, 40, 10, "#fff", INK, 7); fillRR(ctx, 330, 1190, 24, 160, 8, "#c8d6dd", INK, 6); fillRR(ctx, 466, 1190, 24, 160, 8, "#c8d6dd", INK, 6);
   for (let i = 0; i < 4; i++) fillRR(ctx, 318 + i * 44, 1110, 34, 42, 8, ["#ff7b7b", "#ffd84d", "#6ee7b7", "#a78bfa"][i], INK, 5);
@@ -68,7 +68,7 @@ function rightScene(ctx, t, bright = true) {
   // floor
   ctx.fillStyle = bright ? "#7c4a3d" : "#0c0a16"; ctx.fillRect(540, 1080, 540, 840);
   // graffiti
-  ctx.save(); ctx.translate(760, 560); ctx.rotate(-0.08); text(ctx, "VALLEY", 0, 0, { font: "700 82px Archivo", color: bright ? "#ffd84d" : "#8b7a3a", stroke: INK, lw: 10 }); ctx.restore();
+  ctx.save(); ctx.translate(795, 560); ctx.rotate(-0.08); text(ctx, "VALLEY", 0, 0, { font: "700 82px Archivo", color: bright ? "#ffd84d" : "#8b7a3a", stroke: INK, lw: 10, align: "center", maxW: 450 }); ctx.restore();
   // poster
   fillRR(ctx, 900, 260, 130, 170, 12, bright ? "#fef3c7" : "#4a4435", INK, 6); text(ctx, "LOCK", 965, 330, { font: "700 28px Archivo", color: INK, align: "center" }); text(ctx, "IN", 965, 372, { font: "700 34px Archivo", color: "#b91c1c", align: "center" });
   // vending machine right side near divider
@@ -90,7 +90,7 @@ export default {
       blocky(ctx, 250, 560, 1.55, { shirt: "#2bb3f0", pants: "#e7edf5", backpack: GOLD, face: "grin", hat: GOLD, hair: "#4a2f1c", t });
       blocky(ctx, 830, 1330, 1.55, { shirt: "#e0563f", pants: "#3a4a63", face: "smile", hair: "#24160f", shoesTaped: true, glow: MINT, t });
       text(ctx, "RICH SIDE", 270, 300, { font: "900 86px Archivo", color: GOLD, align: "center", stroke: INK, lw: 14 });
-      text(ctx, "POOR SIDE", 812, 1640, { font: "900 86px Archivo", color: MINT, align: "center", stroke: INK, lw: 14 });
+      text(ctx, "POOR SIDE", 805, 1640, { font: "900 86px Archivo", color: MINT, align: "center", stroke: INK, lw: 14, maxW: 490 });
       fillRR(ctx, 220, 840, 640, 190, 34, "#ffffff", INK, 10); text(ctx, "SCHOOL", 540, 918, { font: "900 64px Archivo", color: INK, align: "center" }); text(ctx, "LOCK-IN SHOWDOWN", 540, 990, { font: "900 52px Archivo", color: "#b91c1c", align: "center" });
       // sparkles
       for (const [x, y] of [[820, 340], [140, 1240], [960, 210]]) { const a = 0.5 + 0.5 * Math.sin(t * 3 + x); star(ctx, x, y, 22 + a * 8, "#fff", null, 0, 4, 0.3); }
@@ -110,8 +110,8 @@ export default {
       // map held by valley kid
       fillRR(ctx, 800, 820, 130, 96, 10, "#fef3c7", INK, 6); ctx.setLineDash([8, 6]); ctx.strokeStyle = "#b91c1c"; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(816, 890); ctx.quadraticCurveTo(860, 840, 906, 866); ctx.stroke(); ctx.setLineDash([]); text(ctx, "X", 900, 876, { font: "700 26px Archivo", color: "#b91c1c" });
       // labels pop
-      const lp = backOut(prog(t, b0 + 1.0, 0.4)); if (lp > 0) { ctx.save(); ctx.translate(270, 330); ctx.scale(lp, lp); text(ctx, "NEW SNEAKERS", 0, 0, { font: "700 28px Inter8", color: "#fff", align: "center", stroke: INK, lw: 8 }); ctx.restore(); }
-      const rp = backOut(prog(t, b0 + 4.4, 0.4)); if (rp > 0) { ctx.save(); ctx.translate(810, 360); ctx.scale(rp, rp); text(ctx, "DUCT TAPE + A PLAN", 0, 0, { font: "700 28px Inter8", color: "#fff", align: "center", stroke: INK, lw: 8 }); ctx.restore(); }
+      const lp = backOut(prog(t, b0 + 1.0, 0.4)); if (lp > 0) { ctx.save(); ctx.translate(270, 465); ctx.scale(lp, lp); text(ctx, "NEW SNEAKERS", 0, 0, { font: "700 28px Inter8", color: "#fff", align: "center", stroke: INK, lw: 8 }); ctx.restore(); }
+      const rp = backOut(prog(t, b0 + 4.4, 0.4)); if (rp > 0) { ctx.save(); ctx.translate(805, 466); ctx.scale(rp, rp); text(ctx, "DUCT TAPE + A PLAN", 0, 0, { font: "700 28px Inter8", color: "#fff", align: "center", stroke: INK, lw: 8, maxW: 430 }); ctx.restore(); }
       // snacks icon left
       fillRR(ctx, 330, 1200, 160, 48, 24, "#fff", INK, 6); text(ctx, "SNACKS ✓", 410, 1233, { font: "700 24px Inter8", color: INK, align: "center" });
     } else if (t < b2_1 + 0.25) {

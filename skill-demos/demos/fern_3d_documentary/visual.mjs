@@ -78,7 +78,7 @@ export default {
       for (let i = 0; i < 4; i++) line(ctx, -70, paperY + 34 + i * 18, 70, paperY + 34 + i * 18); ctx.strokeStyle = "#9aa3ad"; ctx.lineWidth = 3; for (let i = 0; i < 4; i++) { ctx.beginPath(); ctx.moveTo(-70, paperY + 34 + i * 18); ctx.lineTo(70 - (i % 2) * 30, paperY + 34 + i * 18); ctx.stroke(); }
       ctx.restore();
       // flying slips
-      for (let i = 0; i < 5; i++) { const u = ((t * 0.18 + i * 0.2) % 1); ctx.save(); ctx.translate(1020 + Math.sin(u * 5 + i) * 120 - u * 40, 520 - u * 300); ctx.rotate(Math.sin(u * 4 + i) * 0.5); ctx.globalAlpha = 1 - u * 0.7; fillRR(ctx, -56, -36, 112, 72, 6, "#f7f3e6"); text(ctx, "$81M", 0, 8, { font: "700 24px JBMono", color: "#b91c1c", align: "center" }); ctx.restore(); }
+      for (let i = 0; i < 5; i++) { const u = ((t * 0.18 + i * 0.2) % 1); ctx.save(); ctx.translate(210 + Math.sin(u * 5 + i) * 45 + u * 25, -220 - u * 300); ctx.rotate(Math.sin(u * 4 + i) * 0.5); ctx.globalAlpha = 1 - u * 0.7; fillRR(ctx, -56, -36, 112, 72, 6, "#f7f3e6"); text(ctx, "$81M", 0, 8, { font: "700 24px JBMono", color: "#b91c1c", align: "center" }); ctx.restore(); }
       ctx.restore();
       // terminal screen
       fillRR(ctx, 520, 590, 260, 180, 12, "#08131f", CYAN, 3); ctx.save(); ctx.globalAlpha = 0.8; for (let i = 0; i < 5; i++) text(ctx, ["> SWIFT OUT", "> 35 TXNS", "> LEDGER 00:00", "> $81,000,000", "> ROUTING…"][i], 540, 634 + i * 28, { font: "600 19px JBMono", color: i === 3 ? AMBER : hexA(CYAN, 0.85) }); ctx.restore();
@@ -98,7 +98,7 @@ export default {
       ctx.fillStyle = "rgba(111,214,255,0.08)"; for (let y = 250; y < 500; y += 6) ctx.fillRect(130, y, 210, 2);
       text(ctx, "MALWARE", 370, 300, { font: "700 44px Archivo", color: CREAM });
       text(ctx, "PERSISTENT · PATIENT", 370, 342, { font: "600 20px JBMono", color: AMBER });
-      wrapLines(ctx, "Quietly watches the bank's routines — then strikes at exactly the right moment.", 240).forEach((ln, i) => text(ctx, ln, 370, 392 + i * 30, { font: "500 22px Inter5", color: MUT }));
+      wrapLines(ctx, "Quietly watches the bank's routines — then strikes at exactly the right moment.", 240, { font: "500 22px Inter5" }).forEach((ln, i) => text(ctx, ln, 370, 392 + i * 30, { font: "500 22px Inter5", color: MUT }));
       // learned traits checklist
       const traits = [["LOGIN TIMES", b0 + 2.0], ["PAYMENT ROUTINES", b0 + 4.2], ["TRUSTED TECHNICIAN", b0 + 6.6]];
       traits.forEach(([lb, tt], i) => { const on = t >= tt; const y = 560 + i * 78; fillRR(ctx, 130, y, 480, 58, 12, on ? "rgba(111,214,255,0.10)" : "rgba(255,255,255,0.03)", on ? hexA(CYAN, 0.45) : "rgba(255,255,255,0.08)", 2); circle(ctx, 164, y + 29, 11, on ? CYAN : "#2a3d54"); if (on) { ctx.strokeStyle = "#04121e"; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(158, y + 29); ctx.lineTo(163, y + 34); ctx.lineTo(171, y + 23); ctx.stroke(); } text(ctx, lb, 192, y + 38, { font: "600 24px JBMono", color: on ? CREAM : MUT }); });

@@ -31,7 +31,7 @@ npm install                 # vite + playwright-core (uses system Chrome/Chromiu
 # 1. Preview + adjust (Stage 5 panel at http://127.0.0.1:5173)
 npm run dev
 
-# 2. QA gate (console errors, forward/reverse seek, scene jumps, preview smoke)
+# 2. QA gate (console errors, forward/reverse seek, scene jumps, preview smoke + visual bounds/channel audit)
 npm run qa
 
 # 3. Optional: real voiceover timings from the shared TTS tool (ElevenLabs default)
@@ -57,7 +57,7 @@ For the full audio master expected by `encode.mjs`, place the mixed/mastered tra
 | **Stage 3 — Brand kit → theme** | `vite.config.js`, `src/kits.js`, `src/default-kit.json` | Loads presets + saved kits from `<repo>/brand-kits/` through the `virtual:brand-kits` module (override with `BRAND_KITS_DIR`). Tokens: backdrop stops + `scene_overrides`, primary/accent/highlight/surface/ink, caption style/colours, chat colours, typography, defaults, logo. Bundled fallback `lime-studio` keeps the template runnable standalone. |
 | **Stage 3 — Timeline + captions** | `src/timeline.js`, `src/captions.js` | Reads `audio/timings_raw.json` (vo.py contract) or falls back to estimated timings from `scenes.json`. Builds word-level captions chunks, `pill` / `outline` / `highlight` caption rendering, `pill` / `outline` / `highlight` kit capsule styles, active-word highlight. |
 | **Stage 3 — Visual stage** | `src/visuals.js`, `src/draw.js` | Default brand-kit-driven beat card: gradient backdrop (+ per-scene overrides), brand tag, headline swap, beat card with progress + dots, end-card CTA pill (`Comment <CTA_KEYWORD>`), karaoke captions. Replace `drawScene(ctx, t, state)` per skill. |
-| **Stage 4 — QA** | `scripts/qa.mjs`, `scripts/render.mjs --snap=` | Headless checks: 0 console/page errors on render + preview routes, deterministic forward/reverse seeking, scene jumps land on starts, preview controls mount/play/colour-gates-approval, per-beat stills → `qa/`, report → `qa/report.json`. |
+| **Stage 4 — QA** | `scripts/qa.mjs`, `scripts/render.mjs --snap=` | Headless checks: 0 console/page errors on render + preview routes, deterministic forward/reverse seeking, scene jumps land on starts, preview controls mount/play/colour-gates-approval, **measured text/box ink audit per scene** (overflow/padding/edge/overlap warnings fail QA), per-beat stills → `qa/`, report → `qa/report.json`. |
 | **Stage 5 — Preview + approval** | `src/preview.js`, `src/main.js`, `src/style.css` | External panel: play/pause, restart, loop, scrubber + time, scene jump buttons; brand-kit dropdown (saved + presets); live colour pickers for backdrop stops, accents, captions and chat UI; **Save as brand kit**; **Approve this cut** → prints `node scripts/render.mjs --brand=<slug> && npm run encode`. |
 | **Stage 5 — Save/approve API** | `vite.config.js` middleware | `POST /api/brand-kits/save` validates and writes `brand-kits/<slug>/brand-kit.json` (presets stay read-only; static preview fallback downloads the JSON). `POST /api/approve` writes `approval.json` in the project. |
 | **Capture API + render** | `src/main.js`, `scripts/render.mjs` | `?render=1` hides the UI and exposes `window.DirectorTimeline.setTime(t)`, `window.captureFrame(frameIndex)`, `window.captureAt(seconds)` and `window.__META`. `render.mjs` runs Vite programmatically, opens the render route in headless Chrome, writes `frames/frame_%05d.jpg` + `frames/meta.json`. |
@@ -136,3 +136,7 @@ approval.json              Stage 5 approval record (gitignored)
 - Fonts: Inter (SIL OFL, see `src/assets/fonts/OFL-Inter.txt`) is bundled so builds stay offline and deterministic.
 - The default `src/visuals.js` is intentionally generic (a clean branded beat card) — it is the **engine plumbing**, not any skill's final look. Each skill's `SKILL.md` Style Bible pillars are what you implement inside `drawScene`.
 - Never commit `.env`, API keys, `node_modules/`, generated media (`*.mp4`, `*.wav`) or `frames/`.
+
+## Auto-clean on delivery
+
+Run `npm run deliver` (render → encode → verify → purge). When `verify.ok === true`, `encode.mjs --clean` removes `frames/`, `dist/`, `scripts/__pycache__/` and `audio/.tts_cache/`; deliverables (`out/`, `qa/`, `audio/mix.wav`, `audio/timings_raw.json`, sources) stay. Mandatory for every skill delivery.

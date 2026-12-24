@@ -9,6 +9,7 @@ import path from "path";
 import { spawn } from "child_process";
 import { once } from "events";
 import { fileURLToPath } from "url";
+import { beginAudit, endAudit } from "./draw.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
@@ -30,6 +31,36 @@ function drawFrame(i) {
   ctx.save();
   try { V.draw(ctx, t, timings); } catch (e) { ctx.restore(); throw e; }
   ctx.restore();
+}
+
+// Pre-render visual QA gate: block the render when labels overflow boxes,
+// leave the canvas or collide, or a chat demo carries the wrong channel skin.
+if (!opts.snap && !opts["skip-qa"]) {
+  const EXPECTED_CHANNEL = { chat_flow_explainer: "whatsapp" };
+  const scenes = timings.scenes || [];
+  const times = [];
+  for (let i = 0; i < scenes.length; i++) {
+    const start = scenes[i].start ?? 0;
+    const next = scenes[i + 1]?.start ?? timings.duration;
+    const span = Math.max(0.25, next - start);
+    for (const f of [0.06, 0.35, 0.62, 0.86, 0.97]) times.push(Math.max(0, Math.min(timings.duration - 0.01, start + span * f)));
+  }
+  const warnings = [];
+  const seen = new Set();
+  for (const t of times) {
+    beginAudit(W, H);
+    try { ctx.save(); V.draw(ctx, t, timings); ctx.restore(); } catch (e) { endAudit(); throw e; }
+    const audit = endAudit();
+    for (const w of audit.warnings || []) { const k = JSON.stringify(w); if (!seen.has(k)) { seen.add(k); warnings.push({ t: Math.round(t * 100) / 100, ...w }); } }
+  }
+  const expectedChannel = EXPECTED_CHANNEL[skill];
+  if (expectedChannel && V.channel !== expectedChannel) warnings.push({ kind: "channel-skin-mismatch", expected: expectedChannel, actual: V.channel || null });
+  if (warnings.length) {
+    console.error(`[qa] FAIL ${skill}: ${warnings.length} visual warning(s) — fix before rendering`);
+    console.error("  " + JSON.stringify(warnings.slice(0, 10)));
+    process.exit(1);
+  }
+  console.log(`[qa] PASS ${skill}: ${times.length} audit samples · 0 warnings`);
 }
 
 if (opts.snap) {

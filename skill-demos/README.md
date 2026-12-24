@@ -9,7 +9,8 @@ Fast native-Canvas showcase of every skill in this repo, using **edge-tts** voic
 - `demos/<skill>/audio/` — generated edge-tts scene WAVs, `timings.json`, `mix.wav` (git-ignored WAVs/MP3s; `timings.json` is kept).
 - `lib/gen_vo.py` — edge-tts synth + word timings, auto-paces speech into a 60 s target.
 - `lib/mix.py` — procedural underscore + UI foley, ducking, 2-pass loudnorm to −14 LUFS.
-- `lib/render.mjs` — native Skia Canvas renderer → image2pipe → FFmpeg H.264/AAC MP4.
+- `lib/render.mjs` — native Skia Canvas renderer → image2pipe → FFmpeg H.264/AAC MP4. Full renders first run the **pre-render visual QA gate** (instrumented ink/box bounds, edge/overlap checks, chat channel-skin metadata) and refuse to render on warnings.
+- `lib/qa.mjs` — standalone per-scene visual QA (`npm run qa`) → `qa/<skill>.json`.
 - `lib/render_all.py` — renders all 13 in parallel (4 workers).
 - `lib/make_gallery.py` — rebuilds `out/manifest.json`, posters and `out/gallery.html`.
 - `demos/*/audio/sfx.json` — optional custom SFX cues `{t,type,gain?,pan?}` (types: pop, tick, click, ding, chime, thud, boom, whoosh, boing, stamp, rise).

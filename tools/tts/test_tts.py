@@ -211,6 +211,23 @@ class EndToEndTests(unittest.TestCase):
         self.assertNotEqual(r.returncode, 0)
         self.assertIn("ELEVENLABS_API_KEY is not set", r.stderr)
 
+    def test_gap_after_per_scene(self):
+        inp = self.td / "scenes_gap.json"
+        inp.write_text(json.dumps({"scenes": [
+            {"id": "one", "text": "First line."},
+            {"id": "hold", "text": "Big moment.", "gap_after": 0.9},
+            {"id": "three", "text": "Next line."},
+        ]}))
+        out = self.td / "out_gap"
+        r = self.run_cli(["--input", str(inp), "--out-dir", str(out), "--gap", "0.1"])
+        self.assertEqual(r.returncode, 0, r.stderr + r.stdout)
+        timings = json.loads((out / "timings_raw.json").read_text())
+        one, hold, three = timings["scenes"]
+        # default gap before "hold", overridden gap_after after "hold"
+        self.assertAlmostEqual(hold["start"] - (one["start"] + one["audio_dur"]), 0.1, delta=0.02)
+        self.assertAlmostEqual(three["start"] - (hold["start"] + hold["audio_dur"]), 0.9, delta=0.02)
+        self.assertNotIn("gap_after", hold)
+
     def test_speed_422_fallback_to_tempo(self):
         inp = self.td / "scenes_speed.json"
         inp.write_text(json.dumps([{"id": "speedtest", "text": "SPEEDFALLBACK works fast."}]))

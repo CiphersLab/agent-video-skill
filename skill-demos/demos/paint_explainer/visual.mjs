@@ -210,10 +210,11 @@ export default {
     for (let i = 0; i < 3; i++) {
       const x = 350 + i * 610;
       fillRR(ctx, x - 220, 390, 440, 330, 26, "#fff", OUT, 9);
-      circle(ctx, x - 160, 450, 40, [RED, BLUE, GREEN][i], OUT, 6); text(ctx, String(i + 1), x - 160, 466, { font: "700 44px Archivo", color: "#fff", align: "center" });
-      text(ctx, ["KEYS IN CAR", "MOM FOUND IT", "SELFIE POSTED"][i], x, 480, { font: "700 36px Archivo", color: OUT, align: "center", maxW: 330 });
+      // cross drawn first so it only marks the portrait area and never covers text
+      ctx.save(); ctx.strokeStyle = RED; ctx.lineWidth = 14; ctx.lineCap = "round"; line(ctx, x - 175, 545, x + 175, 700); line(ctx, x + 175, 545, x - 175, 700); ctx.restore();
+      circle(ctx, x - 176, 430, 32, [RED, BLUE, GREEN][i], OUT, 6); text(ctx, String(i + 1), x - 176, 443, { font: "700 36px Archivo", color: "#fff", align: "center" });
+      text(ctx, ["KEYS IN CAR", "MOM FOUND IT", "SELFIE POSTED"][i], x, 502, { font: "700 34px Archivo", color: OUT, align: "center", maxW: 360 });
       head(ctx, x, 620, 0.72, ["shock", "shock", "smug"][i], SKIN, ["#2B2B2B", "#B8B8C0", "#1F1F1F"][i]);
-      ctx.save(); ctx.strokeStyle = RED; ctx.lineWidth = 16; ctx.lineCap = "round"; line(ctx, x - 200, 410, x + 200, 720); line(ctx, x + 200, 410, x - 200, 720); ctx.restore();
     }
     fillRR(ctx, 560, 790, 800, 130, 30, YEL, OUT, 9);
     text(ctx, "3 CRIMES · 3 TINY MISTAKES", 960, 870, { font: "700 48px Archivo", color: OUT, align: "center" });

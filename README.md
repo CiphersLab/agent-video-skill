@@ -247,6 +247,16 @@ tools/
 templates/
   skill-project/              Vite production starter: brand-kit theme, DirectorTimeline,
                               karaoke captions, Stage 5 preview/approval, render/QA/encode
+projects/
+  alonah-five-inboxes/        Alonah #1 "Five Inboxes. One AI Receptionist." (9:16, 56.5s, chat-flow explainer,
+                              ElevenLabs VO, voice-first procedural mix, QA + MP4)
+  alonah-salon-booking/       Alonah #2 "The Salon That Never Misses a Booking" (52.8s, same brand kit + flow engine)
+  alonah-phone-receptionist/  Alonah #3 "Your Customers Are Calling. Who's Answering?" (52.0s, live call screen)
+  alonah-dental-clinic/       Alonah #4 "The Customer Who Never Had to Call Reception Again" (51.3s, WhatsApp clinic flow)
+  alonah-customer-memory/     Alonah #5 "Your Business Should Remember Its Customers" (59.5s, memory / retention flow)
+                              (#2–#5 share src/flow.js, voice FLj50PrMa40MhGHappOt @ speed 1.15, word-keyed mix, QA + MP4)
+  alonah-55/                  55-video batch from the Alonah social script library (11 categories × 5, 29–40s each,
+                              auto storyboards on flow.js, shared mixer, QA + auto-approval + auto-clean, master contact sheet)
 skill-demos/                  native Canvas demo engine + 13 demos (scripts, audio, visuals, gallery)
   lib/                        gen_vo.py, mix.py, render.mjs, draw/kit helpers, render_all.py
   demos/<skill>/              script.json, visual.mjs, audio/(timings.json, mix.wav, scene wavs)
@@ -281,3 +291,11 @@ opencode.json                 OpenCode V2 project config: free DeepSeek V4.1 Fla
 
 ## License
 MIT — see [`LICENSE`](LICENSE). You may use, modify and redistribute the toolkit; attribution is appreciated.
+
+## Auto-clean on delivery
+
+### Pre-render visual QA gate
+
+`npm run qa` is a hard gate before render. Beyond console errors, deterministic forward/reverse seeking, scene jumps and preview controls, it samples **every scene at several animation stages** and audits instrumented text/box geometry (`qa/report.json` → `checks.visualAudit`): measured glyph ink must stay inside its pill/bubble/card/CTA with padding, never touch or cross canvas edges, and never overlap sibling text. Multi-channel chat projects also resolve the expected channel per scene (including mid-script switches) and assert header palette, badge, subtitle, chat wallpaper and bubble colours against that channel's skin (`checks.channelSkins`). Any warning fails QA and blocks render.
+
+Deliver a project with `npm run deliver` (render → encode → verify → purge temp). After `verify.ok === true`, `encode.mjs --clean` deletes `frames/`, `dist/`, `scripts/__pycache__/` and `audio/.tts_cache/`; the deliverables (`out/`, `qa/`, `audio/mix.wav`, `audio/timings_raw.json`, scene WAVs, sources) stay. Included in the starter template and every project under `projects/`.

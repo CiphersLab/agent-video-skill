@@ -238,3 +238,9 @@ The user must review the generated art and the cut in a real browser **before** 
 - **Optional text treatment:** `VISUAL_TREATMENT.md` (only when user opts in; default No).
 - **Optional social posting pack:** `SOCIAL_POSTING.md` (caption / description / hashtags; never auto-post).
 - **Demos & render engine:** `skill-demos/` (existing 60 s demos for the other skills, original scripts, edge-tts audio, native Canvas renderer, gallery + manifest) — use its patterns as a starting point for deterministic timeline/capture.
+
+## 🧹 Delivery Rule — Auto-Clean Temp Files (mandatory, all skills)
+- Whenever a video or final asset is delivered (after the final verification passes), automatically delete every temporary build artifact created for that job: `frames/`, `dist/`, `scripts/__pycache__/`, `audio/.tts_cache/`, scratch files/logs in `/tmp`, and any intermediate renders/caches that are not listed as deliverables.
+- Kept as deliverables: final media in `out/` (MP4/images, `.verify.json`, contact sheet), `qa/` (report + stills), `audio/mix.wav`, `audio/timings_raw.json`, scene VO WAVs, project sources, `README.md`, `approval.json` (when applicable).
+- Vite `skill-project` pipeline: deliver with `npm run deliver` (= `render.mjs` → `encode.mjs --clean`). `encode.mjs --clean` deletes the temp folders only when `verify.ok === true`. Batch/multi-video jobs run the same auto-clean after each delivered video and purge shared temp folders when the batch finishes.
+- Never leave `frames/`, `dist/`, `.tts_cache/` or scratch temp files behind after a delivery; re-running delivery rebuilds them and purges them again. This rule applies to every skill and every template starter, not just one.

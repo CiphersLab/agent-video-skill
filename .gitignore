@@ -43,3 +43,22 @@ templates/skill-project/approval.json
 !skill-demos/out/manifest.json
 !skill-demos/out/posters/
 !skill-demos/out/posters/*.jpg
+
+# Per-project generated output (VO WAVs already ignored via *.wav)
+projects/*/frames/
+projects/*/out/
+projects/*/qa/
+projects/*/approval.json
+# 55-video batch (projects/alonah-55): keep sources + timings, ignore nested generated output
+projects/*/videos/*/frames/
+projects/*/videos/*/out/
+projects/*/videos/*/qa/
+projects/*/videos/*/dist/
+projects/*/videos/*/approval.json
+projects/*/videos/*/node_modules
+projects/*/videos/*/scripts/__pycache__/
+
+
+projects/*
+
+brand-kits/*

@@ -1,5 +1,5 @@
 // 3D Map Explainer — The Tiny Island That Sold Its Own Ground (Nauru-inspired, 9:16)
-import { clamp, lerp, smooth, easeOut, easeInOut, backOut, prog, rr, fillRR, text, wrapLines, captionChunks, drawCaptions, sceneTimes, wordTime, star, arrow, lin, rad, circle, line, poly, hexA, paperNoise } from "../../lib/kit.mjs";
+import { clamp, lerp, smooth, easeOut, easeInOut, backOut, prog, rr, fillRR, text, boxText, wrapLines, measureInk, captionChunks, drawCaptions, sceneTimes, wordTime, star, arrow, lin, rad, circle, line, poly, hexA, paperNoise } from "../../lib/kit.mjs";
 const W = 1080, H = 1920;
 const CYAN = "#67e8f9", AMBER = "#ffc24b", RED = "#ef4444", COBALT = "#0b54b8", INK = "#06131f", WHITE = "#f2fbff";
 const CH = [];
@@ -61,22 +61,28 @@ function mapWorld(ctx, t, o) {
   for (let i = 0; i < 6; i++) { const cx = ((i * 230 + t * 14) % (W + 300)) - 150, cy = 300 + i * 210 + Math.sin(t * 0.3 + i) * 20; const cg = ctx.createRadialGradient(cx, cy, 10, cx, cy, 150); cg.addColorStop(0, "rgba(255,255,255,0.16)"); cg.addColorStop(1, "rgba(255,255,255,0)"); ctx.save(); ctx.translate(cx, cy); ctx.scale(1.8, 0.55); ctx.fillStyle = cg; ctx.beginPath(); ctx.arc(0, 0, 150, 0, 6.28); ctx.fill(); ctx.restore(); }
 }
 function holoLabel(ctx, x, y, title, sub, align = "left", col = CYAN) {
-  ctx.save(); ctx.font = "700 30px Inter8"; const w = Math.max(ctx.measureText(title).width, sub ? 24 * sub.length * 0.55 : 0) + 44; const bx = align === "left" ? x : x - w;
-  fillRR(ctx, bx, y, w, sub ? 92 : 56, 14, "rgba(4,20,30,0.82)", hexA(col, 0.55), 2.5);
-  text(ctx, title, bx + 20, y + 38, { font: "700 30px Inter8", color: "#ffffff" });
-  if (sub) text(ctx, sub, bx + 20, y + 74, { font: "500 23px Inter5", color: hexA(col, 0.95) });
-  ctx.restore();
+  const titleFont = "700 28px Inter8", subFont = "500 21px Inter5";
+  const m1 = measureInk(ctx, title, titleFont), m2 = sub ? measureInk(ctx, sub, subFont) : { span: 0 };
+  const w = Math.ceil(Math.max(m1.span, m2.span)) + 36, h = sub ? 92 : 62;
+  let bx = align === "left" ? x : x - w;
+  bx = Math.max(20, Math.min(W - 20 - w, bx));
+  fillRR(ctx, bx, y, w, h, 14, "rgba(4,20,30,0.82)", hexA(col, 0.55), 2.5);
+  boxText(ctx, title, bx, y + (sub ? 6 : 0), w, sub ? 46 : h, { font: titleFont, color: "#ffffff", align: "left", padX: 18, padY: 4, lineGap: 0.05, maxLines: 1 });
+  if (sub) boxText(ctx, sub, bx, y + 50, w, 38, { font: subFont, color: hexA(col, 0.95), align: "left", padX: 18, padY: 3, lineGap: 0.05, maxLines: 1 });
 }
-function markerLabel(ctx, x, y, txt, rot = -0.08) {
+function markerLabel(ctx, x, y, txt, rot = -0.08, maxW = null) {
   ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
-  text(ctx, txt, 0, 0, { font: "700 46px HandB", color: "#ffe04d", stroke: "rgba(10,25,15,0.85)", lw: 9 });
+  text(ctx, txt, 0, 0, { font: "700 46px HandB", color: "#ffe04d", stroke: "rgba(10,25,15,0.85)", lw: 9, maxW });
   ctx.restore();
 }
 function stamp(ctx, x, y, top, bottom, rot = -0.18, s = 1) {
+  const tf = "900 46px Archivo", bf = "700 26px Inter8";
+  const w = Math.ceil(Math.max(measureInk(ctx, top, tf).span, measureInk(ctx, bottom, bf).span)) + 48;
+  const bw = Math.max(300, w), bh = 136;
   ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
-  fillRR(ctx, -170, -68, 340, 136, 14, "rgba(239,68,68,0.12)", "#ef4444", 8);
-  text(ctx, top, 0, -6, { font: "900 50px Archivo", color: "#ef4444", align: "center" });
-  text(ctx, bottom, 0, 42, { font: "700 28px Inter8", color: "#ef4444", align: "center" });
+  fillRR(ctx, -bw / 2, -bh / 2, bw, bh, 14, "rgba(239,68,68,0.12)", "#ef4444", 8);
+  boxText(ctx, top, -bw / 2, -bh / 2 + 8, bw, 66, { font: tf, color: "#ef4444", align: "center", padX: 18, padY: 4, lineGap: 0.05, maxLines: 1 });
+  boxText(ctx, bottom, -bw / 2, 14, bw, 50, { font: bf, color: "#ef4444", align: "center", padX: 18, padY: 4, lineGap: 0.05, maxLines: 1 });
   ctx.restore();
 }
 export default {
@@ -91,7 +97,8 @@ export default {
       mapWorld(ctx, t, { zoom, oy: lerp(60, -30, prog(t, h0, 10)) });
       // HUD top
       fillRR(ctx, 48, 70, 420, 62, 31, "rgba(4,20,30,0.8)", hexA(CYAN, 0.5), 2.5); circle(ctx, 90, 101, 9, RED);
-      text(ctx, "NAURU · PACIFIC OCEAN", 114, 111, { font: "700 27px Inter8", color: "#fff" }); text(ctx, "0°32'S · 166°55'E", 996, 110, { font: "600 24px JBMono", color: hexA(CYAN, 0.9), align: "right" });
+      boxText(ctx, "NAURU · PACIFIC OCEAN", 114, 73, 342, 56, { font: "700 27px Inter8", color: "#fff", align: "left", padX: 4, padY: 4, lineGap: 0.04, maxLines: 1 });
+      text(ctx, "0°32'S · 166°55'E", 996, 110, { font: "600 24px JBMono", color: hexA(CYAN, 0.9), align: "right", maxW: 460 });
       // labels pop in
       const lp = (d) => backOut(prog(t, h0 + d, 0.45));
       let p = lp(0.8); if (p > 0) { ctx.save(); ctx.translate(540, 430); ctx.scale(p, p); text(ctx, "NAURU", 0, 0, { font: "900 106px Archivo", color: "#ffffff", align: "center", stroke: "#041a26", lw: 16 }); ctx.restore(); }
@@ -100,9 +107,16 @@ export default {
       // stats row
       p = lp(3.0); if (p > 0) {
         ctx.save(); ctx.globalAlpha = clamp((t - h0 - 3) / 0.4);
-        fillRR(ctx, 70, 1420, 300, 150, 22, "rgba(4,20,30,0.82)", hexA(CYAN, 0.45), 2.5); text(ctx, "21 km²", 96, 1504, { font: "900 56px Archivo", color: "#fff" }); text(ctx, "LAND AREA", 98, 1544, { font: "700 22px Inter7", color: CYAN });
-        fillRR(ctx, 390, 1420, 300, 150, 22, "rgba(4,20,30,0.82)", hexA(CYAN, 0.45), 2.5); text(ctx, "1 ROAD", 416, 1504, { font: "900 54px Archivo", color: "#fff" }); text(ctx, "20 KM COAST LOOP", 418, 1544, { font: "700 22px Inter7", color: CYAN });
-        fillRR(ctx, 710, 1420, 300, 150, 22, "rgba(4,20,30,0.82)", hexA(CYAN, 0.45), 2.5); text(ctx, "1 RUNWAY", 736, 1504, { font: "900 48px Archivo", color: "#fff" }); text(ctx, "THE ISLAND'S LIFELINE", 738, 1544, { font: "700 22px Inter7", color: CYAN });
+        const stats = [
+          [70, "21 km²", "LAND AREA", 54],
+          [390, "1 ROAD", "20 KM COAST LOOP", 52],
+          [710, "1 RUNWAY", "THE ISLAND'S LIFELINE", 46],
+        ];
+        for (const [sx, big, small, bs] of stats) {
+          fillRR(ctx, sx, 1420, 300, 150, 22, "rgba(4,20,30,0.82)", hexA(CYAN, 0.45), 2.5);
+          boxText(ctx, big, sx, 1426, 300, 76, { font: `900 ${bs}px Archivo`, color: "#fff", align: "left", padX: 26, padY: 6, lineGap: 0.04, maxLines: 1 });
+          boxText(ctx, small, sx, 1502, 300, 52, { font: "700 21px Inter7", color: CYAN, align: "left", padX: 26, padY: 4, lineGap: 0.04, maxLines: 1 });
+        }
         ctx.restore();
       }
     } else if (t < m1 + 0.25) {
@@ -121,35 +135,40 @@ export default {
       ctx.restore();
       ctx.restore();
       // paper notes and annotations
-      markerLabel(ctx, 120, 420, "21 km² ?!", -0.1);
-      markerLabel(ctx, 780, 1190, "bird poop island", -0.06);
+      markerLabel(ctx, 120, 420, "21 km² ?!", -0.1, 320);
+      markerLabel(ctx, 690, 1130, "bird poop island", -0.06, 360);
       // phosphate layers card left
       const cp = backOut(prog(t, m0 + 0.9, 0.45)); if (cp > 0) {
-        ctx.save(); ctx.translate(150, 880); ctx.rotate(-0.04); ctx.scale(cp, cp);
+        ctx.save(); ctx.translate(150, 860); ctx.rotate(-0.04); ctx.scale(cp, cp);
         ctx.shadowColor = "rgba(0,0,0,0.35)"; ctx.shadowBlur = 24; ctx.shadowOffsetY = 12;
-        fillRR(ctx, 0, 0, 360, 300, 18, "#fbf7ea"); ctx.shadowColor = "transparent";
-        text(ctx, "THE RECIPE", 24, 44, { font: "700 28px Archivo", color: "#0c2a3a" });
+        fillRR(ctx, 0, 0, 460, 300, 18, "#fbf7ea"); ctx.shadowColor = "transparent";
+        boxText(ctx, "THE RECIPE", 24, 14, 412, 48, { font: "700 28px Archivo", color: "#0c2a3a", align: "left", padX: 0, padY: 4, lineGap: 0.04, maxLines: 1 });
         const layers = [["GUANO", "#f2e2b8"], ["PHOSPHATE", "#d9c58e"], ["CORAL ROCK", "#9fb4bd"]];
-        layers.forEach(([n, c], i) => { fillRR(ctx, 24, 70 + i * 56, 240, 44, 8, c, "#0c2a3a", 3); text(ctx, n, 38, 102 + i * 56, { font: "700 23px Inter8", color: "#0c2a3a" }); });
-        text(ctx, "× 1,000 years", 280, 102, { font: "700 22px HandB", color: "#1d4ed8" });
-        text(ctx, "ancient seabird droppings", 24, 266, { font: "600 24px Inter6", color: "#34566b" });
+        layers.forEach(([n, c], i) => {
+          fillRR(ctx, 24, 70 + i * 56, 232, 44, 8, c, "#0c2a3a", 3);
+          boxText(ctx, n, 24, 70 + i * 56, 232, 44, { font: "700 23px Inter8", color: "#0c2a3a", align: "left", padX: 14, padY: 5, lineGap: 0.04, maxLines: 1 });
+        });
+        boxText(ctx, "× 1,000 years", 270, 76, 170, 38, { font: "700 21px HandB", color: "#1d4ed8", align: "left", padX: 2, padY: 2, lineGap: 0.04, maxLines: 1 });
+        boxText(ctx, "ancient seabird droppings", 24, 236, 412, 44, { font: "600 24px Inter6", color: "#34566b", align: "left", padX: 0, padY: 4, lineGap: 0.04, maxLines: 1 });
         ctx.restore();
       }
       // export flow card right
       const ep = backOut(prog(t, m0 + 4.5, 0.45)); if (ep > 0) {
-        ctx.save(); ctx.translate(640, 1230); ctx.rotate(0.035); ctx.scale(ep, ep);
-        fillRR(ctx, 0, 0, 340, 200, 18, "#fbf7ea"); text(ctx, "PERFECT FERTILIZER", 24, 48, { font: "700 26px Archivo", color: "#0c2a3a" });
-        text(ctx, "EXPORT → WORLD", 24, 96, { font: "700 32px Inter8", color: "#0b54b8" });
-        text(ctx, "phosphate price ↑↑", 24, 142, { font: "700 30px HandB", color: "#16a34a" });
-        text(ctx, "1970s–80s boom", 24, 178, { font: "600 23px Inter6", color: "#34566b" });
+        ctx.save(); ctx.translate(640, 1210); ctx.rotate(0.035); ctx.scale(ep, ep);
+        fillRR(ctx, 0, 0, 340, 200, 18, "#fbf7ea");
+        boxText(ctx, "PERFECT FERTILIZER", 0, 8, 340, 46, { font: "700 26px Archivo", color: "#0c2a3a", align: "left", padX: 24, padY: 5, lineGap: 0.04, maxLines: 1 });
+        boxText(ctx, "EXPORT → WORLD", 0, 58, 340, 46, { font: "700 32px Inter8", color: "#0b54b8", align: "left", padX: 24, padY: 5, lineGap: 0.04, maxLines: 1 });
+        boxText(ctx, "phosphate price ↑↑", 0, 108, 340, 44, { font: "700 28px HandB", color: "#16a34a", align: "left", padX: 24, padY: 4, lineGap: 0.04, maxLines: 1 });
+        boxText(ctx, "1970s–80s boom", 0, 154, 340, 38, { font: "600 23px Inter6", color: "#34566b", align: "left", padX: 24, padY: 4, lineGap: 0.04, maxLines: 1 });
         ctx.restore();
       }
       // stamp
       const sp = backOut(prog(t, m0 + 8.0, 0.45));
-      if (sp > 0) { ctx.save(); ctx.translate(760, 620); ctx.rotate(-0.16); const s = 1.3 * (0.6 + 0.4 * sp); fillRR(ctx, -150 * s / 1.3, -60 * s / 1.3, 300 * s / 1.3, 120 * s / 1.3, 12, "rgba(239,68,68,0.12)", "#ef4444", 8 * s / 1.3); ctx.restore(); ctx.save(); ctx.translate(760, 620); ctx.rotate(-0.16); ctx.scale(1.3, 1.3); text(ctx, "PHOSPHATE", 0, -4, { font: "900 46px Archivo", color: "#ef4444", align: "center" }); text(ctx, "GOLDEN YEARS", 0, 34, { font: "700 24px Inter8", color: "#ef4444", align: "center" }); ctx.restore(); }
+      if (sp > 0) stamp(ctx, 760, 620, "PHOSPHATE", "GOLDEN YEARS", -0.16, 1.06 * (0.6 + 0.4 * sp));
       // top HUD
-      fillRR(ctx, 60, 120, 470, 58, 29, "rgba(4,20,30,0.85)", hexA(CYAN, 0.5), 2.5); text(ctx, "BLUEPRINT · HOW IT WORKED", 294, 159, { font: "700 26px Inter8", color: "#fff", align: "center" });
-      text(ctx, "NAURU · PHOSPHATE", 1020, 158, { font: "700 26px JBMono", color: hexA("#fff", 0.85), align: "right" });
+      fillRR(ctx, 60, 120, 470, 58, 29, "rgba(4,20,30,0.85)", hexA(CYAN, 0.5), 2.5);
+      boxText(ctx, "BLUEPRINT · HOW IT WORKED", 60, 120, 470, 58, { font: "700 26px Inter8", color: "#fff", align: "center", padX: 24, padY: 6, lineGap: 0.04, maxLines: 1 });
+      text(ctx, "NAURU · PHOSPHATE", 1020, 158, { font: "700 26px JBMono", color: hexA("#fff", 0.85), align: "right", maxW: 420 });
     } else if (t < p1 + 0.25) {
       ocean(ctx, t); oceanOverlay(ctx, t);
       const mined = easeOut(prog(t, p0 + 0.8, 6));
@@ -168,14 +187,14 @@ export default {
         ctx.restore();
       }
       // right labels
-      const lp1 = backOut(prog(t, p0 + 3.0, 0.45)); if (lp1 > 0) { ctx.save(); ctx.translate(780, 1080); ctx.scale(lp1, lp1); markerLabel(ctx, 0, 0, "strip-mined!", 0.04); ctx.restore(); }
-      const sp = backOut(prog(t, p0 + 5.6, 0.45)); if (sp > 0) { ctx.save(); ctx.translate(800, 1290); ctx.scale(sp, sp); stamp(ctx, 0, 0, "RESERVES: 0", "THE MONEY RAN OUT", -0.12, 1.02); ctx.restore(); }
-      holoLabel(ctx, 70, 520, "CORAL PINNACLES", "80% of the interior mined", "left", AMBER);
+      const lp1 = backOut(prog(t, p0 + 3.0, 0.45)); if (lp1 > 0) { ctx.save(); ctx.translate(720, 1070); ctx.scale(lp1, lp1); markerLabel(ctx, 0, 0, "strip-mined!", 0.04, 320); ctx.restore(); }
+      const sp = backOut(prog(t, p0 + 5.6, 0.45)); if (sp > 0) { ctx.save(); ctx.translate(790, 1280); ctx.scale(sp, sp); stamp(ctx, 0, 0, "RESERVES: 0", "THE MONEY RAN OUT", -0.12, 1.02); ctx.restore(); }
+      holoLabel(ctx, 64, 510, "CORAL PINNACLES", "80% of the interior mined", "left", AMBER);
       // coins draining
       for (let i = 0; i < 7; i++) { const ct = p0 + 1.2 + i * 0.65; const a = clamp((t - ct) / 1.6); if (a <= 0 || a >= 1) continue; ctx.save(); ctx.globalAlpha = 1 - a; ctx.translate(540 + (i - 3) * 120 + a * (i - 3) * 30, 1150 + a * 420 - Math.sin(a * Math.PI) * 120); ctx.rotate(a * 5 + i); circle(ctx, 0, 0, 34, lin(ctx, -30, -30, 30, 30, [[0, "#ffe07a"], [1, "#d99a20"]]), "#8a5b0e", 4); text(ctx, "$", 0, 12, { font: "900 38px Archivo", color: "#8a5b0e", align: "center" }); ctx.restore(); }
       // bottom left stat strip
       fillRR(ctx, 70, 1430, 940, 128, 22, "rgba(6,20,32,0.86)", hexA(CYAN, 0.4), 2.5);
-      text(ctx, "PROFIT PEAKED · ISLAND STRIPPED · TRUST FUND SPENT", 540, 1502, { font: "700 30px Inter8", color: "#ffffff", align: "center", maxW: 880 });
+      boxText(ctx, "PROFIT PEAKED · ISLAND STRIPPED · TRUST FUND SPENT", 70, 1430, 940, 128, { font: "700 30px Inter8", color: "#ffffff", align: "center", padX: 30, padY: 16, lineGap: 0.12, maxLines: 1 });
     } else {
       // finish: blueprint overview with new chapter lines
       ctx.fillStyle = "#0a2b46"; ctx.fillRect(0, 0, W, H);
@@ -194,23 +213,23 @@ export default {
         if (q > 0.85) { const u = 1; const ex = e[0], ey = e[1]; circle(ctx, ex, ey, 8, col); }
       });
       ctx.restore();
-      markerLabel(ctx, 110, 380, "second act?", -0.07);
+      markerLabel(ctx, 96, 380, "second act?", -0.07, 300);
       // top title card
       fillRR(ctx, 80, 130, 920, 130, 30, "rgba(5,22,36,0.88)", hexA(CYAN, 0.5), 3);
-      text(ctx, "TINY ISLAND · FINITE CHOICES", 540, 214, { font: "900 48px Archivo", color: "#ffffff", align: "center" });
+      boxText(ctx, "TINY ISLAND · FINITE CHOICES", 80, 130, 920, 130, { font: "900 48px Archivo", color: "#ffffff", align: "center", padX: 36, padY: 14, lineGap: 0.08, maxLines: 1 });
       // bottom cards
       const cards = [["21 km²", "ONE ROAD · ONE RUNWAY"], ["0", "PHOSPHATE LEFT"], ["?", "WHAT COMES NEXT"]];
       cards.forEach(([a, b], i) => {
         const cp = backOut(prog(t, f0 + 1.5 + i * 0.9, 0.45)); if (cp <= 0) return;
-        const x = 70 + i * 318; ctx.save(); ctx.translate(x + 150, 1480); ctx.scale(cp, cp);
+        const x = 70 + i * 318; ctx.save(); ctx.translate(x + 150, 1380); ctx.scale(cp, cp);
         fillRR(ctx, -150, 0, 300, 150, 22, "rgba(4,20,30,0.86)", hexA(i === 1 ? AMBER : CYAN, 0.5), 2.5);
-        text(ctx, a, 0, 78, { font: "900 66px Archivo", color: i === 1 ? AMBER : "#ffffff", align: "center" });
-        text(ctx, b, 0, 124, { font: "700 20px Inter7", color: hexA(CYAN, 0.9), align: "center" });
+        boxText(ctx, a, -150, 4, 300, 84, { font: "900 64px Archivo", color: i === 1 ? AMBER : "#ffffff", align: "center", padX: 20, padY: 6, lineGap: 0.04, maxLines: 1 });
+        boxText(ctx, b, -150, 92, 300, 50, { font: "700 20px Inter7", color: hexA(CYAN, 0.9), align: "center", padX: 18, padY: 4, lineGap: 0.04, maxLines: 1 });
         ctx.restore();
       });
       // end tagline
       const tp = easeOut(prog(t, f0 + 3.2, 0.8));
-      if (tp > 0) { ctx.save(); ctx.globalAlpha = tp; text(ctx, "Nauru · a case study in easy money", 540, 1720, { font: "600 32px Inter6", color: hexA("#fff", 0.8), align: "center" }); ctx.restore(); }
+      if (tp > 0) { ctx.save(); ctx.globalAlpha = tp; boxText(ctx, "Nauru · a case study in easy money", 100, 1680, 880, 80, { font: "600 32px Inter6", color: hexA("#fff", 0.8), align: "center", padX: 16, padY: 8, lineGap: 0.08, maxLines: 1 }); ctx.restore(); }
     }
     drawCaptions(ctx, t, CH, { x: 540, y: 1625, font: "700 46px Inter8", color: "#ffffff", bg: "rgba(5,22,36,0.86)", bgStroke: hexA(CYAN, 0.35), hiBg: AMBER, hiText: "#1b1206", padX: 24, padY: 16, radius: 16, maxW: 980, shadow: "rgba(0,0,0,0.35)" });
   }

@@ -55,7 +55,7 @@ python3 tools/tts/vo.py --input scenes.json --out-dir audio --fallback
 }
 ```
 
-A plain list `[{ "id": "hook", "text": "..." }, ...]` is also accepted.
+A plain list `[{ "id": "hook", "text": "..." }, ...]` is also accepted. Any scene may add `"gap_after": 0.74` to override the silence after that scene (seconds before the next scene starts; defaults to `--gap`). Handy for holding a brand splash or reveal beat.
 
 ## What the tool does
 

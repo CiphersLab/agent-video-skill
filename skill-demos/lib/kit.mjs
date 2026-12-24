@@ -1,6 +1,6 @@
 // Shared kit for the 13 skill demo renderers: caption chunking/highlighting, misc helpers.
 import "./fonts.mjs";
-import { clamp, lerp, smooth, easeOut, easeInOut, backOut, prog, rr, fillRR, text, wrapLines } from "./draw.mjs";
+import { clamp, lerp, smooth, easeOut, easeInOut, backOut, prog, rr, fillRR, text, wrapLines, measureInk, fontSizeOf } from "./draw.mjs";
 export * from "./draw.mjs";
 
 export function captionChunks(T, { perLine = 4, maxChars = 24, maxWidth = null, measureFont = null } = {}) {
@@ -32,40 +32,123 @@ export function activeChunkIndex(chunks, t) {
 export function drawCaptionLine(ctx, chunk, t, o = {}) {
   const { x = 540, y = 1700, font = "700 48px Inter7", color = "#fff", bg = "rgba(0,0,0,0.75)", bgStroke = null, hiBg = "#ffd166", hiText = "#101010",
     padX = 24, padY = 14, radius = 16, maxW = 980, uppercase = false, stroke = null, lw = 0, shadow = null, alpha = 1, activeHighlight = true, alignLeft = false } = o;
-  if (!chunk) return;
-  const words = chunk.words.map(w => ({ ...w, text: uppercase ? w.text.toUpperCase() : w.text }));
-  ctx.save(); ctx.font = font;
-  const sp = ctx.measureText(" ").width;
-  const ws = words.map(w => ctx.measureText(w.text).width);
-  const total = ws.reduce((a, b) => a + b, 0) + sp * (words.length - 1);
-  const padW = Math.min(1, (maxW - padX * 2) / total);
-  // optional wrap to 2 lines if still too wide? keep scale
-  const fs = parseFloat((font.match(/(\d+(?:\.\d+)?)px/) || [0, 48])[1]);
-  const lineH = fs * 1.12;
-  const tw = total * padW;
-  const bw = tw + padX * 2, bh = lineH + padY * 2;
-  const bx = alignLeft ? x : x - bw / 2, by = y - bh / 2;
-  const pop = easeOut(clamp((t - (chunk.words[0].start - 0.05)) / 0.16));
+  if (!chunk || !chunk.words || !chunk.words.length) return;
+  const rawWords = chunk.words;
+  const words = rawWords.map(w => ({ ...w, text: uppercase ? w.text.toUpperCase() : w.text }));
+  ctx.save();
+  const fs = fontSizeOf(font);
+  const hasStroke = !!stroke && lw > 0;
+  const FW = ctx.canvas && ctx.canvas.width, FH = ctx.canvas && ctx.canvas.height;
+  const availW = Number.isFinite(FW) && FW > 0 ? Math.min(maxW, FW - 16) : maxW;
+  ctx.font = font; ctx.textAlign = "left";
+  const spaceAdv = ctx.measureText(" ").width;
+  const metrics = words.map(w => measureInk(ctx, w.text, font, { stroke: hasStroke, lw, align: "left" }));
+  const innerW = Math.max(32, availW - padX * 2);
+  const makeLine = (idx) => {
+    let pos = 0, inkL = Infinity, inkR = -Infinity, asc = 0, desc = 0;
+    const items = [];
+    idx.forEach((wi, k) => {
+      if (k > 0) pos += spaceAdv;
+      const m = metrics[wi];
+      items.push({ wi, pos, inkLeft: m.inkLeft, inkRight: m.inkRight });
+      inkL = Math.min(inkL, pos + m.inkLeft);
+      inkR = Math.max(inkR, pos + m.inkRight);
+      asc = Math.max(asc, m.ascent);
+      desc = Math.max(desc, m.descent);
+      pos += m.width;
+    });
+    return { items, inkL, inkR, span: Math.max(1, inkR - inkL), asc, desc };
+  };
+  const allLine = makeLine(words.map((_, i) => i));
+  let lines;
+  // Single line only when the measured ink (including stroke) actually fits; otherwise wrap.
+  if (allLine.span <= innerW) {
+    lines = [allLine];
+  } else {
+    lines = []; let cur = [];
+    for (let i = 0; i < words.length; i++) {
+      const test = [...cur, i];
+      if (cur.length && makeLine(test).span > innerW) { lines.push(makeLine(cur)); cur = [i]; }
+      else cur = test;
+    }
+    if (cur.length) lines.push(makeLine(cur));
+  }
+  const maxSpan = Math.max(...lines.map(l => l.span));
+  let scale = Math.min(1, innerW / Math.max(maxSpan, 1));
+  const maxH = Number.isFinite(FH) && FH > 0 ? FH - 16 - padY * 2 : Infinity;
+  const rawH = lines.reduce((a, l) => a + l.asc + l.desc, 0) + fs * 0.14 * Math.max(0, lines.length - 1);
+  if (rawH * scale > maxH && rawH > 0) scale = Math.max(0.2, maxH / rawH);
+  const gap = fs * 0.14 * scale;
+  let contentW = 0, contentH = 0;
+  lines.forEach((l, i) => {
+    l.spanPx = l.span * scale; l.ascPx = l.asc * scale; l.descPx = l.desc * scale;
+    contentW = Math.max(contentW, l.spanPx);
+    contentH += l.ascPx + l.descPx + (i ? gap : 0);
+  });
+  const bw = contentW + padX * 2, bh = contentH + padY * 2;
+  let bx = alignLeft ? x : x - bw / 2, by = y - bh / 2;
+  if (Number.isFinite(FW) && FW > 0) bx = Math.max(8, Math.min(FW - 8 - bw, bx));
+  if (Number.isFinite(FH) && FH > 0) by = Math.max(8, Math.min(FH - 8 - bh, by));
+  const pop = easeOut(clamp((t - (rawWords[0].start - 0.05)) / 0.16));
   ctx.globalAlpha *= alpha * pop;
   ctx.translate(0, (1 - pop) * 10);
-  if (bg) { if (shadow) { ctx.save(); ctx.shadowColor = shadow; ctx.shadowBlur = 14; ctx.shadowOffsetY = 5; fillRR(ctx, bx, by, bw, bh, radius, bg); ctx.restore(); } else fillRR(ctx, bx, by, bw, bh, radius, bg); }
-  if (bgStroke) { rr(ctx, bx, by, bw, bh, radius); ctx.strokeStyle = bgStroke; ctx.lineWidth = 2; ctx.stroke(); }
-  ctx.translate(bx + padX, y + fs * 0.36); ctx.scale(padW, padW);
-  let cx = 0;
-  const active = chunk.words.findIndex(w => t >= w.start - 0.04 && t < w.end + 0.04);
-  ctx.textAlign = "left"; ctx.textBaseline = "alphabetic"; ctx.font = font;
-  words.forEach((w, i) => {
-    if (activeHighlight && i === active) {
-      fillRR(ctx, cx - 7, -fs * 0.82, ws[i] + 14, fs * 1.06, Math.max(6, fs * 0.2), hiBg);
-      ctx.fillStyle = hiText;
-      if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = lw; ctx.lineJoin = "round"; ctx.strokeText(w.text, cx, 0); }
-      ctx.fillText(w.text, cx, 0);
-    } else {
-      ctx.fillStyle = color;
-      if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = lw; ctx.lineJoin = "round"; ctx.strokeText(w.text, cx, 0); }
-      ctx.fillText(w.text, cx, 0);
+  if (bg) {
+    if (shadow) {
+      ctx.save(); ctx.shadowColor = shadow; ctx.shadowBlur = 14; ctx.shadowOffsetY = 5;
+      fillRR(ctx, bx, by, bw, bh, radius, bg); ctx.restore();
+    } else fillRR(ctx, bx, by, bw, bh, radius, bg);
+    if (bgStroke) { rr(ctx, bx, by, bw, bh, radius); ctx.strokeStyle = bgStroke; ctx.lineWidth = 2; ctx.stroke(); }
+  }
+  // Geometry for every line / word in screen coordinates.
+  let curTop = by + padY;
+  lines.forEach((l, li) => {
+    l.top = curTop; l.baseline = curTop + l.ascPx;
+    l.left = bx + padX + (alignLeft ? 0 : (contentW - l.spanPx) / 2);
+    l.items.forEach(it => {
+      it.x0 = l.left + (it.pos + it.inkLeft - l.inkL) * scale;
+      it.x1 = l.left + (it.pos + it.inkRight - l.inkL) * scale;
+    });
+    curTop += l.ascPx + l.descPx + gap;
+  });
+  const active = rawWords.findIndex(w => t >= w.start - 0.04 && t < w.end + 0.04);
+  // Draw all highlights first so no highlight can cover a neighbouring glyph.
+  if (activeHighlight && active >= 0 && active < words.length) {
+    const guardX = bg ? Math.max(1.5, Math.min(6, padX * 0.25)) : 0;
+    const guardY = bg ? Math.max(1.5, Math.min(6, padY * 0.25)) : 0;
+    for (const l of lines) {
+      const it = l.items.find(i => i.wi === active); if (!it) continue;
+      const spacePx = spaceAdv * scale;
+      const hiPadX = Math.max(1, Math.min(7, spacePx * 0.42, (bg ? Math.max(padX, 10) : 14) * 0.45));
+      const hiPadY = bg ? Math.max(1, Math.min(6, padY * 0.34)) : 4;
+      let x0 = it.x0 - hiPadX, x1 = it.x1 + hiPadX;
+      let y0 = l.baseline - l.ascPx - hiPadY, y1 = l.baseline + l.descPx + hiPadY;
+      if (bg) {
+        x0 = Math.max(bx + guardX, x0); x1 = Math.min(bx + bw - guardX, x1);
+        y0 = Math.max(by + guardY, y0); y1 = Math.min(by + bh - guardY, y1);
+      } else {
+        if (Number.isFinite(FW) && FW > 0) { x0 = Math.max(8, x0); x1 = Math.min(FW - 8, x1); }
+        if (Number.isFinite(FH) && FH > 0) { y0 = Math.max(8, y0); y1 = Math.min(FH - 8, y1); }
+      }
+      if (x1 > x0 && y1 > y0) {
+        const hr = Math.max(4, Math.min(12, (l.ascPx + l.descPx) * 0.22));
+        fillRR(ctx, x0, y0, x1 - x0, y1 - y0, hr, hiBg);
+      }
     }
-    cx += ws[i] + sp;
+  }
+  // Draw glyphs, scaled consistently, positioned by actual inked bounds.
+  lines.forEach(l => {
+    ctx.save();
+    ctx.translate(l.left, l.baseline);
+    ctx.scale(scale, scale);
+    ctx.font = font; ctx.textAlign = "left"; ctx.textBaseline = "alphabetic";
+    l.items.forEach(it => {
+      const drawX = it.pos - l.inkL;
+      const isActive = activeHighlight && it.wi === active;
+      ctx.fillStyle = isActive ? hiText : color;
+      if (hasStroke) { ctx.strokeStyle = stroke; ctx.lineWidth = lw; ctx.lineJoin = "round"; ctx.strokeText(words[it.wi].text, drawX, 0); }
+      ctx.fillText(words[it.wi].text, drawX, 0);
+    });
+    ctx.restore();
   });
   ctx.restore();
 }

@@ -71,8 +71,8 @@ export default {
       const pq = backOut(prog(t, h0 + 3.6, 0.5));
       if (pq > 0) {
         ctx.save(); ctx.translate(960, 860); ctx.scale(pq, pq);
-        text(ctx, "How do you measure", 0, -12, { font: "700 60px HandB", color: BLUE, align: "center" });
-        text(ctx, "45 MINUTES?", 0, 54, { font: "700 76px HandB", color: RED, align: "center" });
+        text(ctx, "How do you measure", 0, -22, { font: "700 60px HandB", color: BLUE, align: "center" });
+        text(ctx, "45 MINUTES?", 0, 72, { font: "700 76px HandB", color: RED, align: "center" });
         ctx.restore();
       }
       // doodles: clock + question
@@ -125,7 +125,7 @@ export default {
       if (t < tFifteen + 0.45) fuse(ctx, 280, 710, 960, 710, bL, bR, t);
       else text(ctx, "GONE in 15 more min ✓", 620, 710, { font: "700 50px HandB", color: RED, align: "center" });
       if (t >= tMeetA - 0.1 && t < tMeetA + 3.0) {
-        const lbl = "30:00"; ctx.save(); ctx.globalAlpha = clamp((t - tMeetA + 0.1) / 0.3); text(ctx, lbl, 1150, 420, { font: "700 96px HandB", color: RED }); text(ctx, "elapsed", 1400, 420, { font: "600 44px HandB", color: MUT() }); ctx.restore();
+        const lbl = "30:00"; ctx.save(); ctx.globalAlpha = clamp((t - tMeetA + 0.1) / 0.3); text(ctx, lbl, 1080, 420, { font: "700 96px HandB", color: RED }); text(ctx, "elapsed", 1430, 492, { font: "600 40px HandB", color: MUT() }); ctx.restore();
       }
       if (t >= tMeetA - 0.2) {
         // light second end callout at tMeetA
@@ -134,15 +134,15 @@ export default {
       if (t >= tFifteen + 0.2) {
         const ep = easeOut(clamp((t - tFifteen - 0.2) / 0.9));
         ctx.save(); ctx.globalAlpha = ep;
-        text(ctx, "15:00", 1150, 720, { font: "700 96px HandB", color: RED });
-        text(ctx, "more", 1440, 720, { font: "600 44px HandB", color: MUT() });
+        text(ctx, "15:00", 1080, 720, { font: "700 96px HandB", color: RED });
+        text(ctx, "more", 1420, 720, { font: "600 44px HandB", color: MUT() });
         text(ctx, "30 + 15 = 45 MIN", 1060, 880, { font: "700 84px HandB", color: BLUE, maxW: 800 });
         sketch(ctx, [[1060, 906], [1760, 900], [1730, 922]], ep, RED, 9, 2.5);
         ctx.restore();
       }
       // right-side clock doodle
-      ctx.save(); ctx.globalAlpha = 0.9; sketch(ctx, Array.from({ length: 25 }, (_, i) => [1640 + Math.cos(i / 24 * 6.283) * 110, 420 + Math.sin(i / 24 * 6.283) * 110]), 1, INK, 6, 2, true);
-      sketch(ctx, [[1640, 420], [1640, 350]], 1, INK, 6, 1); sketch(ctx, [[1640, 420], [1705, 455]], 1, INK, 6, 1); circle(ctx, 1640, 420, 7, INK); ctx.restore();
+      ctx.save(); ctx.globalAlpha = 0.9; sketch(ctx, Array.from({ length: 25 }, (_, i) => [1770 + Math.cos(i / 24 * 6.283) * 105, 420 + Math.sin(i / 24 * 6.283) * 105]), 1, INK, 6, 2, true);
+      sketch(ctx, [[1770, 420], [1770, 355]], 1, INK, 6, 1); sketch(ctx, [[1770, 420], [1830, 452]], 1, INK, 6, 1); circle(ctx, 1770, 420, 7, INK); ctx.restore();
     } else {
       // finish summary
       const fe = easeOut(prog(t, f0, 0.6));

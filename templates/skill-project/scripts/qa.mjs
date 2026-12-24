@@ -26,6 +26,16 @@ const brand = getArg("brand", project.brand_kit || "lime-studio");
 const { W, H } = parseResolution(project);
 const hash = (s) => crypto.createHash("sha256").update(String(s)).digest("hex").slice(0, 16);
 
+// Expected rendered chat skin per channel (must match ui.js CHAT_SKINS).
+const SKIN_QA = {
+  whatsapp: { label: "WhatsApp", headerFrom: "#0b5e54", headerTo: "#128c7e", chatBg: "#efeae2", bubbleIn: "#ffffff", bubbleOut: "#d9fdd3" },
+  instagram: { label: "Instagram", headerFrom: "#405de6", headerTo: "#d62976", chatBg: "#fafafa", bubbleIn: "#ffffff", bubbleOut: "#efd9ff" },
+  messenger: { label: "Messenger", headerFrom: "#006aff", headerTo: "#00b2ff", chatBg: "#f0f2f5", bubbleIn: "#e4e6eb", bubbleOut: "#0084ff" },
+  web: { label: "Website chat", headerFrom: "#0f9972", headerTo: "#0a6b4f", chatBg: "#f4faf7", bubbleIn: "#ffffff", bubbleOut: "#d9f3e7" },
+  phone: { label: "Phone calls", headerFrom: "#1f2937", headerTo: "#111827", chatBg: "#111827", bubbleIn: "#1f2937", bubbleOut: "#0f9972" },
+};
+const normHex = (v) => String(v || "").trim().toLowerCase();
+
 let exitCode = 0;
 let browser = null;
 let server = null;
@@ -48,6 +58,73 @@ try {
   const totalFrames = meta.frames;
   const frameAt = (time) => Math.max(0, Math.min(totalFrames - 1, Math.round(time * fps)));
   const scenes = await page.evaluate(() => window.DirectorTimeline.scenes);
+  const projectScenes = await page.evaluate(() => window.__META?.scenes || []);
+  const sceneChannels = project.scene_channels || {};
+  const baseChannel = project.channel_skin || "whatsapp";
+  const expectedChannelFor = (id) => (SKIN_QA[sceneChannels[id]] ? sceneChannels[id] : (SKIN_QA[baseChannel] ? baseChannel : "whatsapp"));
+
+  // ---- visual QA: geometry/overflow/padding + per-scene channel-skin audit ---
+  // Sample each scene at several animation stages so late cards, pills, captions
+  // and menus are all audited in their final on-screen state.
+  const auditTimes = [];
+  for (const sc of scenes) {
+    const start = sc.start;
+    const end = projectScenes.find((x) => x.id === sc.id)?.nextStart
+      ?? scenes[sc.index + 1]?.start
+      ?? meta.duration;
+    const span = Math.max(0.2, end - start);
+    for (const f of [0.04, 0.35, 0.68, 0.92]) {
+      auditTimes.push(Math.min(meta.duration - 0.01, Math.max(0, start + span * f)));
+    }
+  }
+  const auditRaw = await page.evaluate((times) => times.map((time) => {
+    if (typeof window.__auditAt !== "function") return { missing: true, t: time };
+    return window.__auditAt(time);
+  }), auditTimes);
+  const auditWarnings = [];
+  const channelMismatches = [];
+  const warningSeen = new Set();
+  const channelSeen = new Set();
+  let auditSamples = 0;
+  let auditedBoxes = 0;
+  let auditedTexts = 0;
+  for (const a of auditRaw) {
+    if (!a || a.missing) {
+      auditWarnings.push({ kind: "audit-api-missing", t: a?.t });
+      continue;
+    }
+    auditSamples += 1;
+    auditedBoxes += a.boxCount || 0;
+    auditedTexts += a.textCount || 0;
+    const sceneId = a.scene?.id || "unknown";
+    for (const w of a.warnings || []) {
+      const key = `${sceneId}|${JSON.stringify(w)}`;
+      if (warningSeen.has(key)) continue;
+      warningSeen.add(key);
+      auditWarnings.push({ sceneId, t: Math.round(a.t * 100) / 100, ...w });
+    }
+    if (a.scene?.type === "chat") {
+      const expected = expectedChannelFor(sceneId);
+      const skin = SKIN_QA[expected];
+      const key = `${sceneId}|${expected}|${a.scene.channel}|${a.scene.badge}|${a.scene.subtitle}|${a.scene.headerFrom}|${a.scene.headerTo}|${a.scene.chatBg}|${a.scene.bubbleIn}|${a.scene.bubbleOut}`;
+      if (!channelSeen.has(key)) {
+        channelSeen.add(key);
+        const issues = [];
+        if (a.scene.channel !== expected) issues.push(`skin=${a.scene.channel} expected=${expected}`);
+        if (a.scene.badge !== expected) issues.push(`badge=${a.scene.badge} expected=${expected}`);
+        if (a.scene.subtitle !== `${skin.label} · online`) issues.push(`subtitle=${JSON.stringify(a.scene.subtitle)} expected=${JSON.stringify(`${skin.label} · online`)}`);
+        if (normHex(a.scene.headerFrom) !== skin.headerFrom) issues.push(`headerFrom=${a.scene.headerFrom} expected=${skin.headerFrom}`);
+        if (normHex(a.scene.headerTo) !== skin.headerTo) issues.push(`headerTo=${a.scene.headerTo} expected=${skin.headerTo}`);
+        if (normHex(a.scene.chatBg) !== skin.chatBg) issues.push(`chatBg=${a.scene.chatBg} expected=${skin.chatBg}`);
+        if (normHex(a.scene.bubbleIn) !== skin.bubbleIn) issues.push(`bubbleIn=${a.scene.bubbleIn} expected=${skin.bubbleIn}`);
+        if (normHex(a.scene.bubbleOut) !== skin.bubbleOut) issues.push(`bubbleOut=${a.scene.bubbleOut} expected=${skin.bubbleOut}`);
+        if (issues.length) {
+          channelMismatches.push({ sceneId, t: Math.round(a.t * 100) / 100, expected, actual: a.scene.channel, issues });
+        }
+      }
+    }
+  }
+  const visualAuditOk = auditSamples > 0 && auditWarnings.length === 0 && channelMismatches.length === 0;
 
   const sampleSet = new Set([
     0,
@@ -142,6 +219,19 @@ try {
     consoleErrors: { render: renderErrors, preview: previewErrors },
     determinism: { framesChecked: sampleFrames.length, mismatches: reverseMismatches },
     sceneJumps: { ok: jumpMismatches.length === 0, details: jumpResults },
+    visualAudit: {
+      ok: visualAuditOk,
+      samples: auditSamples,
+      boxesAudited: auditedBoxes,
+      textsAudited: auditedTexts,
+      warnings: auditWarnings.slice(0, 120),
+      warningCount: auditWarnings.length,
+    },
+    channelSkins: {
+      ok: channelMismatches.length === 0,
+      chatScenesChecked: new Set([...channelSeen].map((k) => k.split("|")[0])).size,
+      mismatches: channelMismatches,
+    },
     preview: {
       controls: controlCounts,
       controlsOk,
@@ -156,6 +246,8 @@ try {
     previewErrors.length === 0 &&
     reverseMismatches.length === 0 &&
     jumpMismatches.length === 0 &&
+    visualAuditOk &&
+    channelMismatches.length === 0 &&
     controlsOk &&
     playAdvanced &&
     dirtyVisible &&
@@ -185,6 +277,8 @@ try {
   console.log(`[qa] console errors: render=${renderErrors.length} preview=${previewErrors.length}`);
   console.log(`[qa] forward/reverse determinism: ${sampleFrames.length - reverseMismatches.length}/${sampleFrames.length} frames match`);
   console.log(`[qa] scene jumps: ${jumpMismatches.length === 0 ? "ok" : `FAIL (${jumpMismatches.length})`}`);
+  console.log(`[qa] visual audit: ${visualAuditOk ? "ok" : "FAIL"} · ${auditSamples} samples · ${auditedBoxes} boxes · ${auditedTexts} texts · ${auditWarnings.length} warning(s)`);
+  console.log(`[qa] channel skins: ${channelMismatches.length === 0 ? "ok" : `FAIL (${channelMismatches.length})`} · ${new Set([...channelSeen].map((k) => k.split("|")[0])).size} chat scenes`);
   console.log(
     `[qa] preview: controls=${controlsOk ? "ok" : "FAIL"} play=${playAdvanced ? "ok" : "FAIL"} dirty-gate=${dirtyVisible && approveDisabledWhileDirty ? "ok" : "FAIL"} reset=${approveEnabledAfterReset ? "ok" : "FAIL"}`,
   );
@@ -192,6 +286,8 @@ try {
   if (!ok) {
     for (const e of [...renderErrors, ...previewErrors]) console.error("  -", e);
     if (reverseMismatches.length) console.error("  - non-deterministic frames:", reverseMismatches.join(", "));
+    if (auditWarnings.length) console.error("  - visual audit warnings:", JSON.stringify(auditWarnings.slice(0, 12)));
+    if (channelMismatches.length) console.error("  - channel skin mismatches:", JSON.stringify(channelMismatches.slice(0, 12)));
   }
   console.log(ok ? "[qa] PASS" : "[qa] FAIL");
   exitCode = ok ? 0 : 1;

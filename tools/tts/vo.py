@@ -373,7 +373,10 @@ def _resolve_scenes(data) -> list:
             s = {"id": f"scene{i + 1}", "text": s}
         if "text" not in s:
             raise SystemExit(f"Scene {i} missing 'text'")
-        out.append({"id": str(s.get("id", f"scene{i + 1}")), "text": str(s["text"])})
+        item = {"id": str(s.get("id", f"scene{i + 1}")), "text": str(s["text"])}
+        if s.get("gap_after") is not None:
+            item["gap_after"] = max(0.0, float(s["gap_after"]))
+        out.append(item)
     return out
 
 
@@ -401,7 +404,13 @@ def synthesize_scenes(
     verbose: bool = True,
 ) -> dict:
     """Synthesize all scenes and write wav files + timings_raw.json. Returns the timings dict."""
-    scenes = [{"id": str(s.get("id", f"scene{i + 1}")), "text": str(s["text"])} for i, s in enumerate(scenes)]
+    norm_scenes = []
+    for i, s in enumerate(scenes):
+        item = {"id": str(s.get("id", f"scene{i + 1}")), "text": str(s["text"])}
+        if s.get("gap_after") is not None:
+            item["gap_after"] = max(0.0, float(s["gap_after"]))
+        norm_scenes.append(item)
+    scenes = norm_scenes
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     cache_dir = out_dir / ".tts_cache"
@@ -556,7 +565,7 @@ def synthesize_scenes(
             "voice": meta.get("voice"),
             "model": meta.get("model"),
         })
-        cursor += audio_dur + gap
+        cursor += audio_dur + float(sc.get("gap_after", gap))
     timings = {
         "provider": chosen,
         "voice": (voice_id if chosen == "elevenlabs" else edge_voice),

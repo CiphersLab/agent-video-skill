@@ -1,5 +1,5 @@
 // Rick Clips-style 2D-in-3D painted comic — Why Rome Had Traffic Jams 2,000 Years Ago (9:16)
-import { clamp, lerp, smooth, easeOut, easeInOut, backOut, prog, rr, fillRR, text, wrapLines, captionChunks, drawCaptions, sceneTimes, wordTime, star, arrow, lin, rad, circle, line, poly, hexA } from "../../lib/kit.mjs";
+import { clamp, lerp, smooth, easeOut, easeInOut, backOut, prog, rr, fillRR, text, wrapLines, captionChunks, drawCaptions, sceneTimes, wordTime, star, arrow, lin, rad, circle, line, poly, hexA, pushBox, popBox } from "../../lib/kit.mjs";
 const W = 1080, H = 1920;
 const INK = "#241812", SKY = "#86bccb", TERRA = "#c9764f", OCHRE = "#e3aa61", CREAM = "#f4e8d2", TEAL = "#27565a";
 const CH = [];
@@ -50,8 +50,10 @@ function speech(ctx, x, y, w, h, str, tailTo = [0, 0], rot = -0.03) {
   fillRR(ctx, -w / 2, -h / 2, w, h, 26, "#fffdf6", INK, 7);
   ctx.beginPath(); ctx.moveTo(-30, h / 2 - 4); ctx.lineTo(tailTo[0], tailTo[1]); ctx.lineTo(40, h / 2 - 4); ctx.closePath(); ctx.fillStyle = "#fffdf6"; ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = 7; ctx.stroke();
   ctx.fillStyle = "#fffdf6"; ctx.fillRect(-26, h / 2 - 12, 62, 14);
-  const lines = wrapLines(ctx, str, w - 50);
-  lines.forEach((ln, i) => text(ctx, ln, 0, (i - (lines.length - 1) / 2) * 44 + 14, { font: "700 40px HandB", color: INK, align: "center" }));
+  pushBox(ctx, { x: -w / 2, y: -h / 2, w, h }, { name: "speech", pad: 8 });
+  const lines = wrapLines(ctx, str, w - 50, { font: "700 40px HandB" });
+  lines.forEach((ln, i) => text(ctx, ln, 0, (i - (lines.length - 1) / 2) * 44 + 14, { font: "700 40px HandB", color: INK, align: "center", maxW: w - 50 }));
+  popBox();
   ctx.restore();
 }
 function cart(ctx, x, y, s, col = "#8a5a32", amph = true) {
@@ -131,7 +133,7 @@ export default {
       cart(ctx, 330, 1330, 1.0, "#8a5a32"); cart(ctx, 760, 1300, 0.9, "#6f4a2a");
       roman(ctx, 540, 1100, 1.45, "shrug", -0.5 + Math.sin(t * 3) * 0.1, 0.8, t);
       const pp = backOut(prog(t, b0 + 1.5, 0.5));
-      if (pp > 0) { ctx.save(); ctx.translate(320, 520); ctx.scale(pp, pp); ctx.rotate(-0.05); fillRR(ctx, -230, -130, 460, 260, 26, "#fdf4df", INK, 8); text(ctx, "POPULATION", 0, -64, { font: "700 32px Inter8", color: "#8a4a2b", align: "center" }); text(ctx, "1,000,000+", 0, 6, { font: "900 66px Archivo", color: INK, align: "center" }); text(ctx, "and lots of carts", 0, 66, { font: "600 32px HandB", color: "#8a4a2b", align: "center" }); for (let i = 0; i < 16; i++) circle(ctx, -196 + (i % 8) * 56, 96 + Math.floor(i / 8) * 20, 8, "#c9764f"); ctx.restore(); }
+      if (pp > 0) { ctx.save(); ctx.translate(320, 520); ctx.scale(pp, pp); ctx.rotate(-0.05); fillRR(ctx, -230, -130, 460, 260, 26, "#fdf4df", INK, 8); text(ctx, "POPULATION", 0, -70, { font: "700 30px Inter8", color: "#8a4a2b", align: "center" }); text(ctx, "1,000,000+", 0, -8, { font: "900 62px Archivo", color: INK, align: "center" }); text(ctx, "and lots of carts", 0, 52, { font: "600 28px HandB", color: "#8a4a2b", align: "center" }); for (let i = 0; i < 16; i++) circle(ctx, -196 + (i % 8) * 56, 96 + Math.floor(i / 8) * 20, 8, "#c9764f"); ctx.restore(); }
       // marble block being hauled
       const mp = backOut(prog(t, b0 + 4.2, 0.5));
       if (mp > 0) { ctx.save(); ctx.translate(810, 980); ctx.scale(mp, mp); fillRR(ctx, -90, -70, 180, 140, 16, lin(ctx, -90, -70, 90, 70, [[0, "#f4f1ea"], [1, "#c9c2b7"]]), INK, 8); inkLine(ctx, [[-52, -30], [30, -34]], 5, "rgba(36,24,18,0.35)"); inkLine(ctx, [[-30, 10], [58, 6]], 5, "rgba(36,24,18,0.35)"); text(ctx, "MARBLE", 0, 116, { font: "700 26px Inter8", color: "#f8ecd8", align: "center", stroke: INK, lw: 8 }); ctx.restore(); }
@@ -151,7 +153,7 @@ export default {
       // seal
       circle(ctx, 150, 196, 52, "#b13b30", INK, 7); circle(ctx, 150, 196, 36, null, "rgba(255,220,190,0.6)", 4); text(ctx, "SPQR", 150, 207, { font: "700 24px SerifB", color: "#f8e6c3", align: "center" });
       ctx.restore();
-      if (t > b2_0 + 4.4) { ctx.save(); ctx.globalAlpha = clamp((t - b2_0 - 4.4) / 0.4); fillRR(ctx, 300, 236, 480, 64, 20, "rgba(255,247,225,0.9)", INK, 5); text(ctx, "DAYLIGHT = NO CARTS", 540, 280, { font: "700 30px Inter8", color: "#8a2f25", align: "center" }); ctx.restore(); }
+      if (t > b2_0 + 4.4) { ctx.save(); ctx.globalAlpha = clamp((t - b2_0 - 4.4) / 0.4); fillRR(ctx, 300, 690, 480, 56, 20, "rgba(255,247,225,0.9)", INK, 5); text(ctx, "DAYLIGHT = NO CARTS", 540, 728, { font: "700 28px Inter8", color: "#8a2f25", align: "center", maxW: 430 }); ctx.restore(); }
     } else {
       // night: carts sneak back, noise, tired citizens
       const c1 = 220 + Math.sin(t * 1.6) * 14, c2 = 820 + Math.cos(t * 1.4) * 12;
@@ -161,10 +163,10 @@ export default {
       // noise SFX
       const np = backOut(prog(t, f0 + 1.8, 0.4));
       if (np > 0) {
-        ctx.save(); ctx.translate(220, 920); ctx.rotate(-0.12); ctx.scale(np, np);
+        ctx.save(); ctx.translate(390, 330); ctx.rotate(-0.12); ctx.scale(np, np);
         text(ctx, "CLANK!", 0, 0, { font: "900 76px Archivo", color: "#ffe2a0", stroke: INK, lw: 14 });
-        text(ctx, "CLANK!", 300, -80, { font: "900 64px Archivo", color: "#ffc24b", stroke: INK, lw: 12 });
-        text(ctx, "RATTLE!", 90, 96, { font: "900 56px Archivo", color: "#ffd98a", stroke: INK, lw: 12 });
+        text(ctx, "CLANK!", 210, -110, { font: "900 64px Archivo", color: "#ffc24b", stroke: INK, lw: 12 });
+        text(ctx, "RATTLE!", 100, 130, { font: "900 56px Archivo", color: "#ffd98a", stroke: INK, lw: 12 });
         ctx.restore();
       }
       // tired citizen in window right

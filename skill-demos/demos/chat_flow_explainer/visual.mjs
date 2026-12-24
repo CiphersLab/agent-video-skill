@@ -3,7 +3,7 @@
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
-import { clamp, lerp, smooth, easeOut, easeInOut, backOut, prog, rr, fillRR, text, wrapLines, captionChunks, drawCaptions, sceneTimes, wordTime, star, arrow, lin, rad, circle, line, poly, hexA } from "../../lib/kit.mjs";
+import { clamp, lerp, smooth, easeOut, easeInOut, backOut, prog, rr, fillRR, text, wrapLines, captionChunks, drawCaptions, sceneTimes, wordTime, star, arrow, lin, rad, circle, line, poly, hexA, pushAuditClip, popAuditClip } from "../../lib/kit.mjs";
 
 const W = 1080, H = 1920;
 const __dir = path.dirname(fileURLToPath(import.meta.url));
@@ -207,7 +207,7 @@ function drawBlockAt(ctx, e, t, x0, y, w) {
 }
 
 export default {
-  width: W, height: H,
+  width: W, height: H, channel: "whatsapp",
   draw(ctx, t, T) {
     if (!CH.length) CH.push(...captionChunks(T, { perLine: 4, maxChars: 22 }));
     backdrop(ctx, t);
@@ -266,6 +266,7 @@ export default {
     }
     // clip chat viewport (already clipped to screen; clip to view)
     ctx.save(); ctx.beginPath(); ctx.rect(-258, VIEW_TOP, 516, VIEW_H); ctx.clip();
+    pushAuditClip(ctx, -258, VIEW_TOP, 516, VIEW_H);
     for (const b of blocks) {
       const e = b.e; const since = t - e.t; const a = clamp(since / 0.16); const slide = (1 - easeOut(clamp(since / 0.28))) * 24;
       let y = VIEW_TOP + b.y - scroll + slide + 8;
@@ -274,6 +275,7 @@ export default {
       if (total < VIEW_H) y = VIEW_TOP + 16 + b.y;
       ctx.save(); ctx.globalAlpha *= a; drawBlockAt(ctx, e, t, -258, y, 516); ctx.restore();
     }
+    popAuditClip();
     // end fade at top of viewport
     const hfade = ctx.createLinearGradient(0, -400, 0, -360); hfade.addColorStop(0, "#f4f7f4"); hfade.addColorStop(1, "rgba(244,247,244,0)");
     ctx.fillStyle = hfade; ctx.fillRect(-258, VIEW_TOP, 516, 40);

@@ -321,6 +321,18 @@ function captureFrame(frameIndex) {
 
 window.captureAt = captureAt;
 window.captureFrame = captureFrame;
+window.__auditAt = (time) => {
+  t = Math.min(timeline.duration, Math.max(0, Number(time) || 0));
+  beginAudit(W, H);
+  try {
+    renderFrame(t);
+    const audit = endAudit();
+    return { ...audit, scene: window.__ALONAH_SCENE__ || null, t };
+  } catch (e) {
+    endAudit();
+    throw e;
+  }
+};
 
 window.DirectorTimeline = {
   setTime: (next) => setTime(next),

@@ -1,5 +1,5 @@
 // All Answers Science — The Three-Door Problem (blueprint vector proof)
-import { clamp, lerp, smooth, easeOut, easeInOut, backOut, prog, rr, fillRR, text, wrapLines, captionChunks, drawCaptions, sceneTimes, wordTime, hexA, star, arrow, lin, rad, circle, line, poly } from "../../lib/kit.mjs";
+import { clamp, lerp, smooth, easeOut, easeInOut, backOut, prog, rr, fillRR, text, boxText, wrapLines, captionChunks, drawCaptions, sceneTimes, wordTime, hexA, star, arrow, lin, rad, circle, line, poly } from "../../lib/kit.mjs";
 
 const W = 1080, H = 1920;
 const PAPER = "#F4F8FF", INK = "#13285B", BLUE = "#2563EB", SKY = "#DBEAFE", ORANGE = "#F97316", GREEN = "#16A34A", RED = "#DC2626", MUT = "#5B6B8C";
@@ -76,7 +76,7 @@ export default {
     // header
     fillRR(ctx, 54, 62, 430, 62, 31, "#fff", INK, 4);
     circle(ctx, 92, 93, 14, ORANGE, INK, 3);
-    text(ctx, "ALL ANSWERS · LOGIC", 120, 103, { font: "700 27px Inter8", color: INK });
+    boxText(ctx, "ALL ANSWERS · LOGIC", 116, 66, 348, 54, { font: "700 27px Inter8", color: INK, align: "left", padX: 8, padY: 5, lineGap: 0.04, maxLines: 1 });
     text(ctx, "EP 07", 1002, 100, { font: "700 26px JBMono", color: MUT, align: "right" });
 
     const [h0, h1] = sceneTimes(T, "hook"), [t0, t1] = sceneTimes(T, "trap"), [p0, p1] = sceneTimes(T, "proof"), [f0, f1] = sceneTimes(T, "finish");
@@ -97,7 +97,8 @@ export default {
       door(ctx, 435, 500, 210, 380, 2, 0, false);
       door(ctx, 750, 500, 210, 380, 3, d3open, false);
       // labels
-      fillRR(ctx, 150, 902, 160, 46, 23, BLUE); text(ctx, "YOUR PICK", 230, 934, { font: "700 22px Inter8", color: "#fff", align: "center" });
+      fillRR(ctx, 150, 902, 160, 46, 23, BLUE);
+      boxText(ctx, "YOUR PICK", 150, 902, 160, 46, { font: "700 22px Inter8", color: "#fff", align: "center", padX: 16, padY: 6, lineGap: 0.04, maxLines: 1 });
       if (d3open > 0.55) {
         ctx.save(); ctx.globalAlpha = clamp((d3open - 0.55) * 3);
         goat(ctx, 760, 760, 0.86);
@@ -110,7 +111,7 @@ export default {
         const qp = backOut(prog(t, qT - 0.2, 0.4));
         ctx.save(); ctx.translate(540, 1130); ctx.scale(0.6 + 0.4 * qp, 0.6 + 0.4 * qp);
         fillRR(ctx, -230, -52, 460, 104, 26, "#FEF3C7", INK, 5);
-        text(ctx, "SWITCH  →  or STAY?", 0, 15, { font: "700 40px Archivo", color: INK, align: "center" });
+        boxText(ctx, "SWITCH  →  or STAY?", -230, -52, 460, 104, { font: "700 40px Archivo", color: INK, align: "center", padX: 26, padY: 12, lineGap: 0.04, maxLines: 1 });
         ctx.restore();
       }
       // mini odds
@@ -123,9 +124,9 @@ export default {
       ctx.restore();
       // left card 50/50
       fillRR(ctx, 70, 360, 440, 480, 30, "#fff", INK, 4);
-      text(ctx, "“IT'S 50 / 50”", 290, 440, { font: "700 40px Inter8", color: INK, align: "center" });
-      text(ctx, "50%", 185, 600, { font: "700 78px Archivo", color: MUT, align: "center" });
-      text(ctx, "50%", 405, 600, { font: "700 78px Archivo", color: MUT, align: "center" });
+      boxText(ctx, "“IT'S 50 / 50”", 70, 378, 440, 86, { font: "700 40px Inter8", color: INK, align: "center", padX: 26, padY: 8, lineGap: 0.04, maxLines: 1 });
+      boxText(ctx, "50%", 70, 500, 220, 140, { font: "700 78px Archivo", color: MUT, align: "center", padX: 16, padY: 8, lineGap: 0.04, maxLines: 1 });
+      boxText(ctx, "50%", 290, 500, 220, 140, { font: "700 78px Archivo", color: MUT, align: "center", padX: 16, padY: 8, lineGap: 0.04, maxLines: 1 });
       const xT = wt("trap");
       const xp = easeOut(prog(t, xT, 0.4));
       if (xp > 0) { ctx.save(); ctx.strokeStyle = RED; ctx.lineWidth = 16 * xp; ctx.lineCap = "round"; line(ctx, 130, 530, 450, 700); line(ctx, 450, 530, 130, 700); ctx.restore(); }
@@ -136,14 +137,17 @@ export default {
       ctx.beginPath(); ctx.ellipse(0, 0, 84, 50, 0, 0, 6.28); ctx.fillStyle = "#E0ECFF"; ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = 6; ctx.stroke();
       circle(ctx, 0, 0, 34, BLUE, INK, 5); circle(ctx, 0, 0, 14, INK); circle(ctx, 12, -12, 8, "#fff");
       ctx.restore();
-      text(ctx, "THE HOST KNOWS", 790, 610, { font: "700 40px Archivo", color: INK, align: "center" });
-      text(ctx, "He never opens the car door.", 790, 668, { font: "600 28px Inter6", color: MUT, align: "center", maxW: 380 });
-      text(ctx, "He never opens it by accident.", 790, 708, { font: "600 28px Inter6", color: MUT, align: "center", maxW: 380 });
+      boxText(ctx, "THE HOST KNOWS", 570, 580, 440, 66, { font: "700 40px Archivo", color: INK, align: "center", padX: 28, padY: 8, lineGap: 0.04, maxLines: 1 });
+      boxText(ctx, "He never opens the car door.", 590, 646, 400, 54, { font: "600 28px Inter6", color: MUT, align: "center", padX: 12, padY: 4, lineGap: 0.04, maxLines: 1 });
+      boxText(ctx, "He never opens it by accident.", 590, 700, 400, 54, { font: "600 28px Inter6", color: MUT, align: "center", padX: 12, padY: 4, lineGap: 0.04, maxLines: 1 });
       // bottom odds strip
       fillRR(ctx, 70, 920, 940, 210, 28, "#EEF4FF", INK, 4);
-      text(ctx, "NOT ALL DOORS ARE EQUAL", 540, 980, { font: "700 30px Inter8", color: MUT, align: "center" });
+      boxText(ctx, "NOT ALL DOORS ARE EQUAL", 70, 932, 940, 58, { font: "700 30px Inter8", color: MUT, align: "center", padX: 30, padY: 8, lineGap: 0.04, maxLines: 1 });
       [["1", "1/3", BLUE], ["2", "1/3", MUT], ["3", "1/3", MUT]].forEach(([n, p, c], i) => {
-        const bx = 250 + i * 240; fillRR(ctx, bx - 82, 1010, 164, 86, 16, "#fff", c, 4); text(ctx, "DOOR " + n, bx, 1046, { font: "700 24px Inter8", color: c, align: "center" }); text(ctx, p, bx, 1082, { font: "700 34px JBMono", color: c, align: "center" });
+        const bx = 250 + i * 240;
+        fillRR(ctx, bx - 82, 1010, 164, 100, 16, "#fff", c, 4);
+        boxText(ctx, "DOOR " + n, bx - 82, 1014, 164, 42, { font: "700 24px Inter8", color: c, align: "center", padX: 12, padY: 4, lineGap: 0.04, maxLines: 1 });
+        boxText(ctx, p, bx - 82, 1054, 164, 50, { font: "700 34px JBMono", color: c, align: "center", padX: 12, padY: 4, lineGap: 0.04, maxLines: 1 });
       });
     } else if (t < p1 + 0.25) {
       const pe = prog(t, p0, 0.5);
@@ -155,15 +159,15 @@ export default {
       const seg = bw / 3;
       ctx.save(); rr(ctx, bx, by, bw, bh, 26); ctx.clip();
       ctx.fillStyle = SKY; ctx.fillRect(bx, by, seg, bh);
-      ctx.fillStyle = "#FFE7D1"; ctx.fillRect(bx + seg, by, seg * 2, bh);
-      ctx.strokeStyle = INK; ctx.lineWidth = 4; line(ctx, bx + seg, by, bx + seg, by + bh); line(ctx, bx + 2 * seg, by, bx + 2 * seg, by + bh);
+      ctx.fillStyle = "#FFE7D1"; ctx.fillRect(bx + seg, by, bw - seg, bh);
+      ctx.strokeStyle = INK; ctx.lineWidth = 4; line(ctx, bx + seg, by, bx + seg, by + bh);
       ctx.restore();
-      text(ctx, "DOOR 1", bx + seg / 2, by + 62, { font: "700 30px Archivo", color: INK, align: "center" });
-      text(ctx, "1/3", bx + seg / 2, by + 150, { font: "700 62px Archivo", color: BLUE, align: "center" });
-      text(ctx, "DOORS 2 + 3", bx + seg * 2, by + 62, { font: "700 30px Archivo", color: INK, align: "center" });
-      text(ctx, "2/3", bx + seg * 2, by + 150, { font: "700 62px Archivo", color: ORANGE, align: "center" });
-      text(ctx, "Your first pick", bx + seg / 2, by + bh + 46, { font: "600 28px Inter6", color: MUT, align: "center" });
-      text(ctx, "Everything else", bx + seg * 2, by + bh + 46, { font: "600 28px Inter6", color: MUT, align: "center" });
+      boxText(ctx, "DOOR 1", bx, by + 8, seg, 58, { font: "700 30px Archivo", color: INK, align: "center", padX: 18, padY: 6, lineGap: 0.04, maxLines: 1 });
+      boxText(ctx, "1/3", bx, by + 72, seg, 90, { font: "700 62px Archivo", color: BLUE, align: "center", padX: 18, padY: 8, lineGap: 0.04, maxLines: 1 });
+      boxText(ctx, "DOORS 2 + 3", bx + seg, by + 8, bw - seg, 58, { font: "700 30px Archivo", color: INK, align: "center", padX: 24, padY: 6, lineGap: 0.04, maxLines: 1 });
+      boxText(ctx, "2/3", bx + seg, by + 72, bw - seg, 90, { font: "700 62px Archivo", color: ORANGE, align: "center", padX: 24, padY: 8, lineGap: 0.04, maxLines: 1 });
+      text(ctx, "Your first pick", bx + seg / 2, by + bh + 46, { font: "600 28px Inter6", color: MUT, align: "center", maxW: seg - 20 });
+      text(ctx, "Everything else", bx + seg + (bw - seg) / 2, by + bh + 46, { font: "600 28px Inter6", color: MUT, align: "center", maxW: bw - seg - 20 });
       // collapse animation: group folds onto door 2
       const ct = wordTime(T, "collapses");
       const cp = smooth(prog(t, ct - 0.2, 0.9));
@@ -179,9 +183,11 @@ export default {
       // counters
       const cnt = easeOut(clamp((t - ct) / 1.2));
       fillRR(ctx, 90, 900, 440, 190, 26, "#fff", INK, 4);
-      text(ctx, "STAY", 130, 958, { font: "700 28px Inter8", color: MUT }); text(ctx, "33.3%", 130, 1048, { font: "700 72px Archivo", color: BLUE });
+      boxText(ctx, "STAY", 90, 912, 440, 50, { font: "700 28px Inter8", color: MUT, align: "left", padX: 40, padY: 5, lineGap: 0.04, maxLines: 1 });
+      boxText(ctx, "33.3%", 90, 960, 440, 110, { font: "700 72px Archivo", color: BLUE, align: "left", padX: 40, padY: 8, lineGap: 0.04, maxLines: 1 });
       fillRR(ctx, 550, 900, 440, 190, 26, INK, INK, 4);
-      text(ctx, "SWITCH", 590, 958, { font: "700 28px Inter8", color: "#FDBA74" }); text(ctx, (33.3 + 33.4 * cnt).toFixed(1) + "%", 590, 1048, { font: "700 72px Archivo", color: "#FDBA74" });
+      boxText(ctx, "SWITCH", 550, 912, 440, 50, { font: "700 28px Inter8", color: "#FDBA74", align: "left", padX: 40, padY: 5, lineGap: 0.04, maxLines: 1 });
+      boxText(ctx, (33.3 + 33.4 * cnt).toFixed(1) + "%", 550, 960, 440, 110, { font: "700 72px Archivo", color: "#FDBA74", align: "left", padX: 40, padY: 8, lineGap: 0.04, maxLines: 1 });
       // 100-door mini explanation
       const gridP = clamp((t - ct - 1.3) / 0.8);
       if (gridP > 0) {
@@ -194,17 +200,17 @@ export default {
       const fe = easeOut(prog(t, f0, 0.6));
       ctx.save(); ctx.globalAlpha = fe;
       fillRR(ctx, 90, 330, 900, 620, 40, "#fff", INK, 4);
-      text(ctx, "SWITCH WINS", W / 2, 440, { font: "700 76px Archivo", color: INK, align: "center" });
+      boxText(ctx, "SWITCH WINS", 90, 350, 900, 110, { font: "700 76px Archivo", color: INK, align: "center", padX: 40, padY: 10, lineGap: 0.04, maxLines: 1 });
       // ring 66.7%
       const cx = 340, cy = 650, r = 130;
       const pct = easeOut(clamp((t - f0 - 0.3) / 1.6)) * 0.667;
       circle(ctx, cx, cy, r, null, "#E2E8F0", 30);
       ctx.beginPath(); ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + pct * Math.PI * 2); ctx.strokeStyle = GREEN; ctx.lineWidth = 30; ctx.lineCap = "round"; ctx.stroke();
-      text(ctx, Math.round(pct * 100) + "%", cx, cy + 24, { font: "700 72px Archivo", color: INK, align: "center" });
+      boxText(ctx, Math.round(pct * 100) + "%", cx - 95, cy - 45, 190, 90, { font: "700 66px Archivo", color: INK, align: "center", padX: 6, padY: 6, lineGap: 0.04, maxLines: 1 });
       door(ctx, 575, 500, 150, 260, 2, 1, false);
       car(ctx, 760, 700, 0.85);
-      text(ctx, "ALWAYS SWITCH", W / 2, 1060, { font: "700 70px Archivo", color: ORANGE, align: "center" });
-      text(ctx, "Probability doesn't care what feels fair.", W / 2, 1130, { font: "700 36px Inter6", color: INK, align: "center" });
+      boxText(ctx, "ALWAYS SWITCH", 90, 975, 900, 88, { font: "700 68px Archivo", color: ORANGE, align: "center", padX: 40, padY: 8, lineGap: 0.04, maxLines: 1 });
+      boxText(ctx, "Probability doesn't care what feels fair.", 90, 1070, 900, 68, { font: "700 34px Inter6", color: INK, align: "center", padX: 30, padY: 8, lineGap: 0.04, maxLines: 1 });
       ctx.restore();
       // confetti
       for (let i = 0; i < 36; i++) {

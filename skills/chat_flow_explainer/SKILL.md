@@ -172,6 +172,7 @@ Assemble a self-contained **Vite** project sized for the chosen canvas (`1080×1
   - karaoke highlight lands on the correct word at the correct word timestamp (spot-check 3 beats per scene), no caption flicker/overflow (>2 lines trim), top headline swaps cleanly per beat;
   - one clear UI action per beat, no dead frame >2.5 s, all 10–14 flow steps present in order, variant layout correct (split compare / listicle numeral), dashboard fields consistent with script, prices consistent across phone, stickers, receipts and captions;
   - stickers/cards don't cover the active chat area; CTA end card holds ≥2 s readable and includes the correct keyword; runtime 40–80 s.
+- **Automated bounds + channel-skin gate (required):** instrument text/box drawing (e.g. `pushBox` / `auditText` + `ctx.measureText` ink bounds) and sample every scene at multiple animation stages in pre-render QA. Fail the build on any glyph ink outside its pill/bubble/card/CTA with padding, text touching/exceeding the canvas edge, sibling text overlap, or too-small labels. Resolve the active channel **per scene** (channel switches mid-script, e.g. Instagram → WhatsApp → Messenger → website; summary lines listing several channels must not switch; dialogue questions mentioning a channel must not switch) and assert the rendered header palette, badge, subtitle, chat wallpaper and bubble colours match the expected channel skin. Never render over a failing QA report.
 - Inspect captured frames with your image-reading tool; fix every visual/layout/contrast/sync issue; rebuild and re-verify before preview approval.
 
 ### 🟣 Stage 5 — Interactive Browser Preview, Theme & Approval Gate *(user gate #2 — required before render)*
@@ -214,3 +215,10 @@ The user must see and approve the cut in a real browser **before** any final fra
 - **Voice/TTS:** `TTS_PROVIDERS.md` · `python3 tools/tts/vo.py --input scenes.json --out-dir audio [--voice-id ID] [--provider elevenlabs|edge-tts] [--fallback] [--list-voices]` → `audio/scene*.wav` (48 kHz stereo) + `audio/timings_raw.json` (word-level, provider-agnostic).
 - **Idea intake:** `IDEA_INTAKE.md` (template for idea → duration/ratio → titles/script → `project.json` + `scenes.json`).
 - **Demos & render engine:** `skill-demos/` (13 sixty-second demos, original scripts, edge-tts audio, native Canvas renderer, gallery + manifest).
+
+## 🧹 Delivery Rule — Auto-Clean Temp Files (mandatory, Stage 6)
+- The delivery command is `npm run deliver` = `node scripts/render.mjs --brand=<slug> && node scripts/encode.mjs --clean`.
+- `encode.mjs --clean` runs only after `verify.ok === true`; it automatically deletes temporary build artifacts: `frames/`, `dist/`, `scripts/__pycache__/`, `audio/.tts_cache/` (and any scratch files in `/tmp` created during the build).
+- Kept as deliverables: `out/` (MP4, `.verify.json`, contact sheet), `qa/` (report + stills), `audio/mix.wav`, `audio/timings_raw.json`, `audio/scene*.wav`, sources, `README.md`, `approval.json`.
+- Never leave `frames/` or `.tts_cache/` behind after a video has been delivered; re-running `npm run deliver` reproduces them and purges them again.
+- Batch / multi-video jobs must invoke the same auto-clean per delivered video and purge shared temp folders when the batch finishes.
