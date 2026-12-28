@@ -41,13 +41,17 @@ python3 ../../tools/tts/vo.py --input scenes.json --out-dir audio --rate +15% --
 #    -> audio/timings_raw.json + scene WAVs; the app picks it up automatically
 #    (without it the starter uses clearly-labelled estimated timings)
 
-# 4. Final render with the approved kit (Stage 6)
+# 4. Mix + master the soundtrack with the shared audio engine (procedural bed or licensed track)
+python3 ../../tools/audio/mix.py --dir . --style warm-ambient
+#    -> audio/mix.wav (-14 LUFS, TP <= -1.5 dBFS) + audio/audio_report.json (+ --stems full)
+
+# 5. Final render with the approved kit (Stage 6)
 node scripts/render.mjs --brand=<slug> && npm run encode
 ```
 
 Requirements: Node 18+, system Chrome/Chromium (or `CHROME_PATH=/path/to/chrome`), `ffmpeg` + `ffprobe` on PATH. For real voiceover, `tools/tts/vo.py` needs `ELEVENLABS_API_KEY` + a voice id (or user-approved `--provider edge-tts`).
 
-For the full audio master expected by `encode.mjs`, place the mixed/mastered track at `audio/mix.wav` (48 kHz stereo, −14 LUFS). Without it, `encode.mjs` produces a verified **silent** MP4 and says so. The demo mixer in `skill-demos/lib/mix.py` shows a procedural music/SFX + ducking + loudnorm recipe you can adapt per project.
+For the full audio master expected by `encode.mjs`, run the shared audio engine: `python3 ../../tools/audio/mix.py --dir . --style warm-ambient` (or `--music audio/music/bed.mp3` to swap in a licensed track, `--stems full` for stems). It writes `audio/mix.wav` (48 kHz stereo, −14 LUFS, TP ≤ −1.5 dBFS), `audio/audio_report.json` and optional stems. Without `audio/mix.wav`, `encode.mjs` produces a verified **silent** MP4 and says so. See [`AUDIO.md`](../../AUDIO.md) for presets, the external-music path and the audio QA thresholds.
 
 ---
 
@@ -59,7 +63,7 @@ For the full audio master expected by `encode.mjs`, place the mixed/mastered tra
 | **Stage 3 — Brand kit → theme** | `vite.config.js`, `src/kits.js`, `src/default-kit.json` | Loads presets + saved kits from `<repo>/brand-kits/` through the `virtual:brand-kits` module (override with `BRAND_KITS_DIR`). Tokens: backdrop stops + `scene_overrides`, primary/accent/highlight/surface/ink, caption style/colours, chat colours, typography, defaults, logo. Bundled fallback `lime-studio` keeps the template runnable standalone. |
 | **Stage 3 — Timeline + captions** | `src/timeline.js`, `src/captions.js` | Reads `audio/timings_raw.json` (vo.py contract) or falls back to estimated timings from `scenes.json`. Builds word-level captions chunks, `pill` / `outline` / `highlight` caption rendering, `pill` / `outline` / `highlight` kit capsule styles, active-word highlight. |
 | **Stage 3 — Visual stage** | `src/visuals.js`, `src/draw.js` | Default brand-kit-driven beat card: gradient backdrop (+ per-scene overrides), brand tag, headline swap, beat card with progress + dots, end-card CTA pill (`Comment <CTA_KEYWORD>`), karaoke captions. Replace `drawScene(ctx, t, state)` per skill. |
-| **Stage 4 — QA** | `scripts/qa.mjs`, `scripts/render.mjs --snap=` | Headless checks: **script fidelity** (`script-source.md` vs `scenes.json` words, when the source exists), 0 console/page errors on render + preview routes, deterministic forward/reverse seeking, scene jumps land on starts, preview controls mount/play/colour-gates-approval, **measured text/box ink audit per scene** (overflow/padding/edge/overlap warnings fail QA), per-beat stills → `qa/`, report → `qa/report.json`. |
+| **Stage 4 — QA** | `scripts/qa.mjs`, `scripts/render.mjs --snap=` | Headless checks: **script fidelity** (`script-source.md` vs `scenes.json` words, when the source exists), **audio QA** (`audio/audio_report.json`: loudness, true peak, bed-under-VO, harshness, clipping — skipped when no report), 0 console/page errors on render + preview routes, deterministic forward/reverse seeking, scene jumps land on starts, preview controls mount/play/colour-gates-approval, **measured text/box ink audit per scene** (overflow/padding/edge/overlap warnings fail QA), per-beat stills → `qa/`, report → `qa/report.json`. |
 | **Stage 5 — Preview + approval** | `src/preview.js`, `src/main.js`, `src/style.css` | External panel: play/pause, restart, loop, scrubber + time, scene jump buttons; brand-kit dropdown (saved + presets); live colour pickers for backdrop stops, accents, captions and chat UI; **Save as brand kit**; **Approve this cut** → prints `node scripts/render.mjs --brand=<slug> && npm run encode`. |
 | **Stage 5 — Save/approve API** | `vite.config.js` middleware | `POST /api/brand-kits/save` validates and writes `brand-kits/<slug>/brand-kit.json` (presets stay read-only; static preview fallback downloads the JSON). `POST /api/approve` writes `approval.json` in the project. |
 | **Capture API + render** | `src/main.js`, `scripts/render.mjs` | `?render=1` hides the UI and exposes `window.DirectorTimeline.setTime(t)`, `window.captureFrame(frameIndex)`, `window.captureAt(seconds)` and `window.__META`. `render.mjs` runs Vite programmatically, opens the render route in headless Chrome, writes `frames/frame_%05d.jpg` + `frames/meta.json`. |
@@ -70,7 +74,7 @@ For the full audio master expected by `encode.mjs`, place the mixed/mastered tra
 ## Using it for a skill project
 
 1. **Copy the starter** to your project folder (e.g. `cp -r templates/skill-project ./my-video`) and edit `project.json` + `scenes.json` with the approved intake contract. If the user supplied the script, save it verbatim to `script-source.md` and split that text (unchanged) across `scenes.json`; never trim/rewrite it to match an estimated duration. If the project lives outside this repo, point `BRAND_KITS_DIR=/path/to/repo/brand-kits` at the shared kits folder (or keep the generated `brand-kits/` next to it).
-2. **Generate the voiceover** (Stage 2) with the shared tool so `audio/timings_raw.json` exists, then compute the dynamic runtime from the measured speech + scene gaps/holds (rounded up to the frame grid), update `project.json`'s `duration` and any cue timings so visuals follow the real audio — never pad/trim a verbatim script to hit the intake estimate. Mix/master to `audio/mix.wav` (−14 LUFS, TP ≤ −1 dBTP).
+2. **Generate the voiceover** (Stage 2) with the shared tool so `audio/timings_raw.json` exists, then compute the dynamic runtime from the measured speech + scene gaps/holds (rounded up to the frame grid), update `project.json`'s `duration` and any cue timings so visuals follow the real audio — never pad/trim a verbatim script to hit the intake estimate. Mix/master with the shared engine (`python3 ../../tools/audio/mix.py --dir . --style warm-ambient [--music audio/music/bed.mp3]`) → `audio/mix.wav` (−14 LUFS, TP ≤ −1.5 dBFS) + `audio/audio_report.json`.
 3. **Theme from the approved kit** — nothing in visuals should hard-code palette values; read `kit.palette.*` / `kit.defaults.*` from the `state.kit` passed into `drawScene`.
 4. **Replace the stage visuals** in `src/visuals.js` with the skill's style primer (3D scene, chat UI, map, whiteboard, etc.). Keep the deterministic signature:
    ```js
@@ -96,7 +100,7 @@ For the full audio master expected by `encode.mjs`, place the mixed/mastered tra
 - [ ] If the user supplied a script: `script-source.md` holds it verbatim, every `scenes.json` `text` matches it, and `project.json → duration` reflects the measured TTS runtime (dynamic).
 - [ ] `src/visuals.js` implements the skill's Style Bible visuals using only brand-kit tokens (backdrop stops/overrides, primary/accent, caption tokens, chat tokens, typography).
 - [ ] Optional `src/components/` for reusable primitives (phone mockups, cards, dashboards, stickers...).
-- [ ] `audio/timings_raw.json` present (or `audio/timings.json` with `{duration, scenes:[{id,start,audio_dur,speech_end,words}]}`) and `audio/mix.wav` −14 LUFS.
+- [ ] `audio/timings_raw.json` present (or `audio/timings.json` with `{duration, scenes:[{id,start,audio_dur,speech_end,words}]}`) and `audio/mix.wav` −14 LUFS; `audio/audio_report.json` passes the QA audio gate.
 - [ ] `npm run qa` passes; `qa/report.json` has `ok: true`.
 - [ ] Stage 5 preview approved with a saved kit slug.
 - [ ] `node scripts/render.mjs --brand=<slug> && npm run encode` passes ffprobe verification.
@@ -126,7 +130,7 @@ scripts/
   encode.mjs               FFmpeg mux + ffprobe verification
   qa.mjs                   Stage 4/5 QA harness
   lib/browser.mjs          Chrome detection, Vite server, Playwright page helper
-audio/                     generated by vo.py (timings_raw.json, scene WAVs) + mix.wav (gitignored)
+audio/                     generated by vo.py (timings_raw.json, scene WAVs) + mix.wav, audio_report.json, stems/ from tools/audio/mix.py (WAVs gitignored)
 frames/                    captured frames + meta.json (gitignored)
 qa/                        QA stills + report.json (gitignored)
 out/                       final MP4 + verify.json (gitignored)

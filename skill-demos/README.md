@@ -8,12 +8,12 @@ Fast native-Canvas showcase of every skill in this repo, using **edge-tts** voic
 - `demos/<skill>/visual.mjs` — deterministic Canvas 2D renderer (`draw(ctx, t, timings)`).
 - `demos/<skill>/audio/` — generated edge-tts scene WAVs, `timings.json`, `mix.wav` (git-ignored WAVs/MP3s; `timings.json` is kept).
 - `lib/gen_vo.py` — edge-tts synth + word timings, auto-paces speech into a 60 s target.
-- `lib/mix.py` — procedural underscore + UI foley, ducking, 2-pass loudnorm to −14 LUFS.
+- `lib/mix.py` — thin wrapper around the shared audio engine (`../tools/audio/mix.py`): scene-aware preset underscore (or a licensed track in `audio/music/bed.*`), UI foley, ducking, 2-pass loudnorm to −14 LUFS + `audio/audio_report.json`. See [`AUDIO.md`](../AUDIO.md).
 - `lib/render.mjs` — native Skia Canvas renderer → image2pipe → FFmpeg H.264/AAC MP4. Full renders first run the **pre-render visual QA gate** (instrumented ink/box bounds, edge/overlap checks, chat channel-skin metadata) and refuse to render on warnings.
 - `lib/qa.mjs` — standalone per-scene visual QA (`npm run qa`) → `qa/<skill>.json`.
 - `lib/render_all.py` — renders all 13 in parallel (4 workers).
 - `lib/make_gallery.py` — rebuilds `out/manifest.json`, posters and `out/gallery.html`.
-- `demos/*/audio/sfx.json` — optional custom SFX cues `{t,type,gain?,pan?}` (types: pop, tick, click, ding, chime, thud, boom, whoosh, boing, stamp, rise).
+- `demos/*/audio/sfx.json` — optional custom SFX cues `{t,type,gain?,pan?}` (types: pop, tick, click, key, buzz, notify, ding, chime, confirm, thud, boom, whoosh, boing, stamp, swipe, rise).
 
 ## Reproduce
 ```bash
@@ -33,6 +33,8 @@ Re-run only audio for one skill:
 ```bash
 python3 lib/gen_vo.py --dir demos/chat_flow_explainer --voice en-US-AndrewNeural --rate +10%
 python3 lib/mix.py --dir demos/chat_flow_explainer --style chat
+# other engine presets: warm-ambient (default), editorial, tech, noir, whimsical, comic, chat, blocky, story, diagram, mech, wellness, warm-acoustic
+# optional: --music audio/music/bed.mp3 (licensed track) · --stems full (pre-master stems)
 ```
 
 ## Output

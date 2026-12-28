@@ -10,10 +10,11 @@ Thanks for improving the Skill Video System! Issues and pull requests are welcom
 - **Art-direction pack preset:** add `art-packs/_presets/<slug>.json` and validate:
   `python3 tools/artpack/art_pack.py validate <slug>`
 - **TTS provider / alignment improvements:** edit `tools/tts/vo.py`; keep the `timings_raw.json` output contract unchanged and add tests to `tools/tts/test_tts.py` (`python3 tools/tts/test_tts.py`).
+- **Audio engine / music presets:** edit `tools/audio/mix.py`; keep the `audio_report.json` schema and `audio/mix.wav` contract intact, update [`AUDIO.md`](AUDIO.md), and add/adjust tests in `tools/audio/test_mix.py` (`python3 tools/audio/test_mix.py`).
 - **Demo visuals / engine:** demos live in `skill-demos/demos/<skill>/{script.json,visual.mjs}`. Render stills with `node skill-demos/lib/render.mjs <skill> --snap=3,15,30` and full clips with `cd skill-demos && python3 lib/render_all.py`.
 
 ## Ground rules
-- **Never commit secrets, API keys, `.env` files, personal data or copyrighted third-party assets** (footage/music/screenshots you don't own). Only reference links belong in skills.
+- **Never commit secrets, API keys, `.env` files, personal data or copyrighted third-party assets** (footage/music/screenshots you don't own). Only reference links belong in skills; for a licensed music track, document its source/licence in the project README.
 - Keep generated binaries out of git: no `.mp4`, `.wav`, `.mp3`, `frames/`, `dist/`, `node_modules/`.
 - Write original titles/scripts; mark illustrative numbers as illustrative and avoid presenting fictional claims as verified facts.
 - Follow each skill's existing structure and formatting (emoji headings, tables, gates) so agents can follow it reliably.
@@ -21,6 +22,7 @@ Thanks for improving the Skill Video System! Issues and pull requests are welcom
 
 ## Pull request checklist
 - [ ] `python3 tools/tts/test_tts.py` passes.
+- [ ] `python3 tools/audio/test_mix.py` passes for audio engine/preset changes.
 - [ ] `python3 tools/imagegen/test_openrouter.py` passes for imagegen/art-pack changes.
 - [ ] `python3 tools/brand/brand_kit.py validate <slug>` passes for any new/changed kits.
 - [ ] `python3 tools/artpack/art_pack.py validate <slug>` passes for any new/changed art packs.

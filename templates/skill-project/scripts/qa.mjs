@@ -90,6 +90,42 @@ function checkScriptFidelity() {
   }
 }
 
+// ---- audio QA: loudness, peak, bed-under-VO level, harshness, clipping ----
+function checkAudio() {
+  const reportPath = path.join(PROJECT_ROOT, "audio", "audio_report.json");
+  if (!fs.existsSync(reportPath)) return { ok: true, skipped: true, source: null };
+  try {
+    const r = JSON.parse(fs.readFileSync(reportPath, "utf8"));
+    const problems = [];
+    const lufs = r?.loudness?.integratedLufs;
+    const tp = r?.loudness?.truePeakDbfs;
+    const bedDb = r?.stems?.bedUnderVoDb;
+    const harsh = r?.spectral?.bed?.highBandRatio;
+    if (typeof lufs !== "number" || lufs < -15 || lufs > -13) problems.push(`integrated loudness ${lufs} LUFS outside -15..-13`);
+    if (typeof tp !== "number" || tp > -1.0) problems.push(`true peak ${tp} dBFS above -1.0`);
+    if (typeof bedDb !== "number" || bedDb < -24 || bedDb > -14) problems.push(`bed under VO ${bedDb} dB outside -24..-14`);
+    if (typeof harsh !== "number" || harsh > 0.35) problems.push(`bed high-band ratio ${harsh} above 0.35 (harsh mix)`);
+    if ((r.clippingSamples ?? 0) > 0) problems.push(`${r.clippingSamples} clipped samples`);
+    if ((r.dcOffset ?? 0) > 0.005) problems.push(`DC offset ${r.dcOffset}`);
+    return {
+      ok: problems.length === 0,
+      skipped: false,
+      source: "audio/audio_report.json",
+      integratedLufs: lufs ?? null,
+      truePeakDbfs: tp ?? null,
+      lra: r?.loudness?.lra ?? null,
+      bedUnderVoDb: bedDb ?? null,
+      bedHighBandRatio: harsh ?? null,
+      bedCentroidHz: r?.spectral?.bed?.centroidHz ?? null,
+      clippingSamples: r.clippingSamples ?? null,
+      dcOffset: r.dcOffset ?? null,
+      problems,
+    };
+  } catch (e) {
+    return { ok: false, skipped: false, source: "audio/audio_report.json", error: e.message };
+  }
+}
+
 // Expected rendered chat skin per channel (must match ui.js CHAT_SKINS).
 const SKIN_QA = {
   whatsapp: { label: "WhatsApp", headerFrom: "#0b5e54", headerTo: "#128c7e", chatBg: "#efeae2", bubbleIn: "#ffffff", bubbleOut: "#d9fdd3" },
@@ -124,6 +160,7 @@ try {
   const scenes = await page.evaluate(() => window.DirectorTimeline.scenes);
   const projectScenes = await page.evaluate(() => window.__META?.scenes || []);
   const scriptFidelity = checkScriptFidelity();
+  const audioCheck = checkAudio();
   const sceneChannels = project.scene_channels || {};
   const baseChannel = project.channel_skin || "whatsapp";
   const expectedChannelFor = (id) => (SKIN_QA[sceneChannels[id]] ? sceneChannels[id] : (SKIN_QA[baseChannel] ? baseChannel : "whatsapp"));
@@ -282,6 +319,7 @@ try {
 
   const checks = {
     scriptFidelity,
+    audio: audioCheck,
     consoleErrors: { render: renderErrors, preview: previewErrors },
     determinism: { framesChecked: sampleFrames.length, mismatches: reverseMismatches },
     sceneJumps: { ok: jumpMismatches.length === 0, details: jumpResults },
@@ -309,6 +347,7 @@ try {
   };
   const ok =
     scriptFidelity.ok &&
+    audioCheck.ok &&
     renderErrors.length === 0 &&
     previewErrors.length === 0 &&
     reverseMismatches.length === 0 &&
@@ -347,6 +386,12 @@ try {
       ? `ok · ${scriptFidelity.words} words verbatim`
       : `FAIL — first diff at word ${scriptFidelity.firstDiff?.word ?? "?"} (expected "${scriptFidelity.firstDiff?.expected ?? ""}", got "${scriptFidelity.firstDiff?.actual ?? ""}")`;
   console.log(`[qa] script fidelity: ${fidelityMsg}`);
+  const audioMsg = audioCheck.skipped
+    ? "skipped (no audio_report.json)"
+    : audioCheck.ok
+      ? `ok · ${audioCheck.integratedLufs} LUFS · TP ${audioCheck.truePeakDbfs} dBFS · bed ${audioCheck.bedUnderVoDb} dB under VO`
+      : `FAIL — ${(audioCheck.problems || [audioCheck.error]).join("; ")}`;
+  console.log(`[qa] audio: ${audioMsg}`);
   console.log(`[qa] console errors: render=${renderErrors.length} preview=${previewErrors.length}`);
   console.log(`[qa] forward/reverse determinism: ${sampleFrames.length - reverseMismatches.length}/${sampleFrames.length} frames match`);
   console.log(`[qa] scene jumps: ${jumpMismatches.length === 0 ? "ok" : `FAIL (${jumpMismatches.length})`}`);
@@ -358,6 +403,7 @@ try {
   console.log(`[qa] stills: ${stillsWritten.length} → qa/ · report: qa/report.json`);
   if (!ok) {
     if (!scriptFidelity.ok) console.error("  - script fidelity:", JSON.stringify(scriptFidelity));
+    if (!audioCheck.ok) console.error("  - audio:", JSON.stringify(audioCheck));
     for (const e of [...renderErrors, ...previewErrors]) console.error("  -", e);
     if (reverseMismatches.length) console.error("  - non-deterministic frames:", reverseMismatches.join(", "));
     if (auditWarnings.length) console.error("  - visual audit warnings:", JSON.stringify(auditWarnings.slice(0, 12)));

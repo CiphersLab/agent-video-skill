@@ -26,6 +26,8 @@ Detect whether the machine runs **macOS / Windows / Linux**, then check the tool
 | **`edge-tts`** (Python package) | Verify with `python3 -c "import edge_tts"` — free fallback narration (use only when the user approves fallback); supplies `WordBoundary` millisecond timestamps |
 
 > 🎙️ **TTS provider policy:** ElevenLabs is the default for every project — see `TTS_PROVIDERS.md` and `tools/tts/vo.py`. The voice id comes from `--voice-id` or the per-project env var `ELEVENLABS_VOICE_ID` (if unset, run `python3 tools/tts/vo.py --list-voices` and ask the user to pick one; never hard-code keys into project files). If `ELEVENLABS_API_KEY` is missing, ask the user to export it or approve the `edge-tts` fallback (`--fallback` / `--provider edge-tts`); never silently switch providers.
+>
+> 🎵 **Music & mix engine:** use the shared `tools/audio/mix.py` for a scene-aware procedural bed or a licensed music file, VO ducking, stems and the audio QA report — see `AUDIO.md`.
 | **FFmpeg** | System `ffmpeg` on PATH, or `ffmpeg-static` via npm fallback — `-14 LUFS` mastering and H.264/AAC MP4 muxing |
 | **Google Chrome / Chromium** | System browser binary, or Playwright/Puppeteer Chromium — headless 1080p / vertical capture |
 | **`yt-dlp`** | Pulling reference YouTube keyframes and metadata for Step 1 |

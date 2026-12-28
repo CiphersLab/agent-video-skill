@@ -45,6 +45,10 @@ templates/skill-project/approval.json
 !skill-demos/out/posters/*.jpg
 
 # Per-project generated output (VO WAVs already ignored via *.wav)
+# generated demo audio reports/stems
+skill-demos/demos/*/audio/audio_report.json
+skill-demos/demos/*/audio/stems/
+
 projects/*/frames/
 projects/*/out/
 projects/*/qa/

@@ -6,6 +6,7 @@ import scenesFile from "../scenes.json";
 import { kitRegistry, registryList, applyPaletteOverrides, suggestKitSlug, deepClone } from "./kits.js";
 import { loadTimings, createTimeline } from "./timeline.js";
 import { drawScene } from "./visuals.js";
+import { beginAudit, endAudit } from "./draw.js";
 import { mountPreview } from "./preview.js";
 
 const params = new URLSearchParams(location.search);

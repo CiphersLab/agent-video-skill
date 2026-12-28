@@ -27,7 +27,7 @@ tools/brand/brand_kit.py     # list / show / validate / new / set / export / imp
 | `palette.surface` / `ink` | card backgrounds and primary text |
 | `typography` | display/UI font family + weight |
 | `voice` | default TTS provider (`elevenlabs` default), ElevenLabs `voice_id` (per-project; can be null and set via `ELEVENLABS_VOICE_ID`), `model_id`, `speed` |
-| `audio` | underscore bed mood + SFX flavour |
+| `audio` | underscore bed mood (mapped to `tools/audio/mix.py` presets — `premium-corporate-tech` → `warm-ambient`, `playful-synth` → `whimsical`, …; see [`AUDIO.md`](AUDIO.md)) + SFX flavour |
 | `defaults` | default `aspect_ratio`, `resolution`, `duration`, `channel_skin` (`whatsapp` \| `instagram` \| `messenger` \| `web` \| `sms` \| `generic`), `cta_keyword`, `tone` |
 | `logo` | path to brand logo (optional) |
 

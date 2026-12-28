@@ -32,6 +32,8 @@ Detect **macOS / Windows / Linux**, then check the toolchain and companion skill
 
 > 🎙️ **TTS provider policy:** ElevenLabs is the default — see `TTS_PROVIDERS.md` and `tools/tts/vo.py`. Voice id comes from `--voice-id` or per-project `ELEVENLABS_VOICE_ID` (if unset, run `--list-voices` and ask the user; never hard-code keys). If `ELEVENLABS_API_KEY` is missing, ask the user to export it or approve the `edge-tts` fallback (`--fallback` / `--provider edge-tts`); never silently switch.
 >
+> 🎵 **Music & mix engine:** use the shared `tools/audio/mix.py` for a scene-aware procedural bed or a licensed music file, VO ducking, stems and the audio QA report — see `AUDIO.md`.
+>
 > 🎨 **Brand kits:** every colour, caption style, chat skin and default lives in a reusable kit — see `BRAND_KITS.md` and `tools/brand/brand_kit.py` (saved in `brand-kits/<slug>/brand-kit.json`, presets in `brand-kits/_presets/`).
 
 ### 🧩 0.3 Companion Video Production Skills (5)

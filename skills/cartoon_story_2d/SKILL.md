@@ -36,6 +36,8 @@ Detect **macOS / Windows / Linux**, then check the toolchain and companion skill
 
 > 🎙️ **TTS provider policy:** ElevenLabs is the default — see `TTS_PROVIDERS.md` and `tools/tts/vo.py`. Voice id comes from `--voice-id` or per-project `ELEVENLABS_VOICE_ID` (if unset, run `--list-voices` and ask the user; never hard-code keys). If `ELEVENLABS_API_KEY` is missing, ask the user to export it or approve the `edge-tts` fallback (`--fallback` / `--provider edge-tts`); never silently switch. One voice per `vo.py` run — for multi-character dialogue run each speaker separately with their own voice id/voice and merge the timing files.
 >
+> 🎵 **Music & mix engine:** use the shared `tools/audio/mix.py` for a scene-aware procedural bed or a licensed music file, VO ducking, stems and the audio QA report — see `AUDIO.md`.
+>
 > 🎨 **Brand kits:** backdrop, caption colours, logo/fonts, voice defaults and CTA live in `brand-kits/<slug>/brand-kit.json` — see `BRAND_KITS.md` and `tools/brand/brand_kit.py`.
 >
 > 🌍 **Art-direction packs:** palette, character/environment guides, props, music, fonts and prompt fragments live in `art-packs/<slug>/art-pack.json` (starter presets in `art-packs/_presets/`; default `generic-neutral`) — see `ART_PACKS.md` and `tools/artpack/art_pack.py`.

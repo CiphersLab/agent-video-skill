@@ -173,7 +173,18 @@ python3 tools/brand/brand_kit.py apply --project ./my-video --brand acme-dental
 
 Starter presets in `brand-kits/_presets/`: **lime-studio** (the chat-case-study look), **emerald-navy**, **midnight-amber**, **warm-sand**, **berry-rose**. Kits you create are saved in `brand-kits/<slug>/brand-kit.json` (with optional logo) and reused across videos. A kit controls backdrop gradients (incl. per-scene overrides), primary/accent/highlight, **caption pill/outline + active-word colours**, chat-UI colours, logo/fonts, ElevenLabs voice/model/speed, CTA keyword and default runtime/ratio/channel. See [`BRAND_KITS.md`](BRAND_KITS.md).
 
-### 3. Art Packs & OpenRouter image generation — 2D cartoon stories (`cartoon_story_2d`)
+### 3. Music, SFX & audio master — shared engine
+
+```bash
+python3 tools/audio/mix.py --list-presets                                 # 14 presets + brand-kit aliases
+python3 tools/audio/mix.py --dir projects/<slug> --style warm-ambient
+python3 tools/audio/mix.py --dir projects/<slug> --stems full             # + stems/bed_layers
+python3 tools/audio/mix.py --dir projects/<slug> --music audio/music/bed.mp3   # real licensed track
+```
+
+The shared engine builds (or swaps in) a **scene-aware underscore** — layered pad, FM felt-piano, soft bass and pulse with synthetic hall reverb and a IV–V–I cadence into the end card — ducks it under the VO with lookahead sidechain ducking + a speech-band dip, auto-gains it so the bed sits **−19 dB** under speech, adds soft UI SFX, masters to **−14 LUFS / TP ≤ −1.5 dBFS** and writes `audio/mix.wav`, pre-master stems and `audio/audio_report.json` (loudness, peak, bed level, harshness and clipping are enforced by `scripts/qa.mjs`). Use a real licensed track via `audio/music/bed.*` or `--music <file>`; `--music none` keeps the procedural bed. Full reference: [`AUDIO.md`](AUDIO.md). Tests: `python3 tools/audio/test_mix.py`.
+
+### 4. Art Packs & OpenRouter image generation — 2D cartoon stories (`cartoon_story_2d`)
 
 ```bash
 # 1) Pick or create an art-direction pack (generic neutral default, or user's own region/origin)
@@ -193,7 +204,7 @@ python3 tools/imagegen/cutout.py --in assets/characters/amina_sheet.png --out as
 
 Starter art packs in `art-packs/_presets/`: **generic-neutral** (default, no region), **east-african-town**, **west-african-city**, **south-asian-village**, **east-asian-town**, **mena-city**, **latin-american-town**, **european-town** — all editable starting points, not stereotypes. Saved packs live in `art-packs/<slug>/art-pack.json`. See [`ART_PACKS.md`](ART_PACKS.md) and [`IMAGE_GENERATION.md`](IMAGE_GENERATION.md). Offline tests: `python3 tools/imagegen/test_openrouter.py`.
 
-### 4. Demo gallery — 13 skills × 60 s
+### 5. Demo gallery — 13 skills × 60 s
 
 `skill-demos/` contains a fast native-Canvas renderer (`@napi-rs/canvas`) that produced one 60 s demo per skill with **edge-tts** voiceovers, each with an original title + script.
 
@@ -244,6 +255,8 @@ tools/
   imagegen/openrouter.py      OpenRouter image generation (list-models/generate/batch, dry-run, cache, log)
   imagegen/cutout.py          plain-background → transparent PNG cutout for character sheets/props
   imagegen/test_openrouter.py offline tests (mock OpenRouter server + prompt composition + cutout)
+  audio/mix.py                shared audio engine: presets, scene-aware bed / licensed music, SFX, ducking, master, stems, QA report
+  audio/test_mix.py           offline tests (presets, mix thresholds, determinism, external music, CLI)
 templates/
   skill-project/              Vite production starter: brand-kit theme, DirectorTimeline,
                               karaoke captions, Stage 5 preview/approval, render/QA/encode
@@ -258,11 +271,12 @@ projects/
   alonah-55/                  55-video batch from the Alonah social script library (11 categories × 5, 29–40s each,
                               auto storyboards on flow.js, shared mixer, QA + auto-approval + auto-clean, master contact sheet)
 skill-demos/                  native Canvas demo engine + 13 demos (scripts, audio, visuals, gallery)
-  lib/                        gen_vo.py, mix.py, render.mjs, draw/kit helpers, render_all.py
+  lib/                        gen_vo.py, mix.py (wrapper → tools/audio/mix.py), render.mjs, draw/kit helpers, render_all.py
   demos/<skill>/              script.json, visual.mjs, audio/(timings.json, mix.wav, scene wavs)
   assets/fonts/               bundled Inter font + SIL OFL license
   out/                        gallery.html, manifest.json, posters/, rendered MP4s (git-ignored)
 TTS_PROVIDERS.md              TTS provider contract, voice ID usage, alignment mapping
+AUDIO.md                      shared audio engine: presets, procedural / licensed music, ducking, stems, audio QA
 VISUAL_TREATMENT.md           optional text scene-visual storyboard step (asked at intake, default No)
 SOCIAL_POSTING.md             optional post caption / description / hashtags pack + platform guidance
 BRAND_KITS.md                 brand kit schema, presets, CLI, how kits drive captions & backdrops
