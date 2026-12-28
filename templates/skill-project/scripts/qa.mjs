@@ -26,6 +26,70 @@ const brand = getArg("brand", project.brand_kit || "lime-studio");
 const { W, H } = parseResolution(project);
 const hash = (s) => crypto.createHash("sha256").update(String(s)).digest("hex").slice(0, 16);
 
+// ---- script fidelity: script-source.md must match scenes.json verbatim ----
+function tokensOf(s) {
+  return String(s || "")
+    .replace(/[\u2018\u2019]/g, "'")
+    .replace(/[\u201c\u201d]/g, '"')
+    .replace(/\s+/g, " ")
+    .trim()
+    .split(" ")
+    .filter(Boolean);
+}
+
+function readScriptSource(file) {
+  const lines = fs.readFileSync(file, "utf8").split(/\r?\n/);
+  // If the file has section headings (## ...), compare only the body under them
+  // (skips the H1 title + any explanatory preamble); otherwise use every non-heading line.
+  const hasSectionHeadings = lines.some((l) => /^#{2,6}\s/.test(l.trim()));
+  const body = [];
+  let started = !hasSectionHeadings;
+  for (const raw of lines) {
+    const line = raw.trim();
+    if (/^#{1,6}\s/.test(line)) {
+      if (/^#{2,6}\s/.test(line)) started = true;
+      continue;
+    }
+    if (!started || !line) continue;
+    body.push(line);
+  }
+  return body.join(" ");
+}
+
+function checkScriptFidelity() {
+  const sourcePath = path.join(PROJECT_ROOT, "script-source.md");
+  if (!fs.existsSync(sourcePath)) return { ok: true, skipped: true, source: null };
+  try {
+    const parsed = JSON.parse(fs.readFileSync(path.join(PROJECT_ROOT, "scenes.json"), "utf8"));
+    const sceneList = Array.isArray(parsed) ? parsed : parsed.scenes || [];
+    const expected = tokensOf(readScriptSource(sourcePath));
+    const actual = tokensOf(sceneList.map((s) => s?.text || "").join(" "));
+    let diff = -1;
+    for (let i = 0; i < Math.max(expected.length, actual.length); i++) {
+      if (expected[i] !== actual[i]) {
+        diff = i;
+        break;
+      }
+    }
+    if (diff === -1) return { ok: true, source: "script-source.md", words: expected.length, sceneWords: actual.length };
+    return {
+      ok: false,
+      source: "script-source.md",
+      words: expected.length,
+      sceneWords: actual.length,
+      firstDiff: {
+        word: diff,
+        expected: expected[diff] ?? null,
+        actual: actual[diff] ?? null,
+        expectedContext: expected.slice(Math.max(0, diff - 4), diff + 5).join(" "),
+        actualContext: actual.slice(Math.max(0, diff - 4), diff + 5).join(" "),
+      },
+    };
+  } catch (e) {
+    return { ok: false, source: "script-source.md", error: e.message };
+  }
+}
+
 // Expected rendered chat skin per channel (must match ui.js CHAT_SKINS).
 const SKIN_QA = {
   whatsapp: { label: "WhatsApp", headerFrom: "#0b5e54", headerTo: "#128c7e", chatBg: "#efeae2", bubbleIn: "#ffffff", bubbleOut: "#d9fdd3" },
@@ -59,6 +123,7 @@ try {
   const frameAt = (time) => Math.max(0, Math.min(totalFrames - 1, Math.round(time * fps)));
   const scenes = await page.evaluate(() => window.DirectorTimeline.scenes);
   const projectScenes = await page.evaluate(() => window.__META?.scenes || []);
+  const scriptFidelity = checkScriptFidelity();
   const sceneChannels = project.scene_channels || {};
   const baseChannel = project.channel_skin || "whatsapp";
   const expectedChannelFor = (id) => (SKIN_QA[sceneChannels[id]] ? sceneChannels[id] : (SKIN_QA[baseChannel] ? baseChannel : "whatsapp"));
@@ -216,6 +281,7 @@ try {
   const playAdvanced = after > before + 0.05;
 
   const checks = {
+    scriptFidelity,
     consoleErrors: { render: renderErrors, preview: previewErrors },
     determinism: { framesChecked: sampleFrames.length, mismatches: reverseMismatches },
     sceneJumps: { ok: jumpMismatches.length === 0, details: jumpResults },
@@ -242,6 +308,7 @@ try {
     },
   };
   const ok =
+    scriptFidelity.ok &&
     renderErrors.length === 0 &&
     previewErrors.length === 0 &&
     reverseMismatches.length === 0 &&
@@ -274,6 +341,12 @@ try {
   fs.writeFileSync(path.join(qaDir, "report.json"), JSON.stringify(report, null, 2) + "\n");
 
   console.log(`[qa] brand kit: ${meta.brand_kit} · ${meta.width}x${meta.height} @ ${meta.fps} fps · ${meta.duration.toFixed(2)}s · ${meta.frames} frames`);
+  const fidelityMsg = scriptFidelity.skipped
+    ? "skipped (no script-source.md)"
+    : scriptFidelity.ok
+      ? `ok · ${scriptFidelity.words} words verbatim`
+      : `FAIL — first diff at word ${scriptFidelity.firstDiff?.word ?? "?"} (expected "${scriptFidelity.firstDiff?.expected ?? ""}", got "${scriptFidelity.firstDiff?.actual ?? ""}")`;
+  console.log(`[qa] script fidelity: ${fidelityMsg}`);
   console.log(`[qa] console errors: render=${renderErrors.length} preview=${previewErrors.length}`);
   console.log(`[qa] forward/reverse determinism: ${sampleFrames.length - reverseMismatches.length}/${sampleFrames.length} frames match`);
   console.log(`[qa] scene jumps: ${jumpMismatches.length === 0 ? "ok" : `FAIL (${jumpMismatches.length})`}`);
@@ -284,6 +357,7 @@ try {
   );
   console.log(`[qa] stills: ${stillsWritten.length} → qa/ · report: qa/report.json`);
   if (!ok) {
+    if (!scriptFidelity.ok) console.error("  - script fidelity:", JSON.stringify(scriptFidelity));
     for (const e of [...renderErrors, ...previewErrors]) console.error("  -", e);
     if (reverseMismatches.length) console.error("  - non-deterministic frames:", reverseMismatches.join(", "));
     if (auditWarnings.length) console.error("  - visual audit warnings:", JSON.stringify(auditWarnings.slice(0, 12)));

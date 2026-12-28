@@ -89,7 +89,12 @@ function normalizeTimings(raw, project, sceneDefs) {
     ...scenes.flatMap((s) => s.words.map((w) => w.end)),
   );
   const reportedDur = Number(raw?.duration) > 0 ? Number(raw.duration) : 0;
-  const duration = round(Math.max(projectDur, reportedDur, lastEnd + 0.8, total_audio));
+  // Dynamic runtime: once timings report a measured duration, it wins over the
+  // intake estimate in project.json (project.json duration is only a planning target).
+  const duration =
+    reportedDur > 0
+      ? round(Math.max(reportedDur, lastEnd + 0.2, total_audio))
+      : round(Math.max(projectDur, lastEnd + 0.8, total_audio));
 
   return {
     provider: raw?.provider || "timings",

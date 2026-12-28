@@ -83,7 +83,7 @@ The user can **describe their idea or story in their own words**, paste an exist
 
 ### 2.1 Ask first (unless the user already provided it)
 1. **Idea / story:** invite the user to explain the idea, story, product or message in their own words — rough notes are fine.
-2. **Video duration:** confirm the target runtime inside this skill's valid range (see Stage 1 below for this skill's default/limits). If the user has no preference, recommend the skill's default runtime.
+2. **Video duration:** dynamic by default — measure from the TTS speech plus scene gaps/holds; a rough target (see Stage 1 below for this skill's range/default) is only a planning guide. If the user asks for a fixed runtime inside this skill's valid range, treat it as a target; for a verbatim script, ask before changing anything if measured speech overruns.
 3. **Aspect ratio & resolution:** offer `9:16` (`1080×1920`), `16:9` (`1920×1080`) and `1:1` (`1080×1080`), with this skill's default pre-selected.
 4. **Voice, language & voice id:** confirm language/accent. **ElevenLabs is the default TTS provider** — ask for the ElevenLabs voice id (or use the per-project env var `ELEVENLABS_VOICE_ID`; `python3 tools/tts/vo.py --list-voices` lists the account's voices). Use `edge-tts` only when the user approves the fallback. Never invent or hard-code an ElevenLabs voice id without the user's confirmation.
 5. **Brand kit (theme, captions, voice):** offer existing kits in `brand-kits/` plus starter presets (`lime-studio`, `emerald-navy`, `midnight-amber`, `warm-sand`, `berry-rose`) or build a custom kit from the user's product/brand logo + colours. A kit defines the backdrop gradient, primary/accent colours, caption colours (pill/outline + active-word highlight), chat UI colours, logo/fonts, default voice id, CTA keyword and default duration/ratio — saved once for reuse on all the user's future videos (see `BRAND_KITS.md`).
@@ -98,7 +98,7 @@ The user can **describe their idea or story in their own words**, paste an exist
 
 ### 2.3 Then produce
 1. **Title options:** write **3–5 platform-ready title options** plus **1 recommended title** (hook-driven, honest to the content, no misleading clickbait).
-2. **Script:** write a complete script (or adapt the user's script) that follows this skill's storytelling formula from its Style Bible above, matching the chosen runtime (roughly 2.4–2.6 spoken words per second; trim/expand beats to fit) and structured into timed scenes/beats with visual and camera notes.
+2. **Script:** if the user supplies a script or master prompt, lock it **verbatim** — never rewrite, trim, reorder or expand its wording; split it into scenes at sentence/paragraph boundaries as written, save the canonical copy to `script-source.md`, and let the runtime follow the measured TTS speech (dynamic duration, not a fixed target). Only when the user has not supplied a script, write one following this skill's storytelling formula from its Style Bible above, matching the chosen runtime (roughly 2.4–2.6 spoken words per second). If a verbatim script conflicts with a requested fixed duration, report the measured length and ask whether to change the duration or edit the script — never edit silently. Structure it into scenes/beats with visual and camera notes.
 3. **Outline summary:** present title + script + scene/beat outline + target canvas/duration + word count, and flag any invented facts or assumptions for the user to correct.
 4. **Iterate** on feedback until the user explicitly says **Approve** / "go".
 

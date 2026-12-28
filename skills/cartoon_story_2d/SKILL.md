@@ -101,7 +101,7 @@ The user can describe their story idea in their own words, paste a script, ask f
 ### 2.1 Ask first (unless the user already provided it)
 1. **Story idea / script:** “What is the story, who is it about, where does it happen, and what is the moral or ending? Rough notes are fine — or ask me for 3–5 story/title ideas. Paste a script if you have one.”
 2. **Region / origin styling:** “Should the characters and world use **your own region/origin styling**, a **neutral generic world not tied to a region** (default `generic-neutral`), or a saved art pack? You can also upload your own character/location references.” Record the chosen `art_pack` slug or custom pack.
-3. **Story mode, aspect ratio & runtime:** **short story 60–90 s** (default 60–90 s, ~150–225 words) or **long-form chaptered 5–25 min**; `16:9` `1920×1080` default, `9:16` `1080×1920` or `1:1`; subtitles on/off; language/script.
+3. **Story mode, aspect ratio & runtime:** **short story 60–90 s** (default 60–90 s, ~150–225 words) or **long-form chaptered 5–25 min**; `16:9` `1920×1080` default, `9:16` `1080×1920` or `1:1`; subtitles on/off; language/script. If the user supplies a script/dialogue, lock it **verbatim** (no rewriting/trimming/expanding; save canonical text to `script-source.md`) and let the runtime follow the measured TTS speech (dynamic) — flag any conflict with a requested fixed runtime instead of editing silently.
 4. **Voice(s), language & voice id:** confirm language/accent/script and each speaker's voice; **ElevenLabs is default** — ask for voice id(s) or per-project `ELEVENLABS_VOICE_ID` (run `--list-voices` if needed). Use `edge-tts` only with approval (appropriate language voice(s) like Hindi `hi-IN-MadhurNeural`/`hi-IN-SwaraNeural`, etc.).
 5. **Brand kit (theme, captions, end card, voice defaults):** offer saved kits (`brand_kit.py list`) + presets (`lime-studio`, `emerald-navy`, `midnight-amber`, `warm-sand`, `berry-rose`) or build a custom kit from the user's colours/logo (`BRAND_KITS.md`).
 6. **Image model & generation budget:** show current image-output models + pricing from `python3 tools/imagegen/openrouter.py list-models`; agree the model tier and confirm that generating character sheets/backgrounds/props costs OpenRouter credits and will only run after a dry-run asset list is approved.
@@ -114,17 +114,17 @@ The user can describe their story idea in their own words, paste a script, ask f
 
 ### 2.3 Then produce
 1. **Title options:** 3–5 platform-ready, honest title options + 1 recommended title in the chosen language, plus thumbnail title text (drawn in code later) and moral/end-card line.
-2. **Story bible + script:** complete timed script hitting the chosen runtime, decomposed into scenes/beats with:
+2. **Story bible + script:** complete timed script hitting the chosen runtime (or a verbatim user script — never rewrite/trim/expand supplied dialogue; save its canonical text to `script-source.md` and let runtime follow the measured TTS), decomposed into scenes/beats with:
    - `characters.json` — **3–6 characters**: `{id, name, role, age, look, skin, hair, outfit, personality, voice}` (appearance derived from the art pack + user brief);
    - `locations.json` — each place `{id, name, description, props}` (architecture, street/interior, props/food per art pack + brief);
-   - `scenes.json` — one entry per spoken line/shot: `{id, speaker, text, location, action, expression, gesture, duration?, chapter?}` (dialogue + narrator lines in order; short sentences);
+   - `scenes.json` — one entry per spoken line/shot: `{id, speaker, text, location, action, expression, gesture, duration?, chapter?}` (dialogue + narrator lines in order; short sentences; for a verbatim user script the texts must match `script-source.md` word-for-word);
    - **story structure:** hook → setup → problem → rising beats → turn/resolution → **moral/end card** (with optional CTA).
 3. **Asset & cost outline:** list the planned generated assets (character sheets + expression/pose variants, backgrounds, props, thumbnail) with chosen OpenRouter model, aspect/size and rough cost; flag any invented facts/figures as illustrative. Then note that dry-run prompts will be shown for approval before any paid generation.
 4. **Iterate** on feedback until the user explicitly says **Approve** / “go”.
 
 ### 2.4 Lock
 - Save the approved contract to `project.json` (`title`, `language`, `script_direction`, `story_mode` (`short` | `longform`), `art_pack`, `brand_kit`, `aspect_ratio`, `resolution`, `duration`, `fps`, `chapters?`, `subtitles`, `tts_provider`, `elevenlabs_voice_id` / `voice_assignments`, `image_model`, `visual_text_preview`, `social_pack`, `cta_keyword`, `moral`).
-- Save approved cast/world/script to `characters.json`, `locations.json`, `scenes.json` in the project folder.
+- Save approved cast/world/script to `characters.json`, `locations.json`, `scenes.json` (and `script-source.md` when the script is user-supplied and locked verbatim) in the project folder.
 - **Do not** generate images (paid), start Stage 2 voiceover, or build until user gate #1 is approved.
 
 ### 2.5 Optional — Text Scene-Visual Treatment *(only when the user opted in at 2.1 #7 — default No)*
@@ -157,7 +157,7 @@ On-screen subtitles are always part of the video; this is **post-publishing copy
 ### 🟢 Stage 2 — Beat Sheet, Dialogue, Voiceover / Audio & Word-Level Timing
 Once approved:
 1. **Beat sheet & dialogue JSON:** expand `scenes.json` into a timed beat sheet (short story: ~10–18 beats for 60–90 s, each 1.5–5 s; long-form: chaptered scenes). Each beat lists `{id, t, chapter?, speaker, line, location, action, expression, gesture, camera, caption?, sfx}` and which exact spoken word triggers mouth flaps/gesture/expression swaps. Keep moral/CTA end card hold ≥2.5 s. Keep every number/claim consistent with the approved script and label illustrative figures.
-2. **Voiceover & word timing — ElevenLabs default / edge-tts fallback:** group lines per speaker; for each speaker run `python3 tools/tts/vo.py --input scenes_<speaker>.json --out-dir audio/<speaker> --rate +10% --voice-id <id>` (ElevenLabs `with-timestamps` → word-level `timings_raw.json`), or with user-approved fallback `--fallback` / `--provider edge-tts` and an appropriate language voice. Merge per-speaker timing files into `audio/timings_raw.json` / `timings.json` with global scene offsets. Trim/expand lines so runtime lands in the chosen range (short: 60–90 s; long-form: target chapters).
+2. **Voiceover & word timing — ElevenLabs default / edge-tts fallback:** group lines per speaker; for each speaker run `python3 tools/tts/vo.py --input scenes_<speaker>.json --out-dir audio/<speaker> --rate +10% --voice-id <id>` (ElevenLabs `with-timestamps` → word-level `timings_raw.json`), or with user-approved fallback `--fallback` / `--provider edge-tts` and an appropriate language voice. Merge per-speaker timing files into `audio/timings_raw.json` / `timings.json` with global scene offsets. For a verbatim user script, let runtime follow the measured speech (dynamic; update `project.json` duration and cues) — never trim/rewrite supplied lines. Otherwise trim/expand original lines so runtime lands in the chosen range (short: 60–90 s; long-form: target chapters).
 3. **Music, ambience, SFX & master:** build/curate a soft bed matching the art pack's `music_ambience` (or neutral light acoustic/piano), location ambience and small synced foley (rain, kitchen sizzle, footsteps, cart bell, paper, chime); duck bed ≈6 dB under VO. Master to **−14 LUFS, LRA ≤ 6 LU, true peak ≤ −1 dBTP**; AAC 192k 48 kHz stereo. No copyrighted music.
 
 ### 🔵 Stage 3a — Asset Plan, Dry-Run & OpenRouter Image Generation *(explicit approval before spend)*
