@@ -1,0 +1,1475 @@
+{
+  "title": "6 Jobs an AI Agent Can Do in Your Restaurant",
+  "provider": "edge-tts",
+  "voice": "en-US-AndrewNeural",
+  "rate": "-12%",
+  "pitch": "+0Hz",
+  "duration": 60.0,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Six jobs an AI agent can run in your restaurant, while you stay out on the floor.",
+      "file": "audio/scene1_hook.wav",
+      "start": 0.0,
+      "audio_dur": 5.448,
+      "speech_end": 5.029,
+      "words": [
+        {
+          "text": "Six",
+          "start": 0.1,
+          "end": 0.4977
+        },
+        {
+          "text": "jobs",
+          "start": 0.5119,
+          "end": 0.8812
+        },
+        {
+          "text": "an",
+          "start": 0.8955,
+          "end": 0.9949
+        },
+        {
+          "text": "AI",
+          "start": 1.0091,
+          "end": 1.4494
+        },
+        {
+          "text": "agent",
+          "start": 1.492,
+          "end": 1.9324
+        },
+        {
+          "text": "can",
+          "start": 1.9466,
+          "end": 2.1312
+        },
+        {
+          "text": "run",
+          "start": 2.1455,
+          "end": 2.3159
+        },
+        {
+          "text": "in",
+          "start": 2.3301,
+          "end": 2.4012
+        },
+        {
+          "text": "your",
+          "start": 2.4153,
+          "end": 2.5432
+        },
+        {
+          "text": "restaurant",
+          "start": 2.5574,
+          "end": 3.1255
+        },
+        {
+          "text": "while",
+          "start": 3.5375,
+          "end": 3.708
+        },
+        {
+          "text": "you",
+          "start": 3.7222,
+          "end": 3.85
+        },
+        {
+          "text": "stay",
+          "start": 3.8642,
+          "end": 4.1767
+        },
+        {
+          "text": "out",
+          "start": 4.1909,
+          "end": 4.3614
+        },
+        {
+          "text": "on",
+          "start": 4.3756,
+          "end": 4.4608
+        },
+        {
+          "text": "the",
+          "start": 4.475,
+          "end": 4.546
+        },
+        {
+          "text": "floor",
+          "start": 4.5602,
+          "end": 5.029
+        }
+      ]
+    },
+    {
+      "id": "ch1",
+      "text": "Number one. It answers every message in seconds, even at midnight, and books the table for two.",
+      "file": "audio/scene2_ch1.wav",
+      "start": 5.608,
+      "audio_dur": 6.888,
+      "speech_end": 12.0642,
+      "words": [
+        {
+          "text": "Number",
+          "start": 5.708,
+          "end": 6.1483
+        },
+        {
+          "text": "one",
+          "start": 6.1625,
+          "end": 6.4182
+        },
+        {
+          "text": "It",
+          "start": 6.837,
+          "end": 7.05
+        },
+        {
+          "text": "answers",
+          "start": 7.0643,
+          "end": 7.5472
+        },
+        {
+          "text": "every",
+          "start": 7.6324,
+          "end": 7.8597
+        },
+        {
+          "text": "message",
+          "start": 7.8739,
+          "end": 8.3285
+        },
+        {
+          "text": "in",
+          "start": 8.3427,
+          "end": 8.4421
+        },
+        {
+          "text": "seconds",
+          "start": 8.4563,
+          "end": 9.0955
+        },
+        {
+          "text": "even",
+          "start": 9.4222,
+          "end": 9.6353
+        },
+        {
+          "text": "at",
+          "start": 9.6495,
+          "end": 9.7205
+        },
+        {
+          "text": "midnight",
+          "start": 9.7347,
+          "end": 10.2603
+        },
+        {
+          "text": "and",
+          "start": 10.6296,
+          "end": 10.7006
+        },
+        {
+          "text": "books",
+          "start": 10.7148,
+          "end": 11.0415
+        },
+        {
+          "text": "the",
+          "start": 11.0557,
+          "end": 11.1551
+        },
+        {
+          "text": "table",
+          "start": 11.1694,
+          "end": 11.5245
+        },
+        {
+          "text": "for",
+          "start": 11.5387,
+          "end": 11.6949
+        },
+        {
+          "text": "two",
+          "start": 11.7091,
+          "end": 12.0642
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "text": "Number two. It takes orders straight from chat, checks the sides, and sends the ticket to the kitchen.",
+      "file": "audio/scene3_ch2.wav",
+      "start": 12.656,
+      "audio_dur": 6.816,
+      "speech_end": 19.0412,
+      "words": [
+        {
+          "text": "Number",
+          "start": 12.756,
+          "end": 13.1395
+        },
+        {
+          "text": "two",
+          "start": 13.1537,
+          "end": 13.4946
+        },
+        {
+          "text": "It",
+          "start": 13.9134,
+          "end": 14.1265
+        },
+        {
+          "text": "takes",
+          "start": 14.1407,
+          "end": 14.4674
+        },
+        {
+          "text": "orders",
+          "start": 14.4958,
+          "end": 14.8509
+        },
+        {
+          "text": "straight",
+          "start": 14.8651,
+          "end": 15.2344
+        },
+        {
+          "text": "from",
+          "start": 15.2486,
+          "end": 15.4333
+        },
+        {
+          "text": "chat",
+          "start": 15.4475,
+          "end": 15.831
+        },
+        {
+          "text": "checks",
+          "start": 16.1861,
+          "end": 16.5128
+        },
+        {
+          "text": "the",
+          "start": 16.527,
+          "end": 16.6122
+        },
+        {
+          "text": "sides",
+          "start": 16.6265,
+          "end": 17.2372
+        },
+        {
+          "text": "and",
+          "start": 17.4787,
+          "end": 17.6065
+        },
+        {
+          "text": "sends",
+          "start": 17.6208,
+          "end": 17.9475
+        },
+        {
+          "text": "the",
+          "start": 17.9617,
+          "end": 18.0611
+        },
+        {
+          "text": "ticket",
+          "start": 18.0753,
+          "end": 18.3594
+        },
+        {
+          "text": "to",
+          "start": 18.3736,
+          "end": 18.4588
+        },
+        {
+          "text": "the",
+          "start": 18.473,
+          "end": 18.5867
+        },
+        {
+          "text": "kitchen",
+          "start": 18.6009,
+          "end": 19.0412
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "text": "Number three. It watches your reviews, replies in your voice, and flags the unhappy ones before they go public.",
+      "file": "audio/scene4_ch3.wav",
+      "start": 19.632,
+      "audio_dur": 8.088,
+      "speech_end": 27.2957,
+      "words": [
+        {
+          "text": "Number",
+          "start": 19.732,
+          "end": 20.1439
+        },
+        {
+          "text": "three",
+          "start": 20.1581,
+          "end": 20.5985
+        },
+        {
+          "text": "It",
+          "start": 21.0172,
+          "end": 21.2161
+        },
+        {
+          "text": "watches",
+          "start": 21.2303,
+          "end": 21.6138
+        },
+        {
+          "text": "your",
+          "start": 21.628,
+          "end": 21.7417
+        },
+        {
+          "text": "reviews",
+          "start": 21.7559,
+          "end": 22.4093
+        },
+        {
+          "text": "replies",
+          "start": 22.6934,
+          "end": 23.219
+        },
+        {
+          "text": "in",
+          "start": 23.2331,
+          "end": 23.3183
+        },
+        {
+          "text": "your",
+          "start": 23.3326,
+          "end": 23.4462
+        },
+        {
+          "text": "voice",
+          "start": 23.4604,
+          "end": 24.0286
+        },
+        {
+          "text": "and",
+          "start": 24.3127,
+          "end": 24.4405
+        },
+        {
+          "text": "flags",
+          "start": 24.4547,
+          "end": 24.9377
+        },
+        {
+          "text": "the",
+          "start": 24.9519,
+          "end": 25.0939
+        },
+        {
+          "text": "unhappy",
+          "start": 25.1081,
+          "end": 25.6621
+        },
+        {
+          "text": "ones",
+          "start": 25.6763,
+          "end": 25.9888
+        },
+        {
+          "text": "before",
+          "start": 26.003,
+          "end": 26.4292
+        },
+        {
+          "text": "they",
+          "start": 26.4434,
+          "end": 26.5428
+        },
+        {
+          "text": "go",
+          "start": 26.557,
+          "end": 26.7559
+        },
+        {
+          "text": "public",
+          "start": 26.7701,
+          "end": 27.2957
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "text": "Number four. It checks stock each morning and texts you a short list before the weekend rush.",
+      "file": "audio/scene5_ch4.wav",
+      "start": 27.88,
+      "audio_dur": 6.216,
+      "speech_end": 33.6686,
+      "words": [
+        {
+          "text": "Number",
+          "start": 27.98,
+          "end": 28.4203
+        },
+        {
+          "text": "four",
+          "start": 28.4345,
+          "end": 28.8749
+        },
+        {
+          "text": "It",
+          "start": 29.2936,
+          "end": 29.4925
+        },
+        {
+          "text": "checks",
+          "start": 29.5067,
+          "end": 29.7908
+        },
+        {
+          "text": "stock",
+          "start": 29.805,
+          "end": 30.1317
+        },
+        {
+          "text": "each",
+          "start": 30.1459,
+          "end": 30.3164
+        },
+        {
+          "text": "morning",
+          "start": 30.3306,
+          "end": 30.7851
+        },
+        {
+          "text": "and",
+          "start": 30.8277,
+          "end": 30.9413
+        },
+        {
+          "text": "texts",
+          "start": 30.9556,
+          "end": 31.3107
+        },
+        {
+          "text": "you",
+          "start": 31.3249,
+          "end": 31.4669
+        },
+        {
+          "text": "a",
+          "start": 31.4811,
+          "end": 31.5522
+        },
+        {
+          "text": "short",
+          "start": 31.5664,
+          "end": 31.9925
+        },
+        {
+          "text": "list",
+          "start": 32.0067,
+          "end": 32.2624
+        },
+        {
+          "text": "before",
+          "start": 32.2766,
+          "end": 32.6317
+        },
+        {
+          "text": "the",
+          "start": 32.6459,
+          "end": 32.7453
+        },
+        {
+          "text": "weekend",
+          "start": 32.7595,
+          "end": 33.2141
+        },
+        {
+          "text": "rush",
+          "start": 33.2283,
+          "end": 33.6686
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "text": "Number five. It screens every applicant, asks three quick questions, and books the best ones on your calendar.",
+      "file": "audio/scene6_ch5.wav",
+      "start": 34.256,
+      "audio_dur": 7.56,
+      "speech_end": 41.394,
+      "words": [
+        {
+          "text": "Number",
+          "start": 34.356,
+          "end": 34.7679
+        },
+        {
+          "text": "five",
+          "start": 34.7821,
+          "end": 35.3219
+        },
+        {
+          "text": "It",
+          "start": 35.7407,
+          "end": 35.9395
+        },
+        {
+          "text": "screens",
+          "start": 35.9537,
+          "end": 36.4225
+        },
+        {
+          "text": "every",
+          "start": 36.4509,
+          "end": 36.7065
+        },
+        {
+          "text": "applicant",
+          "start": 36.7208,
+          "end": 37.3174
+        },
+        {
+          "text": "asks",
+          "start": 37.7009,
+          "end": 37.9992
+        },
+        {
+          "text": "three",
+          "start": 38.0134,
+          "end": 38.2265
+        },
+        {
+          "text": "quick",
+          "start": 38.2407,
+          "end": 38.4821
+        },
+        {
+          "text": "questions",
+          "start": 38.4963,
+          "end": 39.1782
+        },
+        {
+          "text": "and",
+          "start": 39.377,
+          "end": 39.5333
+        },
+        {
+          "text": "books",
+          "start": 39.5475,
+          "end": 39.86
+        },
+        {
+          "text": "the",
+          "start": 39.8742,
+          "end": 39.9878
+        },
+        {
+          "text": "best",
+          "start": 40.002,
+          "end": 40.3287
+        },
+        {
+          "text": "ones",
+          "start": 40.3429,
+          "end": 40.5702
+        },
+        {
+          "text": "on",
+          "start": 40.5844,
+          "end": 40.6838
+        },
+        {
+          "text": "your",
+          "start": 40.698,
+          "end": 40.8259
+        },
+        {
+          "text": "calendar",
+          "start": 40.8401,
+          "end": 41.394
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "text": "Number six. It follows up with guests after their visit and invites the happy ones back.",
+      "file": "audio/scene7_ch6.wav",
+      "start": 41.976,
+      "audio_dur": 6.072,
+      "speech_end": 47.6368,
+      "words": [
+        {
+          "text": "Number",
+          "start": 42.076,
+          "end": 42.4737
+        },
+        {
+          "text": "six",
+          "start": 42.4879,
+          "end": 43.0845
+        },
+        {
+          "text": "It",
+          "start": 43.5033,
+          "end": 43.7022
+        },
+        {
+          "text": "follows",
+          "start": 43.7163,
+          "end": 44.1851
+        },
+        {
+          "text": "up",
+          "start": 44.1993,
+          "end": 44.3271
+        },
+        {
+          "text": "with",
+          "start": 44.3413,
+          "end": 44.4692
+        },
+        {
+          "text": "guests",
+          "start": 44.4834,
+          "end": 44.8811
+        },
+        {
+          "text": "after",
+          "start": 44.8953,
+          "end": 45.222
+        },
+        {
+          "text": "their",
+          "start": 45.2362,
+          "end": 45.3782
+        },
+        {
+          "text": "visit",
+          "start": 45.3925,
+          "end": 45.7902
+        },
+        {
+          "text": "and",
+          "start": 45.8186,
+          "end": 45.9607
+        },
+        {
+          "text": "invites",
+          "start": 45.9749,
+          "end": 46.4436
+        },
+        {
+          "text": "the",
+          "start": 46.4578,
+          "end": 46.543
+        },
+        {
+          "text": "happy",
+          "start": 46.5572,
+          "end": 46.8982
+        },
+        {
+          "text": "ones",
+          "start": 46.9124,
+          "end": 47.1822
+        },
+        {
+          "text": "back",
+          "start": 47.1965,
+          "end": 47.6368
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "text": "Six jobs, one agent, zero missed messages. Comment JOBS and we'll send you the starter menu.",
+      "file": "audio/scene8_finish.wav",
+      "start": 48.208,
+      "audio_dur": 7.176,
+      "speech_end": 54.9625,
+      "words": [
+        {
+          "text": "Six",
+          "start": 48.308,
+          "end": 48.7341
+        },
+        {
+          "text": "jobs",
+          "start": 48.7483,
+          "end": 49.2171
+        },
+        {
+          "text": "one",
+          "start": 49.5154,
+          "end": 49.7
+        },
+        {
+          "text": "agent",
+          "start": 49.7143,
+          "end": 50.1404
+        },
+        {
+          "text": "zero",
+          "start": 50.5949,
+          "end": 50.9642
+        },
+        {
+          "text": "missed",
+          "start": 50.9785,
+          "end": 51.2341
+        },
+        {
+          "text": "messages",
+          "start": 51.2483,
+          "end": 51.9302
+        },
+        {
+          "text": "Comment",
+          "start": 52.3489,
+          "end": 52.8319
+        },
+        {
+          "text": "JOBS",
+          "start": 52.8461,
+          "end": 53.3575
+        },
+        {
+          "text": "and",
+          "start": 53.3716,
+          "end": 53.471
+        },
+        {
+          "text": "we'll",
+          "start": 53.4853,
+          "end": 53.6131
+        },
+        {
+          "text": "send",
+          "start": 53.6273,
+          "end": 53.8972
+        },
+        {
+          "text": "you",
+          "start": 53.9114,
+          "end": 53.9825
+        },
+        {
+          "text": "the",
+          "start": 53.9966,
+          "end": 54.0818
+        },
+        {
+          "text": "starter",
+          "start": 54.0961,
+          "end": 54.508
+        },
+        {
+          "text": "menu",
+          "start": 54.5222,
+          "end": 54.9625
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Six",
+      "start": 0.1,
+      "end": 0.4977
+    },
+    {
+      "text": "jobs",
+      "start": 0.5119,
+      "end": 0.8812
+    },
+    {
+      "text": "an",
+      "start": 0.8955,
+      "end": 0.9949
+    },
+    {
+      "text": "AI",
+      "start": 1.0091,
+      "end": 1.4494
+    },
+    {
+      "text": "agent",
+      "start": 1.492,
+      "end": 1.9324
+    },
+    {
+      "text": "can",
+      "start": 1.9466,
+      "end": 2.1312
+    },
+    {
+      "text": "run",
+      "start": 2.1455,
+      "end": 2.3159
+    },
+    {
+      "text": "in",
+      "start": 2.3301,
+      "end": 2.4012
+    },
+    {
+      "text": "your",
+      "start": 2.4153,
+      "end": 2.5432
+    },
+    {
+      "text": "restaurant",
+      "start": 2.5574,
+      "end": 3.1255
+    },
+    {
+      "text": "while",
+      "start": 3.5375,
+      "end": 3.708
+    },
+    {
+      "text": "you",
+      "start": 3.7222,
+      "end": 3.85
+    },
+    {
+      "text": "stay",
+      "start": 3.8642,
+      "end": 4.1767
+    },
+    {
+      "text": "out",
+      "start": 4.1909,
+      "end": 4.3614
+    },
+    {
+      "text": "on",
+      "start": 4.3756,
+      "end": 4.4608
+    },
+    {
+      "text": "the",
+      "start": 4.475,
+      "end": 4.546
+    },
+    {
+      "text": "floor",
+      "start": 4.5602,
+      "end": 5.029
+    },
+    {
+      "text": "Number",
+      "start": 5.708,
+      "end": 6.1483
+    },
+    {
+      "text": "one",
+      "start": 6.1625,
+      "end": 6.4182
+    },
+    {
+      "text": "It",
+      "start": 6.837,
+      "end": 7.05
+    },
+    {
+      "text": "answers",
+      "start": 7.0643,
+      "end": 7.5472
+    },
+    {
+      "text": "every",
+      "start": 7.6324,
+      "end": 7.8597
+    },
+    {
+      "text": "message",
+      "start": 7.8739,
+      "end": 8.3285
+    },
+    {
+      "text": "in",
+      "start": 8.3427,
+      "end": 8.4421
+    },
+    {
+      "text": "seconds",
+      "start": 8.4563,
+      "end": 9.0955
+    },
+    {
+      "text": "even",
+      "start": 9.4222,
+      "end": 9.6353
+    },
+    {
+      "text": "at",
+      "start": 9.6495,
+      "end": 9.7205
+    },
+    {
+      "text": "midnight",
+      "start": 9.7347,
+      "end": 10.2603
+    },
+    {
+      "text": "and",
+      "start": 10.6296,
+      "end": 10.7006
+    },
+    {
+      "text": "books",
+      "start": 10.7148,
+      "end": 11.0415
+    },
+    {
+      "text": "the",
+      "start": 11.0557,
+      "end": 11.1551
+    },
+    {
+      "text": "table",
+      "start": 11.1694,
+      "end": 11.5245
+    },
+    {
+      "text": "for",
+      "start": 11.5387,
+      "end": 11.6949
+    },
+    {
+      "text": "two",
+      "start": 11.7091,
+      "end": 12.0642
+    },
+    {
+      "text": "Number",
+      "start": 12.756,
+      "end": 13.1395
+    },
+    {
+      "text": "two",
+      "start": 13.1537,
+      "end": 13.4946
+    },
+    {
+      "text": "It",
+      "start": 13.9134,
+      "end": 14.1265
+    },
+    {
+      "text": "takes",
+      "start": 14.1407,
+      "end": 14.4674
+    },
+    {
+      "text": "orders",
+      "start": 14.4958,
+      "end": 14.8509
+    },
+    {
+      "text": "straight",
+      "start": 14.8651,
+      "end": 15.2344
+    },
+    {
+      "text": "from",
+      "start": 15.2486,
+      "end": 15.4333
+    },
+    {
+      "text": "chat",
+      "start": 15.4475,
+      "end": 15.831
+    },
+    {
+      "text": "checks",
+      "start": 16.1861,
+      "end": 16.5128
+    },
+    {
+      "text": "the",
+      "start": 16.527,
+      "end": 16.6122
+    },
+    {
+      "text": "sides",
+      "start": 16.6265,
+      "end": 17.2372
+    },
+    {
+      "text": "and",
+      "start": 17.4787,
+      "end": 17.6065
+    },
+    {
+      "text": "sends",
+      "start": 17.6208,
+      "end": 17.9475
+    },
+    {
+      "text": "the",
+      "start": 17.9617,
+      "end": 18.0611
+    },
+    {
+      "text": "ticket",
+      "start": 18.0753,
+      "end": 18.3594
+    },
+    {
+      "text": "to",
+      "start": 18.3736,
+      "end": 18.4588
+    },
+    {
+      "text": "the",
+      "start": 18.473,
+      "end": 18.5867
+    },
+    {
+      "text": "kitchen",
+      "start": 18.6009,
+      "end": 19.0412
+    },
+    {
+      "text": "Number",
+      "start": 19.732,
+      "end": 20.1439
+    },
+    {
+      "text": "three",
+      "start": 20.1581,
+      "end": 20.5985
+    },
+    {
+      "text": "It",
+      "start": 21.0172,
+      "end": 21.2161
+    },
+    {
+      "text": "watches",
+      "start": 21.2303,
+      "end": 21.6138
+    },
+    {
+      "text": "your",
+      "start": 21.628,
+      "end": 21.7417
+    },
+    {
+      "text": "reviews",
+      "start": 21.7559,
+      "end": 22.4093
+    },
+    {
+      "text": "replies",
+      "start": 22.6934,
+      "end": 23.219
+    },
+    {
+      "text": "in",
+      "start": 23.2331,
+      "end": 23.3183
+    },
+    {
+      "text": "your",
+      "start": 23.3326,
+      "end": 23.4462
+    },
+    {
+      "text": "voice",
+      "start": 23.4604,
+      "end": 24.0286
+    },
+    {
+      "text": "and",
+      "start": 24.3127,
+      "end": 24.4405
+    },
+    {
+      "text": "flags",
+      "start": 24.4547,
+      "end": 24.9377
+    },
+    {
+      "text": "the",
+      "start": 24.9519,
+      "end": 25.0939
+    },
+    {
+      "text": "unhappy",
+      "start": 25.1081,
+      "end": 25.6621
+    },
+    {
+      "text": "ones",
+      "start": 25.6763,
+      "end": 25.9888
+    },
+    {
+      "text": "before",
+      "start": 26.003,
+      "end": 26.4292
+    },
+    {
+      "text": "they",
+      "start": 26.4434,
+      "end": 26.5428
+    },
+    {
+      "text": "go",
+      "start": 26.557,
+      "end": 26.7559
+    },
+    {
+      "text": "public",
+      "start": 26.7701,
+      "end": 27.2957
+    },
+    {
+      "text": "Number",
+      "start": 27.98,
+      "end": 28.4203
+    },
+    {
+      "text": "four",
+      "start": 28.4345,
+      "end": 28.8749
+    },
+    {
+      "text": "It",
+      "start": 29.2936,
+      "end": 29.4925
+    },
+    {
+      "text": "checks",
+      "start": 29.5067,
+      "end": 29.7908
+    },
+    {
+      "text": "stock",
+      "start": 29.805,
+      "end": 30.1317
+    },
+    {
+      "text": "each",
+      "start": 30.1459,
+      "end": 30.3164
+    },
+    {
+      "text": "morning",
+      "start": 30.3306,
+      "end": 30.7851
+    },
+    {
+      "text": "and",
+      "start": 30.8277,
+      "end": 30.9413
+    },
+    {
+      "text": "texts",
+      "start": 30.9556,
+      "end": 31.3107
+    },
+    {
+      "text": "you",
+      "start": 31.3249,
+      "end": 31.4669
+    },
+    {
+      "text": "a",
+      "start": 31.4811,
+      "end": 31.5522
+    },
+    {
+      "text": "short",
+      "start": 31.5664,
+      "end": 31.9925
+    },
+    {
+      "text": "list",
+      "start": 32.0067,
+      "end": 32.2624
+    },
+    {
+      "text": "before",
+      "start": 32.2766,
+      "end": 32.6317
+    },
+    {
+      "text": "the",
+      "start": 32.6459,
+      "end": 32.7453
+    },
+    {
+      "text": "weekend",
+      "start": 32.7595,
+      "end": 33.2141
+    },
+    {
+      "text": "rush",
+      "start": 33.2283,
+      "end": 33.6686
+    },
+    {
+      "text": "Number",
+      "start": 34.356,
+      "end": 34.7679
+    },
+    {
+      "text": "five",
+      "start": 34.7821,
+      "end": 35.3219
+    },
+    {
+      "text": "It",
+      "start": 35.7407,
+      "end": 35.9395
+    },
+    {
+      "text": "screens",
+      "start": 35.9537,
+      "end": 36.4225
+    },
+    {
+      "text": "every",
+      "start": 36.4509,
+      "end": 36.7065
+    },
+    {
+      "text": "applicant",
+      "start": 36.7208,
+      "end": 37.3174
+    },
+    {
+      "text": "asks",
+      "start": 37.7009,
+      "end": 37.9992
+    },
+    {
+      "text": "three",
+      "start": 38.0134,
+      "end": 38.2265
+    },
+    {
+      "text": "quick",
+      "start": 38.2407,
+      "end": 38.4821
+    },
+    {
+      "text": "questions",
+      "start": 38.4963,
+      "end": 39.1782
+    },
+    {
+      "text": "and",
+      "start": 39.377,
+      "end": 39.5333
+    },
+    {
+      "text": "books",
+      "start": 39.5475,
+      "end": 39.86
+    },
+    {
+      "text": "the",
+      "start": 39.8742,
+      "end": 39.9878
+    },
+    {
+      "text": "best",
+      "start": 40.002,
+      "end": 40.3287
+    },
+    {
+      "text": "ones",
+      "start": 40.3429,
+      "end": 40.5702
+    },
+    {
+      "text": "on",
+      "start": 40.5844,
+      "end": 40.6838
+    },
+    {
+      "text": "your",
+      "start": 40.698,
+      "end": 40.8259
+    },
+    {
+      "text": "calendar",
+      "start": 40.8401,
+      "end": 41.394
+    },
+    {
+      "text": "Number",
+      "start": 42.076,
+      "end": 42.4737
+    },
+    {
+      "text": "six",
+      "start": 42.4879,
+      "end": 43.0845
+    },
+    {
+      "text": "It",
+      "start": 43.5033,
+      "end": 43.7022
+    },
+    {
+      "text": "follows",
+      "start": 43.7163,
+      "end": 44.1851
+    },
+    {
+      "text": "up",
+      "start": 44.1993,
+      "end": 44.3271
+    },
+    {
+      "text": "with",
+      "start": 44.3413,
+      "end": 44.4692
+    },
+    {
+      "text": "guests",
+      "start": 44.4834,
+      "end": 44.8811
+    },
+    {
+      "text": "after",
+      "start": 44.8953,
+      "end": 45.222
+    },
+    {
+      "text": "their",
+      "start": 45.2362,
+      "end": 45.3782
+    },
+    {
+      "text": "visit",
+      "start": 45.3925,
+      "end": 45.7902
+    },
+    {
+      "text": "and",
+      "start": 45.8186,
+      "end": 45.9607
+    },
+    {
+      "text": "invites",
+      "start": 45.9749,
+      "end": 46.4436
+    },
+    {
+      "text": "the",
+      "start": 46.4578,
+      "end": 46.543
+    },
+    {
+      "text": "happy",
+      "start": 46.5572,
+      "end": 46.8982
+    },
+    {
+      "text": "ones",
+      "start": 46.9124,
+      "end": 47.1822
+    },
+    {
+      "text": "back",
+      "start": 47.1965,
+      "end": 47.6368
+    },
+    {
+      "text": "Six",
+      "start": 48.308,
+      "end": 48.7341
+    },
+    {
+      "text": "jobs",
+      "start": 48.7483,
+      "end": 49.2171
+    },
+    {
+      "text": "one",
+      "start": 49.5154,
+      "end": 49.7
+    },
+    {
+      "text": "agent",
+      "start": 49.7143,
+      "end": 50.1404
+    },
+    {
+      "text": "zero",
+      "start": 50.5949,
+      "end": 50.9642
+    },
+    {
+      "text": "missed",
+      "start": 50.9785,
+      "end": 51.2341
+    },
+    {
+      "text": "messages",
+      "start": 51.2483,
+      "end": 51.9302
+    },
+    {
+      "text": "Comment",
+      "start": 52.3489,
+      "end": 52.8319
+    },
+    {
+      "text": "JOBS",
+      "start": 52.8461,
+      "end": 53.3575
+    },
+    {
+      "text": "and",
+      "start": 53.3716,
+      "end": 53.471
+    },
+    {
+      "text": "we'll",
+      "start": 53.4853,
+      "end": 53.6131
+    },
+    {
+      "text": "send",
+      "start": 53.6273,
+      "end": 53.8972
+    },
+    {
+      "text": "you",
+      "start": 53.9114,
+      "end": 53.9825
+    },
+    {
+      "text": "the",
+      "start": 53.9966,
+      "end": 54.0818
+    },
+    {
+      "text": "starter",
+      "start": 54.0961,
+      "end": 54.508
+    },
+    {
+      "text": "menu",
+      "start": 54.5222,
+      "end": 54.9625
+    }
+  ],
+  "total_audio": 55.544,
+  "speech_end": 54.9625
+}

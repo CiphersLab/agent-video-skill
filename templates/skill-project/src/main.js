@@ -7,6 +7,7 @@ import { kitRegistry, registryList, applyPaletteOverrides, suggestKitSlug, deepC
 import { loadTimings, createTimeline } from "./timeline.js";
 import { drawScene } from "./visuals.js";
 import { beginAudit, endAudit } from "./draw.js";
+import { loadImages } from "./images.js";
 import { mountPreview } from "./preview.js";
 
 const params = new URLSearchParams(location.search);
@@ -50,7 +51,7 @@ const ctx = canvas.getContext("2d", { alpha: false });
 ctx.imageSmoothingEnabled = true;
 document.documentElement.style.setProperty("--ar", String(W / H));
 
-const stageState = { W, H, project, timeline, kit: null, scenes: timeline.scenes };
+const stageState = { W, H, project, timeline, kit: null, scenes: timeline.scenes, images: {}, imageManifest: [] };
 
 function refreshKit() {
   const entry = registry.get(currentSlug) || registryList(registry)[0];
@@ -390,6 +391,13 @@ async function loadFonts() {
 
 async function boot() {
   await loadFonts();
+  const imageState = await loadImages();
+  stageState.images = imageState.images;
+  stageState.imageManifest = imageState.manifest;
+  window.__IMAGE_STATE__ = imageState.summary;
+  if (imageState.summary.errors.length) {
+    console.warn("[skill-project] image load errors:", imageState.summary.errors);
+  }
   if (renderMode) {
     document.body.classList.add("render-mode");
     const panel = document.getElementById("panel");

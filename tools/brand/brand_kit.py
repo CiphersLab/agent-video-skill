@@ -91,8 +91,8 @@ def validate_kit(kit: dict) -> list[str]:
         if not _hex_ok(pal.get(key)):
             errs.append(f"palette.{key} must be #RRGGBB")
     cap = pal.get("caption") or {}
-    if cap.get("style") not in ("pill", "outline", "highlight", None):
-        errs.append("palette.caption.style must be pill | outline | highlight")
+    if cap.get("style") not in ("pill", "outline", "highlight", "chip", "inline", None):
+        errs.append("palette.caption.style must be pill | outline | highlight | chip | inline")
     for key in ("bg", "text", "highlight_bg", "highlight_text", "outline"):
         v = cap.get(key)
         if v is not None and not _hex_ok(v):

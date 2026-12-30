@@ -84,6 +84,50 @@
     ]
   },
   {
+    "skill": "chapter_listicle_explainer",
+    "title": "6 Jobs an AI Agent Can Do in Your Restaurant",
+    "format": "9:16 \u00b7 60s",
+    "description": "NEW lime-studio listicle: giant numbered badges, 2-line headlines, white card scenes with flat mascots, chip-boxed captions, 6-dot progress bar, Comment JOBS CTA.",
+    "duration": 60.0,
+    "voice": "en-US-AndrewNeural",
+    "video": "chapter_listicle_explainer-60s.mp4",
+    "poster": "posters/chapter_listicle_explainer.jpg",
+    "script": [
+      {
+        "id": "hook",
+        "text": "Six jobs an AI agent can run in your restaurant, while you stay out on the floor."
+      },
+      {
+        "id": "ch1",
+        "text": "Number one. It answers every message in seconds, even at midnight, and books the table for two."
+      },
+      {
+        "id": "ch2",
+        "text": "Number two. It takes orders straight from chat, checks the sides, and sends the ticket to the kitchen."
+      },
+      {
+        "id": "ch3",
+        "text": "Number three. It watches your reviews, replies in your voice, and flags the unhappy ones before they go public."
+      },
+      {
+        "id": "ch4",
+        "text": "Number four. It checks stock each morning and texts you a short list before the weekend rush."
+      },
+      {
+        "id": "ch5",
+        "text": "Number five. It screens every applicant, asks three quick questions, and books the best ones on your calendar."
+      },
+      {
+        "id": "ch6",
+        "text": "Number six. It follows up with guests after their visit and invites the happy ones back."
+      },
+      {
+        "id": "finish",
+        "text": "Six jobs, one agent, zero missed messages. Comment JOBS and we'll send you the starter menu."
+      }
+    ]
+  },
+  {
     "skill": "chat_flow_explainer",
     "title": "How Dental Clinics Book Patients on WhatsApp with an AI Agent \ud83e\uddb7\ud83e\udd16",
     "format": "9:16 \u00b7 60s",
@@ -112,6 +156,46 @@
       {
         "id": "finish",
         "text": "That same chat can turn every missed message into a booked appointment. Comment READY and we'll set it up for your clinic."
+      }
+    ]
+  },
+  {
+    "skill": "desktop_workflow_explainer",
+    "title": "Never Sell an Automation Until You Add These 5 Free Skills",
+    "format": "9:16 \u00b7 60s",
+    "description": "NEW dark navy SaaS walkthrough: tilted red NEVER stamp, 5-chip stepper, laptop window with maps, audits, role-play score, price calculator & proposal, inline boxed captions.",
+    "duration": 60.0,
+    "voice": "en-US-AndrewNeural",
+    "video": "desktop_workflow_explainer-60s.mp4",
+    "poster": "posters/desktop_workflow_explainer.jpg",
+    "script": [
+      {
+        "id": "hook",
+        "text": "Never sell an automation until you add these five free skills first. Skip one and the deal stalls."
+      },
+      {
+        "id": "step1",
+        "text": "One. Map the process. Every step, every tool, every handoff goes on one page the client can actually read at a glance."
+      },
+      {
+        "id": "step2",
+        "text": "Two. Audit their website. Show them the slow pages, the broken links, and the contact form nobody ever answers."
+      },
+      {
+        "id": "step3",
+        "text": "Three. Role-play the sales call. Let it pitch, handle a tough objection, and score itself out of ten."
+      },
+      {
+        "id": "step4",
+        "text": "Four. Build a price calculator. Show the cost today, the cost of waiting, and the week the whole thing pays back."
+      },
+      {
+        "id": "step5",
+        "text": "Five. Write the proposal. Scope, timeline, and price in one clean document they can approve the same day."
+      },
+      {
+        "id": "finish",
+        "text": "Five free skills, one simple stack. Comment STACK and I'll send you the exact checklist."
       }
     ]
   },
@@ -168,6 +252,42 @@
       {
         "id": "finish",
         "text": "The theft exposed a new truth for every bank on Earth: in a connected world, the weakest door isn't the vault. It's the person on the other side of a perfectly ordinary message. Because in the digital age, trust itself is the attack surface."
+      }
+    ]
+  },
+  {
+    "skill": "flat_stage_story",
+    "title": "Sell This Move-Out System to a Moving Company for $2,500",
+    "format": "9:16 \u00b7 60s",
+    "description": "NEW flat-vector sky-and-road story: drifting clouds, looping moving truck, pop-up comic cards (house, calendar, movers, 4-node map, quote), inline boxed captions, Comment MOVING CTA.",
+    "duration": 60.0,
+    "voice": "en-US-AndrewNeural",
+    "video": "flat_stage_story-60s.mp4",
+    "poster": "posters/flat_stage_story.jpg",
+    "script": [
+      {
+        "id": "hook",
+        "text": "Here is exactly how to sell a move-out system to a moving company for twenty-five hundred dollars flat."
+      },
+      {
+        "id": "step1",
+        "text": "Step one. Meet the owner and find the real leak first. Every move-out starts with a date, but the crew only hears about it when the truck is already booked solid."
+      },
+      {
+        "id": "step2",
+        "text": "Step two. Show three movers who go quiet. You text the new address, the stairs, and the piano, then wait for a reply that never comes back."
+      },
+      {
+        "id": "step3",
+        "text": "Step three. Map the automation in just four simple nodes. New booking, qualify the job, send the quote, and follow up until the customer finally approves."
+      },
+      {
+        "id": "step4",
+        "text": "Step four. Show the quote going out in two minutes, and the crew getting a checklist before the truck even leaves the lot."
+      },
+      {
+        "id": "finish",
+        "text": "One owner, one workflow, one clean quote in one place. Comment MOVING and I'll send you the exact pitch."
       }
     ]
   },

@@ -375,3 +375,166 @@ export function easeFade(t, t0, dur = 0.4) {
   const p = prog(t, t0, dur);
   return { p, alpha: easeOut(p), y: (1 - easeOut(p)) * 18 };
 }
+
+// ------------------------------------------------------------------ real images
+// Helpers for real photos (state.images[id] === HTMLImageElement, preloaded in
+// src/images.js). Every helper degrades to a clearly visible placeholder when the
+// asset is missing so a build never breaks on a forgotten file.
+
+export function imageDims(img) {
+  if (!img) return null;
+  const w = img.naturalWidth || img.width || 0;
+  const h = img.naturalHeight || img.height || 0;
+  return w > 0 && h > 0 ? { w, h } : null;
+}
+
+export function imageReady(img) {
+  return !!imageDims(img) && (img.complete === undefined || img.complete !== false);
+}
+
+function imagePlaceholder(ctx, x, y, w, h, radius, label = "image") {
+  ctx.save();
+  rr(ctx, x, y, w, h, radius);
+  ctx.clip();
+  ctx.fillStyle = "#dbe7ea";
+  ctx.fillRect(x, y, w, h);
+  ctx.strokeStyle = "#ffffff";
+  ctx.globalAlpha *= 0.5;
+  ctx.lineWidth = Math.max(2, Math.min(w, h) * 0.02);
+  const step = Math.max(18, Math.min(w, h) * 0.12);
+  for (let i = -h; i < w + h; i += step) {
+    ctx.beginPath();
+    ctx.moveTo(x + i, y + h);
+    ctx.lineTo(x + i + h, y);
+    ctx.stroke();
+  }
+  ctx.restore();
+  ctx.save();
+  text(ctx, label, x + w / 2, y + h / 2 + Math.min(w, h) * 0.02, {
+    font: `700 ${Math.max(12, Math.round(Math.min(w, h) * 0.09))}px Inter, sans-serif`,
+    color: "#536a72",
+    align: "center",
+    baseline: "middle",
+    maxW: w * 0.86,
+  });
+  ctx.restore();
+}
+
+/** Draw `img` covering the box (no stretching, cropped around focusX/focusY 0..1). */
+export function drawImageCover(ctx, img, x, y, w, h, opts = {}) {
+  const { radius = 0, focusX = 0.5, focusY = 0.5, stroke = null, lw = 0, placeholder = "image" } = opts;
+  const d = imageReady(img) ? imageDims(img) : null;
+  ctx.save();
+  if (radius > 0) {
+    rr(ctx, x, y, w, h, radius);
+    ctx.clip();
+  } else {
+    ctx.beginPath();
+    ctx.rect(x, y, w, h);
+    ctx.clip();
+  }
+  if (!d) {
+    imagePlaceholder(ctx, x, y, w, h, radius, placeholder);
+  } else {
+    const srcAr = d.w / d.h;
+    const dstAr = w / h;
+    let sw, sh, sx, sy;
+    if (srcAr > dstAr) {
+      sh = d.h;
+      sw = d.h * dstAr;
+      sx = (d.w - sw) * clamp(focusX);
+      sy = 0;
+    } else {
+      sw = d.w;
+      sh = d.w / dstAr;
+      sx = 0;
+      sy = (d.h - sh) * clamp(focusY);
+    }
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = "high";
+    ctx.drawImage(img, sx, sy, sw, sh, x, y, w, h);
+  }
+  ctx.restore();
+  if (stroke && lw > 0) {
+    rr(ctx, x, y, w, h, radius);
+    ctx.strokeStyle = stroke;
+    ctx.lineWidth = lw;
+    ctx.stroke();
+  }
+}
+
+/** Draw `img` fully inside the box (letterboxed), preserving aspect ratio. */
+export function drawImageContain(ctx, img, x, y, w, h, opts = {}) {
+  const { radius = 0, placeholder = "image" } = opts;
+  const d = imageReady(img) ? imageDims(img) : null;
+  ctx.save();
+  if (radius > 0) {
+    rr(ctx, x, y, w, h, radius);
+    ctx.clip();
+  }
+  if (!d) {
+    imagePlaceholder(ctx, x, y, w, h, radius, placeholder);
+  } else {
+    const scale = Math.min(w / d.w, h / d.h);
+    const dw = d.w * scale;
+    const dh = d.h * scale;
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = "high";
+    ctx.drawImage(img, x + (w - dw) / 2, y + (h - dh) / 2, dw, dh);
+  }
+  ctx.restore();
+}
+
+/** Die-cut photo sticker centered at (cx, cy): white card border + soft shadow + rotation.
+ *  Accepts an optional pre-cut PNG (transparent) when `dieCut` is true. */
+export function drawPhotoSticker(ctx, img, cx, cy, w, h, opts = {}) {
+  const {
+    rot = 0, border = 12, radius = 24, shadow = true, dieCut = false,
+    placeholder = "photo", inset = 0,
+  } = opts;
+  ctx.save();
+  ctx.translate(cx, cy);
+  ctx.rotate(rot);
+  if (!dieCut) {
+    const cw = w + border * 2;
+    const ch = h + border * 2;
+    ctx.save();
+    if (shadow) {
+      ctx.shadowColor = "rgba(10, 24, 18, 0.28)";
+      ctx.shadowBlur = 22;
+      ctx.shadowOffsetY = 9;
+    }
+    fillRR(ctx, -cw / 2, -ch / 2, cw, ch, radius, "#ffffff");
+    ctx.restore();
+    drawImageCover(ctx, img, -w / 2, -h / 2, w, h, { radius: Math.max(0, radius - border * 0.5), placeholder, focusX: inset || 0.5, focusY: 0.5 });
+  } else {
+    // pre-cut transparent PNG: just add shadow and draw proportional to w
+    const d = imageReady(img) ? imageDims(img) : { w: 1, h: 1 };
+    const scale = w / d.w;
+    const dw = d.w * scale;
+    const dh = d.h * scale;
+    ctx.save();
+    if (shadow) {
+      ctx.shadowColor = "rgba(10, 24, 18, 0.30)";
+      ctx.shadowBlur = 20;
+      ctx.shadowOffsetY = 8;
+    }
+    if (imageReady(img)) ctx.drawImage(img, -dw / 2, -dh / 2, dw, dh);
+    else fillRR(ctx, -dw / 2, -dh / 2, dw, dh, radius, "#ffffff");
+    ctx.restore();
+  }
+  ctx.restore();
+}
+
+/** Darken a photo region with a colour scrim (for "closed"/"problem" cards). */
+export function drawScrim(ctx, x, y, w, h, color = "#0a1424", alpha = 0.55, radius = 0) {
+  ctx.save();
+  if (radius > 0) {
+    rr(ctx, x, y, w, h, radius);
+    ctx.clip();
+  }
+  ctx.globalAlpha *= clamp(alpha);
+  ctx.fillStyle = color;
+  ctx.fillRect(x, y, w, h);
+  ctx.restore();
+}

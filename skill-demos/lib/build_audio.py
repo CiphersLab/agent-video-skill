@@ -8,6 +8,9 @@ MIX = {
  "fern_3d_documentary":"noir","minutephysics_explainer":"whimsical","paint_explainer":"comic",
  "rick_clips_3d_explainer":"whimsical","roblox_style_3d":"blocky","zelva_parallax_story":"story",
  "chat_flow_explainer":"chat",
+ "chapter_listicle_explainer":"editorial",
+ "desktop_workflow_explainer":"diagram",
+ "flat_stage_story":"editorial",
 }
 def run(skill):
     d = ROOT / "demos" / skill

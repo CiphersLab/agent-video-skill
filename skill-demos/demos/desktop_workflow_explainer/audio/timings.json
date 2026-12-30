@@ -1,0 +1,1395 @@
+{
+  "title": "Never Sell an Automation Until You Add These 5 Free Skills",
+  "provider": "edge-tts",
+  "voice": "en-US-AndrewNeural",
+  "rate": "-12%",
+  "pitch": "+0Hz",
+  "duration": 60.0,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Never sell an automation until you add these five free skills first. Skip one and the deal stalls.",
+      "file": "audio/scene1_hook.wav",
+      "start": 0.0,
+      "audio_dur": 6.864,
+      "speech_end": 6.4278,
+      "words": [
+        {
+          "text": "Never",
+          "start": 0.1,
+          "end": 0.4835
+        },
+        {
+          "text": "sell",
+          "start": 0.4977,
+          "end": 0.7392
+        },
+        {
+          "text": "an",
+          "start": 0.7534,
+          "end": 0.8386
+        },
+        {
+          "text": "automation",
+          "start": 0.8528,
+          "end": 1.4778
+        },
+        {
+          "text": "until",
+          "start": 1.492,
+          "end": 1.8187
+        },
+        {
+          "text": "you",
+          "start": 1.833,
+          "end": 1.9892
+        },
+        {
+          "text": "add",
+          "start": 2.0034,
+          "end": 2.2023
+        },
+        {
+          "text": "these",
+          "start": 2.2165,
+          "end": 2.4153
+        },
+        {
+          "text": "five",
+          "start": 2.4295,
+          "end": 2.7989
+        },
+        {
+          "text": "free",
+          "start": 2.8131,
+          "end": 3.0262
+        },
+        {
+          "text": "skills",
+          "start": 3.0403,
+          "end": 3.4807
+        },
+        {
+          "text": "first",
+          "start": 3.4949,
+          "end": 4.1057
+        },
+        {
+          "text": "Skip",
+          "start": 4.5244,
+          "end": 4.979
+        },
+        {
+          "text": "one",
+          "start": 4.9932,
+          "end": 5.2772
+        },
+        {
+          "text": "and",
+          "start": 5.3625,
+          "end": 5.4477
+        },
+        {
+          "text": "the",
+          "start": 5.4619,
+          "end": 5.5613
+        },
+        {
+          "text": "deal",
+          "start": 5.5756,
+          "end": 5.8312
+        },
+        {
+          "text": "stalls",
+          "start": 5.8455,
+          "end": 6.4278
+        }
+      ]
+    },
+    {
+      "id": "step1",
+      "text": "One. Map the process. Every step, every tool, every handoff goes on one page the client can actually read at a glance.",
+      "file": "audio/scene2_step1.wav",
+      "start": 7.024,
+      "audio_dur": 9.096,
+      "speech_end": 15.6962,
+      "words": [
+        {
+          "text": "One",
+          "start": 7.124,
+          "end": 7.5501
+        },
+        {
+          "text": "Map",
+          "start": 7.9689,
+          "end": 8.3098
+        },
+        {
+          "text": "the",
+          "start": 8.324,
+          "end": 8.4092
+        },
+        {
+          "text": "process",
+          "start": 8.4234,
+          "end": 9.1905
+        },
+        {
+          "text": "Every",
+          "start": 9.6024,
+          "end": 9.9433
+        },
+        {
+          "text": "step",
+          "start": 9.9575,
+          "end": 10.3411
+        },
+        {
+          "text": "every",
+          "start": 10.682,
+          "end": 10.8808
+        },
+        {
+          "text": "tool",
+          "start": 10.895,
+          "end": 11.3212
+        },
+        {
+          "text": "every",
+          "start": 11.5626,
+          "end": 11.7473
+        },
+        {
+          "text": "handoff",
+          "start": 11.7615,
+          "end": 12.3013
+        },
+        {
+          "text": "goes",
+          "start": 12.3155,
+          "end": 12.6137
+        },
+        {
+          "text": "on",
+          "start": 12.628,
+          "end": 12.7984
+        },
+        {
+          "text": "one",
+          "start": 12.8126,
+          "end": 13.0399
+        },
+        {
+          "text": "page",
+          "start": 13.0541,
+          "end": 13.3808
+        },
+        {
+          "text": "the",
+          "start": 13.395,
+          "end": 13.4945
+        },
+        {
+          "text": "client",
+          "start": 13.5087,
+          "end": 13.9206
+        },
+        {
+          "text": "can",
+          "start": 13.9348,
+          "end": 14.0768
+        },
+        {
+          "text": "actually",
+          "start": 14.091,
+          "end": 14.6308
+        },
+        {
+          "text": "read",
+          "start": 14.645,
+          "end": 14.9007
+        },
+        {
+          "text": "at",
+          "start": 14.9149,
+          "end": 14.986
+        },
+        {
+          "text": "a",
+          "start": 15.0001,
+          "end": 15.0428
+        },
+        {
+          "text": "glance",
+          "start": 15.057,
+          "end": 15.6962
+        }
+      ]
+    },
+    {
+      "id": "step2",
+      "text": "Two. Audit their website. Show them the slow pages, the broken links, and the contact form nobody ever answers.",
+      "file": "audio/scene3_step2.wav",
+      "start": 16.28,
+      "audio_dur": 8.448,
+      "speech_end": 24.313,
+      "words": [
+        {
+          "text": "Two",
+          "start": 16.38,
+          "end": 16.8203
+        },
+        {
+          "text": "Audit",
+          "start": 17.2391,
+          "end": 17.5942
+        },
+        {
+          "text": "their",
+          "start": 17.6084,
+          "end": 17.7789
+        },
+        {
+          "text": "website",
+          "start": 17.7931,
+          "end": 18.4323
+        },
+        {
+          "text": "Show",
+          "start": 18.8442,
+          "end": 19.1709
+        },
+        {
+          "text": "them",
+          "start": 19.1851,
+          "end": 19.3272
+        },
+        {
+          "text": "the",
+          "start": 19.3414,
+          "end": 19.4124
+        },
+        {
+          "text": "slow",
+          "start": 19.4266,
+          "end": 19.7391
+        },
+        {
+          "text": "pages",
+          "start": 19.7533,
+          "end": 20.4067
+        },
+        {
+          "text": "the",
+          "start": 20.563,
+          "end": 20.6624
+        },
+        {
+          "text": "broken",
+          "start": 20.6766,
+          "end": 21.0743
+        },
+        {
+          "text": "links",
+          "start": 21.0885,
+          "end": 21.4579
+        },
+        {
+          "text": "and",
+          "start": 21.7419,
+          "end": 21.8697
+        },
+        {
+          "text": "the",
+          "start": 21.884,
+          "end": 21.9692
+        },
+        {
+          "text": "contact",
+          "start": 21.9834,
+          "end": 22.5658
+        },
+        {
+          "text": "form",
+          "start": 22.58,
+          "end": 22.9067
+        },
+        {
+          "text": "nobody",
+          "start": 22.9209,
+          "end": 23.4891
+        },
+        {
+          "text": "ever",
+          "start": 23.5033,
+          "end": 23.7164
+        },
+        {
+          "text": "answers",
+          "start": 23.7306,
+          "end": 24.313
+        }
+      ]
+    },
+    {
+      "id": "step3",
+      "text": "Three. Role-play the sales call. Let it pitch, handle a tough objection, and score itself out of ten.",
+      "file": "audio/scene4_step3.wav",
+      "start": 24.888,
+      "audio_dur": 7.68,
+      "speech_end": 32.1539,
+      "words": [
+        {
+          "text": "Three",
+          "start": 24.988,
+          "end": 25.5278
+        },
+        {
+          "text": "Role-play",
+          "start": 25.9465,
+          "end": 26.4863
+        },
+        {
+          "text": "the",
+          "start": 26.5005,
+          "end": 26.5857
+        },
+        {
+          "text": "sales",
+          "start": 26.5999,
+          "end": 26.9976
+        },
+        {
+          "text": "call",
+          "start": 27.0119,
+          "end": 27.367
+        },
+        {
+          "text": "Let",
+          "start": 27.7789,
+          "end": 28.0062
+        },
+        {
+          "text": "it",
+          "start": 28.0204,
+          "end": 28.134
+        },
+        {
+          "text": "pitch",
+          "start": 28.1482,
+          "end": 28.617
+        },
+        {
+          "text": "handle",
+          "start": 28.9863,
+          "end": 29.2988
+        },
+        {
+          "text": "a",
+          "start": 29.313,
+          "end": 29.3698
+        },
+        {
+          "text": "tough",
+          "start": 29.384,
+          "end": 29.6681
+        },
+        {
+          "text": "objection",
+          "start": 29.6823,
+          "end": 30.2789
+        },
+        {
+          "text": "and",
+          "start": 30.634,
+          "end": 30.7051
+        },
+        {
+          "text": "score",
+          "start": 30.7192,
+          "end": 31.0744
+        },
+        {
+          "text": "itself",
+          "start": 31.0886,
+          "end": 31.4863
+        },
+        {
+          "text": "out",
+          "start": 31.5005,
+          "end": 31.6425
+        },
+        {
+          "text": "of",
+          "start": 31.6567,
+          "end": 31.7846
+        },
+        {
+          "text": "ten",
+          "start": 31.7988,
+          "end": 32.1539
+        }
+      ]
+    },
+    {
+      "id": "step4",
+      "text": "Four. Build a price calculator. Show the cost today, the cost of waiting, and the week the whole thing pays back.",
+      "file": "audio/scene5_step4.wav",
+      "start": 32.728,
+      "audio_dur": 7.968,
+      "speech_end": 40.278,
+      "words": [
+        {
+          "text": "Four",
+          "start": 32.828,
+          "end": 33.3536
+        },
+        {
+          "text": "Build",
+          "start": 33.7723,
+          "end": 34.0848
+        },
+        {
+          "text": "a",
+          "start": 34.099,
+          "end": 34.1559
+        },
+        {
+          "text": "price",
+          "start": 34.17,
+          "end": 34.5536
+        },
+        {
+          "text": "calculator",
+          "start": 34.5678,
+          "end": 35.349
+        },
+        {
+          "text": "Show",
+          "start": 35.761,
+          "end": 36.0166
+        },
+        {
+          "text": "the",
+          "start": 36.0308,
+          "end": 36.116
+        },
+        {
+          "text": "cost",
+          "start": 36.1303,
+          "end": 36.457
+        },
+        {
+          "text": "today",
+          "start": 36.4712,
+          "end": 36.8405
+        },
+        {
+          "text": "the",
+          "start": 37.1246,
+          "end": 37.224
+        },
+        {
+          "text": "cost",
+          "start": 37.2382,
+          "end": 37.5933
+        },
+        {
+          "text": "of",
+          "start": 37.6075,
+          "end": 37.707
+        },
+        {
+          "text": "waiting",
+          "start": 37.7212,
+          "end": 38.1473
+        },
+        {
+          "text": "and",
+          "start": 38.403,
+          "end": 38.4598
+        },
+        {
+          "text": "the",
+          "start": 38.474,
+          "end": 38.5735
+        },
+        {
+          "text": "week",
+          "start": 38.5877,
+          "end": 38.8291
+        },
+        {
+          "text": "the",
+          "start": 38.8433,
+          "end": 38.9144
+        },
+        {
+          "text": "whole",
+          "start": 38.9286,
+          "end": 39.2411
+        },
+        {
+          "text": "thing",
+          "start": 39.2553,
+          "end": 39.5252
+        },
+        {
+          "text": "pays",
+          "start": 39.5394,
+          "end": 39.8661
+        },
+        {
+          "text": "back",
+          "start": 39.8803,
+          "end": 40.278
+        }
+      ]
+    },
+    {
+      "id": "step5",
+      "text": "Five. Write the proposal. Scope, timeline, and price in one clean document they can approve the same day.",
+      "file": "audio/scene6_step5.wav",
+      "start": 40.856,
+      "audio_dur": 8.208,
+      "speech_end": 48.6333,
+      "words": [
+        {
+          "text": "Five",
+          "start": 40.956,
+          "end": 41.5526
+        },
+        {
+          "text": "Write",
+          "start": 41.9713,
+          "end": 42.2838
+        },
+        {
+          "text": "the",
+          "start": 42.298,
+          "end": 42.3975
+        },
+        {
+          "text": "proposal",
+          "start": 42.4117,
+          "end": 43.0793
+        },
+        {
+          "text": "Scope",
+          "start": 43.4912,
+          "end": 44.0168
+        },
+        {
+          "text": "timeline",
+          "start": 44.3577,
+          "end": 45.0253
+        },
+        {
+          "text": "and",
+          "start": 45.4088,
+          "end": 45.4657
+        },
+        {
+          "text": "price",
+          "start": 45.4799,
+          "end": 45.8634
+        },
+        {
+          "text": "in",
+          "start": 45.8776,
+          "end": 45.977
+        },
+        {
+          "text": "one",
+          "start": 45.9912,
+          "end": 46.2185
+        },
+        {
+          "text": "clean",
+          "start": 46.2327,
+          "end": 46.5168
+        },
+        {
+          "text": "document",
+          "start": 46.531,
+          "end": 47.1276
+        },
+        {
+          "text": "they",
+          "start": 47.1418,
+          "end": 47.2412
+        },
+        {
+          "text": "can",
+          "start": 47.2554,
+          "end": 47.3975
+        },
+        {
+          "text": "approve",
+          "start": 47.4117,
+          "end": 47.8378
+        },
+        {
+          "text": "the",
+          "start": 47.852,
+          "end": 47.9372
+        },
+        {
+          "text": "same",
+          "start": 47.9515,
+          "end": 48.3066
+        },
+        {
+          "text": "day",
+          "start": 48.3208,
+          "end": 48.6333
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "text": "Five free skills, one simple stack. Comment STACK and I'll send you the exact checklist.",
+      "file": "audio/scene7_finish.wav",
+      "start": 49.224,
+      "audio_dur": 6.144,
+      "speech_end": 54.9416,
+      "words": [
+        {
+          "text": "Five",
+          "start": 49.324,
+          "end": 49.6649
+        },
+        {
+          "text": "free",
+          "start": 49.6791,
+          "end": 49.9064
+        },
+        {
+          "text": "skills",
+          "start": 49.9206,
+          "end": 50.4745
+        },
+        {
+          "text": "one",
+          "start": 50.7729,
+          "end": 50.9717
+        },
+        {
+          "text": "simple",
+          "start": 50.9859,
+          "end": 51.3126
+        },
+        {
+          "text": "stack",
+          "start": 51.3268,
+          "end": 51.7814
+        },
+        {
+          "text": "Comment",
+          "start": 52.2001,
+          "end": 52.6973
+        },
+        {
+          "text": "STACK",
+          "start": 52.7115,
+          "end": 53.1234
+        },
+        {
+          "text": "and",
+          "start": 53.1802,
+          "end": 53.2655
+        },
+        {
+          "text": "I'll",
+          "start": 53.2797,
+          "end": 53.3933
+        },
+        {
+          "text": "send",
+          "start": 53.4075,
+          "end": 53.649
+        },
+        {
+          "text": "you",
+          "start": 53.6632,
+          "end": 53.72
+        },
+        {
+          "text": "the",
+          "start": 53.7342,
+          "end": 53.8336
+        },
+        {
+          "text": "exact",
+          "start": 53.8479,
+          "end": 54.3166
+        },
+        {
+          "text": "checklist",
+          "start": 54.3308,
+          "end": 54.9416
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Never",
+      "start": 0.1,
+      "end": 0.4835
+    },
+    {
+      "text": "sell",
+      "start": 0.4977,
+      "end": 0.7392
+    },
+    {
+      "text": "an",
+      "start": 0.7534,
+      "end": 0.8386
+    },
+    {
+      "text": "automation",
+      "start": 0.8528,
+      "end": 1.4778
+    },
+    {
+      "text": "until",
+      "start": 1.492,
+      "end": 1.8187
+    },
+    {
+      "text": "you",
+      "start": 1.833,
+      "end": 1.9892
+    },
+    {
+      "text": "add",
+      "start": 2.0034,
+      "end": 2.2023
+    },
+    {
+      "text": "these",
+      "start": 2.2165,
+      "end": 2.4153
+    },
+    {
+      "text": "five",
+      "start": 2.4295,
+      "end": 2.7989
+    },
+    {
+      "text": "free",
+      "start": 2.8131,
+      "end": 3.0262
+    },
+    {
+      "text": "skills",
+      "start": 3.0403,
+      "end": 3.4807
+    },
+    {
+      "text": "first",
+      "start": 3.4949,
+      "end": 4.1057
+    },
+    {
+      "text": "Skip",
+      "start": 4.5244,
+      "end": 4.979
+    },
+    {
+      "text": "one",
+      "start": 4.9932,
+      "end": 5.2772
+    },
+    {
+      "text": "and",
+      "start": 5.3625,
+      "end": 5.4477
+    },
+    {
+      "text": "the",
+      "start": 5.4619,
+      "end": 5.5613
+    },
+    {
+      "text": "deal",
+      "start": 5.5756,
+      "end": 5.8312
+    },
+    {
+      "text": "stalls",
+      "start": 5.8455,
+      "end": 6.4278
+    },
+    {
+      "text": "One",
+      "start": 7.124,
+      "end": 7.5501
+    },
+    {
+      "text": "Map",
+      "start": 7.9689,
+      "end": 8.3098
+    },
+    {
+      "text": "the",
+      "start": 8.324,
+      "end": 8.4092
+    },
+    {
+      "text": "process",
+      "start": 8.4234,
+      "end": 9.1905
+    },
+    {
+      "text": "Every",
+      "start": 9.6024,
+      "end": 9.9433
+    },
+    {
+      "text": "step",
+      "start": 9.9575,
+      "end": 10.3411
+    },
+    {
+      "text": "every",
+      "start": 10.682,
+      "end": 10.8808
+    },
+    {
+      "text": "tool",
+      "start": 10.895,
+      "end": 11.3212
+    },
+    {
+      "text": "every",
+      "start": 11.5626,
+      "end": 11.7473
+    },
+    {
+      "text": "handoff",
+      "start": 11.7615,
+      "end": 12.3013
+    },
+    {
+      "text": "goes",
+      "start": 12.3155,
+      "end": 12.6137
+    },
+    {
+      "text": "on",
+      "start": 12.628,
+      "end": 12.7984
+    },
+    {
+      "text": "one",
+      "start": 12.8126,
+      "end": 13.0399
+    },
+    {
+      "text": "page",
+      "start": 13.0541,
+      "end": 13.3808
+    },
+    {
+      "text": "the",
+      "start": 13.395,
+      "end": 13.4945
+    },
+    {
+      "text": "client",
+      "start": 13.5087,
+      "end": 13.9206
+    },
+    {
+      "text": "can",
+      "start": 13.9348,
+      "end": 14.0768
+    },
+    {
+      "text": "actually",
+      "start": 14.091,
+      "end": 14.6308
+    },
+    {
+      "text": "read",
+      "start": 14.645,
+      "end": 14.9007
+    },
+    {
+      "text": "at",
+      "start": 14.9149,
+      "end": 14.986
+    },
+    {
+      "text": "a",
+      "start": 15.0001,
+      "end": 15.0428
+    },
+    {
+      "text": "glance",
+      "start": 15.057,
+      "end": 15.6962
+    },
+    {
+      "text": "Two",
+      "start": 16.38,
+      "end": 16.8203
+    },
+    {
+      "text": "Audit",
+      "start": 17.2391,
+      "end": 17.5942
+    },
+    {
+      "text": "their",
+      "start": 17.6084,
+      "end": 17.7789
+    },
+    {
+      "text": "website",
+      "start": 17.7931,
+      "end": 18.4323
+    },
+    {
+      "text": "Show",
+      "start": 18.8442,
+      "end": 19.1709
+    },
+    {
+      "text": "them",
+      "start": 19.1851,
+      "end": 19.3272
+    },
+    {
+      "text": "the",
+      "start": 19.3414,
+      "end": 19.4124
+    },
+    {
+      "text": "slow",
+      "start": 19.4266,
+      "end": 19.7391
+    },
+    {
+      "text": "pages",
+      "start": 19.7533,
+      "end": 20.4067
+    },
+    {
+      "text": "the",
+      "start": 20.563,
+      "end": 20.6624
+    },
+    {
+      "text": "broken",
+      "start": 20.6766,
+      "end": 21.0743
+    },
+    {
+      "text": "links",
+      "start": 21.0885,
+      "end": 21.4579
+    },
+    {
+      "text": "and",
+      "start": 21.7419,
+      "end": 21.8697
+    },
+    {
+      "text": "the",
+      "start": 21.884,
+      "end": 21.9692
+    },
+    {
+      "text": "contact",
+      "start": 21.9834,
+      "end": 22.5658
+    },
+    {
+      "text": "form",
+      "start": 22.58,
+      "end": 22.9067
+    },
+    {
+      "text": "nobody",
+      "start": 22.9209,
+      "end": 23.4891
+    },
+    {
+      "text": "ever",
+      "start": 23.5033,
+      "end": 23.7164
+    },
+    {
+      "text": "answers",
+      "start": 23.7306,
+      "end": 24.313
+    },
+    {
+      "text": "Three",
+      "start": 24.988,
+      "end": 25.5278
+    },
+    {
+      "text": "Role-play",
+      "start": 25.9465,
+      "end": 26.4863
+    },
+    {
+      "text": "the",
+      "start": 26.5005,
+      "end": 26.5857
+    },
+    {
+      "text": "sales",
+      "start": 26.5999,
+      "end": 26.9976
+    },
+    {
+      "text": "call",
+      "start": 27.0119,
+      "end": 27.367
+    },
+    {
+      "text": "Let",
+      "start": 27.7789,
+      "end": 28.0062
+    },
+    {
+      "text": "it",
+      "start": 28.0204,
+      "end": 28.134
+    },
+    {
+      "text": "pitch",
+      "start": 28.1482,
+      "end": 28.617
+    },
+    {
+      "text": "handle",
+      "start": 28.9863,
+      "end": 29.2988
+    },
+    {
+      "text": "a",
+      "start": 29.313,
+      "end": 29.3698
+    },
+    {
+      "text": "tough",
+      "start": 29.384,
+      "end": 29.6681
+    },
+    {
+      "text": "objection",
+      "start": 29.6823,
+      "end": 30.2789
+    },
+    {
+      "text": "and",
+      "start": 30.634,
+      "end": 30.7051
+    },
+    {
+      "text": "score",
+      "start": 30.7192,
+      "end": 31.0744
+    },
+    {
+      "text": "itself",
+      "start": 31.0886,
+      "end": 31.4863
+    },
+    {
+      "text": "out",
+      "start": 31.5005,
+      "end": 31.6425
+    },
+    {
+      "text": "of",
+      "start": 31.6567,
+      "end": 31.7846
+    },
+    {
+      "text": "ten",
+      "start": 31.7988,
+      "end": 32.1539
+    },
+    {
+      "text": "Four",
+      "start": 32.828,
+      "end": 33.3536
+    },
+    {
+      "text": "Build",
+      "start": 33.7723,
+      "end": 34.0848
+    },
+    {
+      "text": "a",
+      "start": 34.099,
+      "end": 34.1559
+    },
+    {
+      "text": "price",
+      "start": 34.17,
+      "end": 34.5536
+    },
+    {
+      "text": "calculator",
+      "start": 34.5678,
+      "end": 35.349
+    },
+    {
+      "text": "Show",
+      "start": 35.761,
+      "end": 36.0166
+    },
+    {
+      "text": "the",
+      "start": 36.0308,
+      "end": 36.116
+    },
+    {
+      "text": "cost",
+      "start": 36.1303,
+      "end": 36.457
+    },
+    {
+      "text": "today",
+      "start": 36.4712,
+      "end": 36.8405
+    },
+    {
+      "text": "the",
+      "start": 37.1246,
+      "end": 37.224
+    },
+    {
+      "text": "cost",
+      "start": 37.2382,
+      "end": 37.5933
+    },
+    {
+      "text": "of",
+      "start": 37.6075,
+      "end": 37.707
+    },
+    {
+      "text": "waiting",
+      "start": 37.7212,
+      "end": 38.1473
+    },
+    {
+      "text": "and",
+      "start": 38.403,
+      "end": 38.4598
+    },
+    {
+      "text": "the",
+      "start": 38.474,
+      "end": 38.5735
+    },
+    {
+      "text": "week",
+      "start": 38.5877,
+      "end": 38.8291
+    },
+    {
+      "text": "the",
+      "start": 38.8433,
+      "end": 38.9144
+    },
+    {
+      "text": "whole",
+      "start": 38.9286,
+      "end": 39.2411
+    },
+    {
+      "text": "thing",
+      "start": 39.2553,
+      "end": 39.5252
+    },
+    {
+      "text": "pays",
+      "start": 39.5394,
+      "end": 39.8661
+    },
+    {
+      "text": "back",
+      "start": 39.8803,
+      "end": 40.278
+    },
+    {
+      "text": "Five",
+      "start": 40.956,
+      "end": 41.5526
+    },
+    {
+      "text": "Write",
+      "start": 41.9713,
+      "end": 42.2838
+    },
+    {
+      "text": "the",
+      "start": 42.298,
+      "end": 42.3975
+    },
+    {
+      "text": "proposal",
+      "start": 42.4117,
+      "end": 43.0793
+    },
+    {
+      "text": "Scope",
+      "start": 43.4912,
+      "end": 44.0168
+    },
+    {
+      "text": "timeline",
+      "start": 44.3577,
+      "end": 45.0253
+    },
+    {
+      "text": "and",
+      "start": 45.4088,
+      "end": 45.4657
+    },
+    {
+      "text": "price",
+      "start": 45.4799,
+      "end": 45.8634
+    },
+    {
+      "text": "in",
+      "start": 45.8776,
+      "end": 45.977
+    },
+    {
+      "text": "one",
+      "start": 45.9912,
+      "end": 46.2185
+    },
+    {
+      "text": "clean",
+      "start": 46.2327,
+      "end": 46.5168
+    },
+    {
+      "text": "document",
+      "start": 46.531,
+      "end": 47.1276
+    },
+    {
+      "text": "they",
+      "start": 47.1418,
+      "end": 47.2412
+    },
+    {
+      "text": "can",
+      "start": 47.2554,
+      "end": 47.3975
+    },
+    {
+      "text": "approve",
+      "start": 47.4117,
+      "end": 47.8378
+    },
+    {
+      "text": "the",
+      "start": 47.852,
+      "end": 47.9372
+    },
+    {
+      "text": "same",
+      "start": 47.9515,
+      "end": 48.3066
+    },
+    {
+      "text": "day",
+      "start": 48.3208,
+      "end": 48.6333
+    },
+    {
+      "text": "Five",
+      "start": 49.324,
+      "end": 49.6649
+    },
+    {
+      "text": "free",
+      "start": 49.6791,
+      "end": 49.9064
+    },
+    {
+      "text": "skills",
+      "start": 49.9206,
+      "end": 50.4745
+    },
+    {
+      "text": "one",
+      "start": 50.7729,
+      "end": 50.9717
+    },
+    {
+      "text": "simple",
+      "start": 50.9859,
+      "end": 51.3126
+    },
+    {
+      "text": "stack",
+      "start": 51.3268,
+      "end": 51.7814
+    },
+    {
+      "text": "Comment",
+      "start": 52.2001,
+      "end": 52.6973
+    },
+    {
+      "text": "STACK",
+      "start": 52.7115,
+      "end": 53.1234
+    },
+    {
+      "text": "and",
+      "start": 53.1802,
+      "end": 53.2655
+    },
+    {
+      "text": "I'll",
+      "start": 53.2797,
+      "end": 53.3933
+    },
+    {
+      "text": "send",
+      "start": 53.4075,
+      "end": 53.649
+    },
+    {
+      "text": "you",
+      "start": 53.6632,
+      "end": 53.72
+    },
+    {
+      "text": "the",
+      "start": 53.7342,
+      "end": 53.8336
+    },
+    {
+      "text": "exact",
+      "start": 53.8479,
+      "end": 54.3166
+    },
+    {
+      "text": "checklist",
+      "start": 54.3308,
+      "end": 54.9416
+    }
+  ],
+  "total_audio": 55.528,
+  "speech_end": 54.9416
+}

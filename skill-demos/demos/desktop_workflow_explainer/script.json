@@ -1,0 +1,35 @@
+{
+  "title": "Never Sell an Automation Until You Add These 5 Free Skills",
+  "voice": "en-US-AndrewNeural",
+  "mix": "diagram",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Never sell an automation until you add these five free skills first. Skip one and the deal stalls."
+    },
+    {
+      "id": "step1",
+      "text": "One. Map the process. Every step, every tool, every handoff goes on one page the client can actually read at a glance."
+    },
+    {
+      "id": "step2",
+      "text": "Two. Audit their website. Show them the slow pages, the broken links, and the contact form nobody ever answers."
+    },
+    {
+      "id": "step3",
+      "text": "Three. Role-play the sales call. Let it pitch, handle a tough objection, and score itself out of ten."
+    },
+    {
+      "id": "step4",
+      "text": "Four. Build a price calculator. Show the cost today, the cost of waiting, and the week the whole thing pays back."
+    },
+    {
+      "id": "step5",
+      "text": "Five. Write the proposal. Scope, timeline, and price in one clean document they can approve the same day."
+    },
+    {
+      "id": "finish",
+      "text": "Five free skills, one simple stack. Comment STACK and I'll send you the exact checklist."
+    }
+  ]
+}

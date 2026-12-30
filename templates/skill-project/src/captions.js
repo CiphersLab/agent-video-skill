@@ -76,11 +76,22 @@ export function drawCaptionLine(ctx, chunk, t, o = {}) {
   const words = chunk.words;
   ctx.save();
   ctx.font = font;
+  const fs = parseFloat((font.match(/(\d+(?:\.\d+)?)px/) || [0, 46])[1]);
+  const pop = easeOut(clamp((t - (chunk.words[0].start - 0.08)) / 0.16));
+  const active = chunk.words.findIndex((w) => t >= w.start - 0.04 && t < w.end + 0.04);
+
+  if (style === "chip") {
+    drawChipLine(ctx, chunk, t, {
+      x, y, font, color, bg, hiBg, hiText, outline, maxW, shadow, radius, padX, padY, active, pop,
+    });
+    ctx.restore();
+    return;
+  }
+
   const sp = ctx.measureText(" ").width;
   const ws = words.map((w) => ctx.measureText(w.text).width);
   const total = ws.reduce((a, b) => a + b, 0) + sp * (words.length - 1);
   const padW = Math.min(1, (maxW - padX * 2) / Math.max(total, 1));
-  const fs = parseFloat((font.match(/(\d+(?:\.\d+)?)px/) || [0, 46])[1]);
   const lineH = fs * 1.12;
   const tw = total * padW;
   const bw = tw + padX * 2;
@@ -88,7 +99,6 @@ export function drawCaptionLine(ctx, chunk, t, o = {}) {
   const bx = x - bw / 2;
   const by = y - bh / 2;
 
-  const pop = easeOut(clamp((t - (chunk.words[0].start - 0.08)) / 0.16));
   ctx.globalAlpha *= pop;
   ctx.translate(0, (1 - pop) * 10);
 
@@ -105,9 +115,8 @@ export function drawCaptionLine(ctx, chunk, t, o = {}) {
 
   ctx.translate(bx + padX, y + fs * 0.36);
   ctx.scale(padW, padW);
-  const active = chunk.words.findIndex((w) => t >= w.start - 0.04 && t < w.end + 0.04);
-  const strokeW = Math.max(4, fs * 0.13);
-  const activePad = style === "pill" ? 7 : 4;
+  const strokeW = Math.max(4, fs * 0.08);
+  const activePad = 7;
   let cx = 0;
   ctx.textAlign = "left";
   ctx.textBaseline = "alphabetic";
@@ -136,6 +145,76 @@ export function drawCaptionLine(ctx, chunk, t, o = {}) {
       ctx.fillText(w.text, cx, 0);
     }
     cx += ws[i] + sp;
+  });
+  ctx.restore();
+}
+
+/** Per-word boxed caption ("chip" style): each word gets its own outlined chip. */
+function drawChipLine(ctx, chunk, t, o) {
+  const {
+    x, y, font, color, bg, hiBg, hiText, outline, maxW, shadow, radius, padX, padY, active, pop,
+  } = o;
+  const fs = parseFloat((font.match(/(\d+(?:\.\d+)?)px/) || [0, 46])[1]);
+  ctx.save();
+  ctx.font = font;
+  const sp = ctx.measureText(" ").width * 0.7;
+  const chipPadX = Math.max(10, padX * 0.62);
+  const chipPadY = Math.max(8, padY * 0.6);
+  const chipH = fs * 1.08 + chipPadY * 2;
+  const chipGap = fs * 0.16;
+  const ws = chunk.words.map((w) => ctx.measureText(w.text).width + chipPadX * 2);
+
+  // Wrap chips to at most 2 lines that fit inside maxW.
+  const lines = [];
+  let cur = [];
+  let curW = 0;
+  chunk.words.forEach((w, i) => {
+    const add = ws[i] + (cur.length ? chipGap : 0);
+    if (cur.length && curW + add > maxW) {
+      lines.push({ items: cur, width: curW });
+      cur = [];
+      curW = 0;
+    }
+    cur.push(i);
+    curW += ws[i] + (cur.length > 1 ? chipGap : 0);
+  });
+  if (cur.length) lines.push({ items: cur, width: curW });
+
+  const totalW = Math.max(...lines.map((l) => l.width));
+  const scale = Math.min(1, maxW / Math.max(totalW, 1));
+  const lineH = chipH * scale + chipGap;
+  const blockH = lines.length * lineH - chipGap;
+  const top = y - blockH / 2;
+
+  ctx.globalAlpha *= pop;
+  ctx.translate(0, (1 - pop) * 10);
+
+  lines.forEach((line, li) => {
+    let cx = x - (line.width * scale) / 2;
+    const cy = top + li * lineH;
+    line.items.forEach((wi) => {
+      const w = chunk.words[wi];
+      const cw = ws[wi] * scale;
+      const ch = chipH * scale;
+      const isActive = wi === active;
+      ctx.save();
+      if (isActive) {
+        ctx.shadowColor = "rgba(0,0,0,0.28)";
+        ctx.shadowBlur = 14;
+        ctx.shadowOffsetY = 5;
+      }
+      fillRR(ctx, cx, cy, cw, ch, Math.max(6, radius * 0.38 * scale), isActive ? hiBg : (bg || "#ffffff"));
+      ctx.restore();
+      fillRR(ctx, cx, cy, cw, ch, Math.max(6, radius * 0.38 * scale), null, outline || "#020e0b", Math.max(2.5, fs * 0.055));
+      ctx.save();
+      ctx.font = font;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "alphabetic";
+      ctx.fillStyle = isActive ? hiText : color;
+      ctx.fillText(w.text, cx + cw / 2, cy + ch / 2 + fs * 0.36 * scale);
+      ctx.restore();
+      cx += cw + chipGap * scale;
+    });
   });
   ctx.restore();
 }

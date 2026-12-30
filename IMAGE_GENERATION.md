@@ -131,13 +131,42 @@ Every asset is disposable: if a face drifts or an object looks wrong, regenerate
 - Follow OpenRouter's terms and the underlying model's usage/age policies (family-friendly, no violence/gore/sexual content).
 - API key stays in env/`.env` — none of the tools log or store it.
 
-## 7. Tests (offline, no credits)
+## 7. Real photos — preparing user or generated images for scenes
+
+For `chat_flow_explainer` (image messages, photo stickers, carousels, AI-image callouts, photo problem cards) and any skill that composites real photos, prepare every file with `tools/imagegen/prep.py` (offline Pillow, deterministic):
+
+```bash
+# 1) Chat image message / photo card: crop-to-fill an exact frame around a focus point (never stretched)
+python3 tools/imagegen/prep.py cover --in assets/images/raw/kitchen.jpg \
+  --out assets/images/kitchen.jpg --w 1000 --h 750 --focus 0.5,0.45
+
+# 2) Floating die-cut photo sticker: white border + transparent rounded corners (RGBA PNG)
+python3 tools/imagegen/prep.py sticker --in assets/images/raw/exterior.jpg \
+  --out assets/images/exterior_sticker.png --w 720 --h 560 --border 18 --radius 36
+
+# 3) Plain-background product/object photo -> cutout with a white silhouette border
+python3 tools/imagegen/prep.py sticker --in assets/images/raw/toothbrush.png \
+  --out assets/images/toothbrush_sticker.png --cutout --border 14
+
+# 4) Dark "problem"/"closed" card: colour scrim so text stays readable on the photo
+python3 tools/imagegen/prep.py scrim --in assets/images/raw/shopfront.jpg \
+  --out assets/images/shopfront_dark.jpg --darken 0.55 --color "#0a1424"
+```
+
+Then register the prepared files in `assets/images/images.json` (project-local) and draw them with the starter helpers (`src/draw.js`: `drawImageCover`, `drawImageContain`, `drawPhotoSticker`, `drawScrim`) — the starter preloads/decodes every image in `assets/images/` before the first frame (`src/images.js`) and exposes them as `state.images[id]`. `npm run qa` validates the manifest and decoded images (`checks.images`).
+
+- User-supplied photos always win over generated ones; record the source/licence of every photo in `assets/images/LICENSES.md`.
+- Never copy photos from reference reels or unlicensed stock; an AI-generated photo presented as a listing/room shot must carry an “AI image” tag.
+- `prep.py` only prepares files; image generation itself stays in `openrouter.py` (dry-run → approval → generate).
+
+## 8. Tests (offline, no credits)
 
 ```bash
 python3 tools/imagegen/test_openrouter.py
+python3 tools/imagegen/test_prep.py
 ```
 
-Uses a local mock OpenRouter server (data-URL image response, markdown-image response, 400 retry without `image_config`, model listing, dry-run/batch/cache/skip/error paths) plus art-pack prompt composition for every preset and a cutout check.
+`test_openrouter.py` uses a local mock OpenRouter server (data-URL image response, markdown-image response, 400 retry without `image_config`, model listing, dry-run/batch/cache/skip/error paths) plus art-pack prompt composition for every preset and a cutout check. `test_prep.py` covers `cover` (aspect/focus), `sticker` (card + cutout silhouette border), `scrim` and the CLI.
 
 ## Env summary
 

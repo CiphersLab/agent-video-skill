@@ -35,7 +35,7 @@ function drawFrame(i) {
 
 // Pre-render visual QA gate: block the render when labels overflow boxes,
 // leave the canvas or collide, or a chat demo carries the wrong channel skin.
-if (!opts.snap && !opts["skip-qa"]) {
+if ((!opts.snap || opts.audit) && !opts["skip-qa"]) {
   const EXPECTED_CHANNEL = { chat_flow_explainer: "whatsapp" };
   const scenes = timings.scenes || [];
   const times = [];
@@ -63,6 +63,7 @@ if (!opts.snap && !opts["skip-qa"]) {
   console.log(`[qa] PASS ${skill}: ${times.length} audit samples · 0 warnings`);
 }
 
+if (opts.audit) process.exit(0);
 if (opts.snap) {
   const qaDir = path.join(ROOT, "qa"); fs.mkdirSync(qaDir, { recursive: true });
   const times = String(opts.snap).split(",").map(Number);

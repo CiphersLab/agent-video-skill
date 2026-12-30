@@ -1,0 +1,39 @@
+{
+  "title": "6 Jobs an AI Agent Can Do in Your Restaurant",
+  "voice": "en-US-AndrewNeural",
+  "mix": "editorial",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Six jobs an AI agent can run in your restaurant, while you stay out on the floor."
+    },
+    {
+      "id": "ch1",
+      "text": "Number one. It answers every message in seconds, even at midnight, and books the table for two."
+    },
+    {
+      "id": "ch2",
+      "text": "Number two. It takes orders straight from chat, checks the sides, and sends the ticket to the kitchen."
+    },
+    {
+      "id": "ch3",
+      "text": "Number three. It watches your reviews, replies in your voice, and flags the unhappy ones before they go public."
+    },
+    {
+      "id": "ch4",
+      "text": "Number four. It checks stock each morning and texts you a short list before the weekend rush."
+    },
+    {
+      "id": "ch5",
+      "text": "Number five. It screens every applicant, asks three quick questions, and books the best ones on your calendar."
+    },
+    {
+      "id": "ch6",
+      "text": "Number six. It follows up with guests after their visit and invites the happy ones back."
+    },
+    {
+      "id": "finish",
+      "text": "Six jobs, one agent, zero missed messages. Comment JOBS and we'll send you the starter menu."
+    }
+  ]
+}

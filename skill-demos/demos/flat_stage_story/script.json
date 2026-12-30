@@ -1,0 +1,31 @@
+{
+  "title": "Sell This Move-Out System to a Moving Company for $2,500",
+  "voice": "en-US-AndrewNeural",
+  "mix": "editorial",
+  "scenes": [
+    {
+      "id": "hook",
+      "text": "Here is exactly how to sell a move-out system to a moving company for twenty-five hundred dollars flat."
+    },
+    {
+      "id": "step1",
+      "text": "Step one. Meet the owner and find the real leak first. Every move-out starts with a date, but the crew only hears about it when the truck is already booked solid."
+    },
+    {
+      "id": "step2",
+      "text": "Step two. Show three movers who go quiet. You text the new address, the stairs, and the piano, then wait for a reply that never comes back."
+    },
+    {
+      "id": "step3",
+      "text": "Step three. Map the automation in just four simple nodes. New booking, qualify the job, send the quote, and follow up until the customer finally approves."
+    },
+    {
+      "id": "step4",
+      "text": "Step four. Show the quote going out in two minutes, and the crew getting a checklist before the truck even leaves the lot."
+    },
+    {
+      "id": "finish",
+      "text": "One owner, one workflow, one clean quote in one place. Comment MOVING and I'll send you the exact pitch."
+    }
+  ]
+}

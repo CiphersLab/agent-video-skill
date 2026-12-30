@@ -1,6 +1,6 @@
-# Skill Video System — 14 AI video-production style kits
+# Skill Video System — 17 AI video-production style kits
 
-A ready-to-clone toolkit for producing short-form animated videos with an AI coding agent. It ships **14 production skills** — each a complete "style bible + workflow" for a recognizable explainer/ad/story format — plus the shared tooling that makes them practical:
+A ready-to-clone toolkit for producing short-form animated videos with an AI coding agent. It ships **17 production skills** — each a complete "style bible + workflow" for a recognizable explainer/ad/story format — plus the shared tooling that makes them practical:
 
 - 🎙 **Voiceover:** ElevenLabs first-class support (word-level timestamps via `with-timestamps`, per-project voice ID, `--list-voices`), with `edge-tts` as a free fallback.
 - 🎨 **Brand Kits:** save a palette, caption style, chat skin, logo and voice once; reuse it on every video.
@@ -10,13 +10,14 @@ A ready-to-clone toolkit for producing short-form animated videos with an AI cod
 - 📝 **Optional text storyboard gate (default No):** at intake the agent asks if the user wants to review the scene visuals as editable text first — cheap wording/prop/camera changes before any graphics are made (`VISUAL_TREATMENT.md`).
 - 📣 **Optional social posting pack:** the agent also asks whether you need a post caption, description and/or hashtags for publishing — drafted, editable and saved as `social-posting.md` alongside the MP4 (`SOCIAL_POSTING.md`).
 - ⚡ **Deterministic rendering:** code-built scenes, word-timed captions, headless-Chrome or native Canvas capture, FFmpeg master at −14 LUFS.
-- 🎬 **13 demo videos (60 s each):** one complete example for the 13 explainer/ad styles; the new `cartoon_story_2d` skill ships with the full workflow + OpenRouter tooling (its demo needs an OpenRouter key).
+- 🎬 **16 demo videos (60 s each):** one complete example for 16 explainer/ad/story styles; the `cartoon_story_2d` skill ships with the full workflow + OpenRouter tooling (its demo needs an OpenRouter key).
+- 🖼 **Real photos in chat flows:** `chat_flow_explainer` can now use user-supplied or AI-generated images (photo stickers, chat image messages, AI-image callouts, problem cards, end-card photo clusters) via a dry-run/approval-gated OpenRouter pipeline and an offline Pillow prep tool.
 
 > **Note:** the `zackd`/`vox`/`cgp-grey`/`fern`/`zelva`/`minutephysics`/`paint`/`rick-clips`/`roblox`/`3d-map`/`all-answers`/`engineered-within` names describe visual styles inspired by popular video formats. This project is not affiliated with or endorsed by those creators.
 
 ---
 
-## The 14 skills
+## The 17 skills
 
 Every skill lives in `skills/<name>/SKILL.md` and follows the same 4-step / 6-stage workflow.
 
@@ -35,7 +36,10 @@ Every skill lives in `skills/<name>/SKILL.md` and follows the same 4-step / 6-st
 | [`roblox_style_3d`](skills/roblox_style_3d/SKILL.md) | 9:16 vertical | Blocky articulated characters, swappable expressive faces, dramatic faction storytime |
 | [`zelva_parallax_story`](skills/zelva_parallax_story/SKILL.md) | 9:16 vertical | 2.5D ink-wash hand-drawn parallax layers, true-story/historical storytelling |
 | [`chat_flow_explainer`](skills/chat_flow_explainer/SKILL.md) | 9:16 vertical | Generic, channel-agnostic chat-UI case study: any chat skin (WhatsApp/DM/web/SMS/generic), any niche, brand-kit driven captions/backdrop, how-to / A-B / listicle |
-| [`cartoon_story_2d`](skills/cartoon_story_2d/SKILL.md) | 16:9 widescreen | **NEW.** Region-agnostic 2D cartoon moral/family story: flat cel-shaded painted world, full-body cutout puppets with mouth flaps/expressions, art-direction packs (own origin or generic neutral), OpenRouter character/background/prop generation, 60–90 s story or long-form chapters |
+| [`cartoon_story_2d`](skills/cartoon_story_2d/SKILL.md) | 16:9 widescreen | Region-agnostic 2D cartoon moral/family story: flat cel-shaded painted world, full-body cutout puppets with mouth flaps/expressions, art-direction packs (own origin or generic neutral), OpenRouter character/background/prop generation, 60–90 s story or long-form chapters |
+| [`chapter_listicle_explainer`](skills/chapter_listicle_explainer/SKILL.md) | 9:16 vertical | **NEW.** Lime-studio numbered listicle: giant extruded number badges (`01`–`06`), bold 2-line chapter headlines, white card scenes with flat-vector mascots & outlined phone UI, chip-boxed captions with active-lime fill, uppercase section strips, 6-dot progress bar, "Comment JOBS" end card |
+| [`desktop_workflow_explainer`](skills/desktop_workflow_explainer/SKILL.md) | 9:16 vertical | **NEW.** Dark navy SaaS workflow walkthrough: red tilted NEVER stamp hook, persistent 5-chip stepper (done = neon green), white headline chip + green number square, laptop window staging process maps, website audits, role-play call scoring, price calculators & proposals, inline boxed captions, "Comment STACK" end card |
+| [`flat_stage_story`](skills/flat_stage_story/SKILL.md) | 9:16 vertical | **NEW.** Flat-vector sky-and-road comic story: pale-blue sky, drifting clouds, city silhouette, slate road with looping cartoon moving truck, pop-up white comic cards (house, calendar, movers, 4-node map, quote + approval phone), green step badges, inline boxed captions, "Comment MOVING" end card |
 
 ---
 
@@ -76,7 +80,7 @@ The agent will run the environment check, inspect references, ask the intake que
 
 ## Use with OpenCode + DeepSeek V4.1 Flash (free)
 
-This repo is ready to run with **[OpenCode](https://opencode.ai)** (V2), the open-source coding agent, using the **free** `opencode/deepseek-v4.1-flash-free` model (**DeepSeek V4.1 Flash 1214 Free** — $0 input / $0 output in OpenCode's Console model catalog). The included [`opencode.json`](opencode.json) sets that model as the default and registers all 13 skills via `"skills": ["./skills"]`, so no API key or paid subscription is needed — only a free OpenCode account connected through `/connect`.
+This repo is ready to run with **[OpenCode](https://opencode.ai)** (V2), the open-source coding agent, using the **free** `opencode/deepseek-v4.1-flash-free` model (**DeepSeek V4.1 Flash 1214 Free** — $0 input / $0 output in OpenCode's Console model catalog). The included [`opencode.json`](opencode.json) sets that model as the default and registers all 17 skills via `"skills": ["./skills"]`, so no API key or paid subscription is needed — only a free OpenCode account connected through `/connect`.
 
 ### Setup steps
 
@@ -132,8 +136,8 @@ This repo is ready to run with **[OpenCode](https://opencode.ai)** (V2), the ope
 | **Python 3.10+ & pip** | TTS wrappers, brand-kit CLI, audio mixing, demo renderer |
 | **FFmpeg & ffprobe** on PATH | Audio mastering, MP4 muxing, verification |
 | **Chrome / Chromium** (or Playwright Chromium) | Headless frame capture for skill projects |
-| **`edge-tts`** (`pip install --user edge-tts`) | Free TTS fallback (used for the 13 demos) |
-| **OpenRouter API key** (optional, `cartoon_story_2d`) | Image generation for character sheets, backgrounds, props & thumbnails — dry-run/approval gated |
+| **`edge-tts`** (`pip install --user edge-tts`) | Free TTS fallback (used for the 16 demos) |
+| **OpenRouter API key** (optional, `cartoon_story_2d`, `chat_flow_explainer`) | Image generation for character sheets, backgrounds, props, thumbnails and chat-flow photos — dry-run/approval gated |
 | **ElevenLabs API key** (optional, default provider) | Premium TTS with word alignment |
 | `yt-dlp` (optional) | Reference-video inspection in Step 1 |
 | Python packages | `numpy`, Pillow (cutout tool + demos) + `npm install` in `skill-demos` for `@napi-rs/canvas` |
@@ -171,7 +175,7 @@ python3 tools/brand/brand_kit.py set acme-dental palette.caption.highlight_bg '"
 python3 tools/brand/brand_kit.py apply --project ./my-video --brand acme-dental
 ```
 
-Starter presets in `brand-kits/_presets/`: **lime-studio** (the chat-case-study look), **emerald-navy**, **midnight-amber**, **warm-sand**, **berry-rose**. Kits you create are saved in `brand-kits/<slug>/brand-kit.json` (with optional logo) and reused across videos. A kit controls backdrop gradients (incl. per-scene overrides), primary/accent/highlight, **caption pill/outline + active-word colours**, chat-UI colours, logo/fonts, ElevenLabs voice/model/speed, CTA keyword and default runtime/ratio/channel. See [`BRAND_KITS.md`](BRAND_KITS.md).
+Starter presets in `brand-kits/_presets/`: **lime-studio** (the chat-case-study look), **lime-pop** (chapter-listicle lime studio, `chip` captions), **dark-tech** (desktop-workflow navy + neon green, `inline` captions), **sky-road** (flat-stage sky/road, `inline` captions), **emerald-navy**, **midnight-amber**, **warm-sand**, **berry-rose**. Kits you create are saved in `brand-kits/<slug>/brand-kit.json` (with optional logo) and reused across videos. A kit controls backdrop gradients (incl. per-scene overrides), primary/accent/highlight, **caption pill/outline + active-word colours**, chat-UI colours, logo/fonts, ElevenLabs voice/model/speed, CTA keyword and default runtime/ratio/channel. See [`BRAND_KITS.md`](BRAND_KITS.md).
 
 ### 3. Music, SFX & audio master — shared engine
 
@@ -204,7 +208,7 @@ python3 tools/imagegen/cutout.py --in assets/characters/amina_sheet.png --out as
 
 Starter art packs in `art-packs/_presets/`: **generic-neutral** (default, no region), **east-african-town**, **west-african-city**, **south-asian-village**, **east-asian-town**, **mena-city**, **latin-american-town**, **european-town** — all editable starting points, not stereotypes. Saved packs live in `art-packs/<slug>/art-pack.json`. See [`ART_PACKS.md`](ART_PACKS.md) and [`IMAGE_GENERATION.md`](IMAGE_GENERATION.md). Offline tests: `python3 tools/imagegen/test_openrouter.py`.
 
-### 5. Demo gallery — 13 skills × 60 s
+### 5. Demo gallery — 16 skills × 60 s
 
 `skill-demos/` contains a fast native-Canvas renderer (`@napi-rs/canvas`) that produced one 60 s demo per skill with **edge-tts** voiceovers, each with an original title + script.
 
@@ -216,8 +220,8 @@ Starter art packs in `art-packs/_presets/`: **generic-neutral** (default, no reg
 ```bash
 cd skill-demos
 npm install                                   # @napi-rs/canvas
-python3 lib/build_audio.py                    # edge-tts VO + procedural mix for all 13 (-14 LUFS)
-python3 lib/render_all.py                     # render 13 × 1800 frames → out/<skill>-60s.mp4
+python3 lib/build_audio.py                    # edge-tts VO + procedural mix for all 16 (-14 LUFS)
+python3 lib/render_all.py                     # render 16 × 1800 frames → out/<skill>-60s.mp4
 python3 lib/make_gallery.py                   # rebuild posters + manifest + gallery.html
 ```
 
@@ -236,6 +240,9 @@ python3 lib/make_gallery.py                   # rebuild posters + manifest + gal
 | 11 | roblox_style_3d | Rich Side vs Poor Side: School Lock-In Showdown | 9:16 |
 | 12 | zelva_parallax_story | The Lighthouse Keeper Who Saved Three Ships Without a Lamp | 9:16 |
 | 13 | chat_flow_explainer | How Dental Clinics Book Patients on WhatsApp with an AI Agent | 9:16 |
+| 14 | chapter_listicle_explainer | 6 Jobs an AI Agent Can Do in Your Restaurant | 9:16 |
+| 15 | desktop_workflow_explainer | Never Sell an Automation Until You Add These 5 Free Skills | 9:16 |
+| 16 | flat_stage_story | Sell This Move-Out System to a Moving Company for $2,500 | 9:16 |
 
 > Demo scripts and figures (prices, fake transfer amounts, illustrative charts) are fictional/representative and intended only to demonstrate each visual style.
 
@@ -244,7 +251,7 @@ python3 lib/make_gallery.py                   # rebuild posters + manifest + gal
 ## Repository layout
 
 ```
-skills/                       14 SKILL.md style bibles + workflows
+skills/                       17 SKILL.md style bibles + workflows
 brand-kits/                   starter presets + saved kits (JSON + logo)
 art-packs/                    art-direction presets (generic-neutral + regional starting points) + saved packs
 tools/
@@ -270,7 +277,7 @@ projects/
                               (#2–#5 share src/flow.js, voice FLj50PrMa40MhGHappOt @ speed 1.15, word-keyed mix, QA + MP4)
   alonah-55/                  55-video batch from the Alonah social script library (11 categories × 5, 29–40s each,
                               auto storyboards on flow.js, shared mixer, QA + auto-approval + auto-clean, master contact sheet)
-skill-demos/                  native Canvas demo engine + 13 demos (scripts, audio, visuals, gallery)
+skill-demos/                  native Canvas demo engine + 16 demos (scripts, audio, visuals, gallery)
   lib/                        gen_vo.py, mix.py (wrapper → tools/audio/mix.py), render.mjs, draw/kit helpers, render_all.py
   demos/<skill>/              script.json, visual.mjs, audio/(timings.json, mix.wav, scene wavs)
   assets/fonts/               bundled Inter font + SIL OFL license

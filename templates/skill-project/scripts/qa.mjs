@@ -126,6 +126,49 @@ function checkAudio() {
   }
 }
 
+// ---- real-image assets: manifest + decoded preload ----
+function checkImageAssets() {
+  const dir = path.join(PROJECT_ROOT, "assets", "images");
+  const manifestPath = path.join(dir, "images.json");
+  if (!fs.existsSync(manifestPath)) return { ok: true, skipped: true, reason: "no assets/images/images.json" };
+  try {
+    const raw = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
+    const list = Array.isArray(raw)
+      ? raw
+      : Array.isArray(raw.images)
+        ? raw.images
+        : Object.entries(raw).map(([id, v]) => (typeof v === "string" ? { id, file: v } : { id, ...v }));
+    const problems = [];
+    const seen = new Set();
+    for (const e of list) {
+      if (!e || (!e.file && !e.id)) {
+        problems.push("manifest entry missing file/id");
+        continue;
+      }
+      if (e.id) {
+        if (seen.has(e.id)) problems.push(`duplicate image id: ${e.id}`);
+        seen.add(e.id);
+      }
+      if (!e.file) continue;
+      const file = String(e.file).replace(/^\.?\//, "");
+      if (path.isAbsolute(file) || file.includes("..")) {
+        problems.push(`file must stay inside assets/images/: ${e.file}`);
+        continue;
+      }
+      const p = path.join(dir, file);
+      if (!fs.existsSync(p)) problems.push(`missing file: ${e.file}`);
+      else {
+        const st = fs.statSync(p);
+        if (st.size < 512) problems.push(`file suspiciously small: ${e.file}`);
+        else if (!/\.(png|jpe?g|webp)$/i.test(file)) problems.push(`unsupported image type: ${e.file}`);
+      }
+    }
+    return { ok: problems.length === 0, skipped: false, count: list.length, problems };
+  } catch (e) {
+    return { ok: false, skipped: false, source: "assets/images/images.json", error: e.message };
+  }
+}
+
 // Expected rendered chat skin per channel (must match ui.js CHAT_SKINS).
 const SKIN_QA = {
   whatsapp: { label: "WhatsApp", headerFrom: "#0b5e54", headerTo: "#128c7e", chatBg: "#efeae2", bubbleIn: "#ffffff", bubbleOut: "#d9fdd3" },
@@ -161,6 +204,20 @@ try {
   const projectScenes = await page.evaluate(() => window.__META?.scenes || []);
   const scriptFidelity = checkScriptFidelity();
   const audioCheck = checkAudio();
+  const imageAssets = checkImageAssets();
+  const imageState = await page.evaluate(() => window.__IMAGE_STATE__ || { manifest: 0, loaded: [], errors: [] });
+  const imagesCheck = {
+    ok: imageAssets.ok && (imageState.errors || []).length === 0,
+    skipped: imageAssets.skipped === true && (imageState.loaded || []).length === 0,
+    checked: imageAssets.skipped ? 0 : imageAssets.count || 0,
+    loaded: (imageState.loaded || []).length,
+    problems: [...(imageAssets.problems || []), ...(imageState.errors || []).map((e) => `decode failed: ${e.file}: ${e.error}`)],
+    ...(imageAssets.error ? { error: imageAssets.error } : {}),
+  };
+  if (imageState.loaded?.length && !imageAssets.skipped && imageState.loaded.length < imageAssets.count) {
+    imagesCheck.problems.push(`manifest lists ${imageAssets.count} images but only ${imageState.loaded.length} loaded`);
+    imagesCheck.ok = false;
+  }
   const sceneChannels = project.scene_channels || {};
   const baseChannel = project.channel_skin || "whatsapp";
   const expectedChannelFor = (id) => (SKIN_QA[sceneChannels[id]] ? sceneChannels[id] : (SKIN_QA[baseChannel] ? baseChannel : "whatsapp"));
@@ -320,6 +377,7 @@ try {
   const checks = {
     scriptFidelity,
     audio: audioCheck,
+    images: imagesCheck,
     consoleErrors: { render: renderErrors, preview: previewErrors },
     determinism: { framesChecked: sampleFrames.length, mismatches: reverseMismatches },
     sceneJumps: { ok: jumpMismatches.length === 0, details: jumpResults },
@@ -348,6 +406,7 @@ try {
   const ok =
     scriptFidelity.ok &&
     audioCheck.ok &&
+    imagesCheck.ok &&
     renderErrors.length === 0 &&
     previewErrors.length === 0 &&
     reverseMismatches.length === 0 &&
@@ -392,6 +451,12 @@ try {
       ? `ok · ${audioCheck.integratedLufs} LUFS · TP ${audioCheck.truePeakDbfs} dBFS · bed ${audioCheck.bedUnderVoDb} dB under VO`
       : `FAIL — ${(audioCheck.problems || [audioCheck.error]).join("; ")}`;
   console.log(`[qa] audio: ${audioMsg}`);
+  const imagesMsg = imagesCheck.skipped
+    ? "skipped (no assets/images manifest)"
+    : imagesCheck.ok
+      ? `ok · ${imagesCheck.loaded}/${imagesCheck.checked} images decoded`
+      : `FAIL — ${(imagesCheck.problems || [imagesCheck.error]).join("; ")}`;
+  console.log(`[qa] images: ${imagesMsg}`);
   console.log(`[qa] console errors: render=${renderErrors.length} preview=${previewErrors.length}`);
   console.log(`[qa] forward/reverse determinism: ${sampleFrames.length - reverseMismatches.length}/${sampleFrames.length} frames match`);
   console.log(`[qa] scene jumps: ${jumpMismatches.length === 0 ? "ok" : `FAIL (${jumpMismatches.length})`}`);
@@ -404,6 +469,7 @@ try {
   if (!ok) {
     if (!scriptFidelity.ok) console.error("  - script fidelity:", JSON.stringify(scriptFidelity));
     if (!audioCheck.ok) console.error("  - audio:", JSON.stringify(audioCheck));
+    if (!imagesCheck.ok) console.error("  - images:", JSON.stringify(imagesCheck));
     for (const e of [...renderErrors, ...previewErrors]) console.error("  -", e);
     if (reverseMismatches.length) console.error("  - non-deterministic frames:", reverseMismatches.join(", "));
     if (auditWarnings.length) console.error("  - visual audit warnings:", JSON.stringify(auditWarnings.slice(0, 12)));

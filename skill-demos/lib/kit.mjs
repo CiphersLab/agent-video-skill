@@ -1,6 +1,6 @@
 // Shared kit for the 13 skill demo renderers: caption chunking/highlighting, misc helpers.
 import "./fonts.mjs";
-import { clamp, lerp, smooth, easeOut, easeInOut, backOut, prog, rr, fillRR, text, wrapLines, measureInk, fontSizeOf } from "./draw.mjs";
+import { clamp, lerp, smooth, easeOut, easeInOut, backOut, prog, rr, fillRR, text, boxText, wrapLines, measureInk, fontSizeOf, fontWithSize } from "./draw.mjs";
 export * from "./draw.mjs";
 
 export function captionChunks(T, { perLine = 4, maxChars = 24, maxWidth = null, measureFont = null } = {}) {
@@ -179,6 +179,141 @@ export function hexA(hex, a) {
   const h = hex.replace("#", ""); const n = h.length === 3 ? h.split("").map(c => c + c).join("") : h;
   const r = parseInt(n.slice(0, 2), 16), g = parseInt(n.slice(2, 4), 16), b = parseInt(n.slice(4, 6), 16);
   return `rgba(${r},${g},${b},${a})`;
+}
+// ---------------------------------------------------------------- chip captions
+// Every word sits in its own outlined chip; the active word fills with hiBg.
+// Unspoken words in the chunk stay dimmed so the line reads as it is spoken.
+export function drawChipCaptions(ctx, t, chunks, o = {}) {
+  const {
+    x = 540, y = 1715, font = "800 46px Inter8", color = "#10281a", bg = "#ffffff",
+    hiBg = "#eaff4a", hiText = "#0c2416", outline = "#14321f", maxW = 980,
+    radius = 14, alpha = 1, dimAlpha = 0.38, chipPadX = null, chipPadY = null, gap = null,
+  } = o;
+  const idx = activeChunkIndex(chunks, t);
+  if (idx < 0) return null;
+  const chunk = chunks[idx];
+  const words = chunk.words;
+  if (!words.length) return null;
+  const fs = fontSizeOf(font);
+  const padX = chipPadX ?? fs * 0.34;
+  const padY = chipPadY ?? fs * 0.2;
+  const chipGap = gap ?? fs * 0.16;
+  ctx.save();
+  ctx.font = font;
+  const spaceW = ctx.measureText(" ").width;
+  const adv = words.map(w => ctx.measureText(w.text).width);
+  const chipW = adv.map(w => w + padX * 2);
+  // Wrap chips into lines that fit maxW.
+  const lines = [];
+  let cur = [], curW = 0;
+  for (let i = 0; i < words.length; i++) {
+    const add = chipW[i] + (cur.length ? chipGap : 0);
+    if (cur.length && curW + add > maxW) { lines.push({ items: cur, width: curW }); cur = []; curW = 0; }
+    cur.push(i); curW += chipW[i] + (cur.length > 1 ? chipGap : 0);
+  }
+  if (cur.length) lines.push({ items: cur, width: curW });
+  const totalW = Math.max(...lines.map(l => l.width));
+  const scale = Math.min(1, maxW / Math.max(totalW, 1));
+  const chipH = fs * 1.02 + padY * 2;
+  const lineH = chipH * scale + chipGap;
+  const blockH = lines.length * lineH - chipGap * scale;
+  const pop = easeOut(clamp((t - (words[0].start - 0.05)) / 0.16));
+  const active = words.findIndex(w => t >= w.start - 0.04 && t < w.end + 0.04);
+  ctx.globalAlpha *= alpha * pop;
+  ctx.translate(0, (1 - pop) * 10);
+  let top = y - blockH / 2;
+  const scaledFont = fontWithSize(font, Math.max(10, Math.round(fs * scale)));
+  lines.forEach((line) => {
+    let cx = x - (line.width * scale) / 2;
+    line.items.forEach((wi) => {
+      const w = words[wi];
+      const cw = chipW[wi] * scale, ch = chipH * scale;
+      const isActive = wi === active;
+      const spoken = t >= w.start - 0.04;
+      ctx.save();
+      if (isActive) { ctx.shadowColor = "rgba(8,24,14,0.25)"; ctx.shadowBlur = 12; ctx.shadowOffsetY = 4; }
+      fillRR(ctx, cx, top, cw, ch, radius, isActive ? hiBg : bg);
+      ctx.restore();
+      rr(ctx, cx, top, cw, ch, radius); ctx.strokeStyle = outline; ctx.lineWidth = Math.max(2.5, fs * 0.055); ctx.stroke();
+      ctx.save();
+      if (!isActive && !spoken) ctx.globalAlpha *= dimAlpha;
+      boxText(ctx, w.text, cx, top, cw, ch, {
+        font: scaledFont, color: isActive ? hiText : color, align: "center", valign: "middle",
+        padX: Math.max(2, 3 * scale), padY: Math.max(2, 3 * scale), minSize: 8, maxLines: 1,
+      });
+      ctx.restore();
+      cx += cw + chipGap * scale;
+    });
+    top += lineH;
+  });
+  ctx.restore();
+  return chunk;
+}
+
+// --------------------------------------------------------------- inline captions
+// Plain sentence text with the active/key word boxed inline (no capsule).
+export function drawInlineCaptions(ctx, t, chunks, o = {}) {
+  const {
+    x = 540, y = 1700, font = "800 46px Inter8", color = "#ffffff", hiBg = "#3ee07a",
+    hiText = "#06130c", maxW = 960, alpha = 1, futureAlpha = 0.3, padX = 7, padY = 5,
+    radius = 9, align = "center", textShadow = null,
+  } = o;
+  const idx = activeChunkIndex(chunks, t);
+  if (idx < 0) return null;
+  const chunk = chunks[idx];
+  const words = chunk.words;
+  if (!words.length) return null;
+  ctx.save();
+  let fs = fontSizeOf(font);
+  ctx.font = fontWithSize(font, fs);
+  const spaceW = ctx.measureText(" ").width;
+  const mkLines = (size) => {
+    const f = fontWithSize(font, size);
+    const adv = words.map(w => measureInk(ctx, w.text, f, { align: "left" }).width);
+    const sp = spaceW * (size / fs);
+    const lines = []; let cur = [], curW = 0;
+    for (let i = 0; i < words.length; i++) {
+      const add = adv[i] + (cur.length ? sp : 0);
+      if (cur.length && curW + add > maxW) { lines.push({ items: cur, width: curW }); cur = []; curW = 0; }
+      cur.push(i); curW += adv[i] + (cur.length > 1 ? sp : 0);
+    }
+    if (cur.length) lines.push({ items: cur, width: curW });
+    return { lines, adv, sp, maxLineW: Math.max(...lines.map(l => l.width)) };
+  };
+  let lay = mkLines(fs);
+  if (lay.maxLineW > maxW) {
+    fs = Math.max(10, Math.floor(fs * (maxW / lay.maxLineW) * 0.99));
+    lay = mkLines(fs);
+  }
+  const active = words.findIndex(w => t >= w.start - 0.04 && t < w.end + 0.04);
+  const lineH = fs * 1.18;
+  const pop = easeOut(clamp((t - (words[0].start - 0.05)) / 0.16));
+  ctx.globalAlpha *= alpha * pop;
+  ctx.translate(0, (1 - pop) * 10);
+  const f = fontWithSize(font, fs);
+  const topLineY = y - ((lay.lines.length - 1) * lineH) / 2 + fs * 0.36;
+  lay.lines.forEach((line, li) => {
+    const ly = topLineY + li * lineH;
+    let cx = align === "left" ? x : x - line.width / 2;
+    line.items.forEach((wi) => {
+      const w = words[wi];
+      const aw = lay.adv[wi];
+      const isActive = wi === active;
+      const spoken = t >= w.start - 0.04;
+      ctx.save();
+      if (!isActive && !spoken) ctx.globalAlpha *= futureAlpha;
+      if (isActive) {
+        fillRR(ctx, cx - padX, ly - fs * 0.86 - padY, aw + padX * 2, fs * 1.12 + padY * 2, radius, hiBg);
+        text(ctx, w.text, cx, ly, { font: f, color: hiText });
+      } else {
+        text(ctx, w.text, cx, ly, { font: f, color, shadow: textShadow });
+      }
+      ctx.restore();
+      cx += aw + lay.sp;
+    });
+  });
+  ctx.restore();
+  return chunk;
 }
 export function paperNoise(ctx, W, H, alpha = 0.06) {
   // deterministic dotted grain (cheap)

@@ -22,7 +22,7 @@ tools/brand/brand_kit.py     # list / show / validate / new / set / export / imp
 |---|---|
 | `palette.backdrop.stops` + `scene_overrides` | page/composite radial backdrop gradient (`[center, 38%, 70%, edge]` hex stops), optional per-scene overrides (e.g. `problem`) |
 | `palette.primary` / `accent` / `highlight` | 3D rim/glow/platform accents, pills, badges, active caption word |
-| `palette.caption` | `style` (`pill` \| `outline` \| `highlight`), `bg`, `text`, `highlight_bg`, `highlight_text`, `outline` — the bottom karaoke captions |
+| `palette.caption` | `style` (`pill` \| `outline` \| `highlight` \| `chip` \| `inline`), `bg`, `text`, `highlight_bg`, `highlight_text`, `outline` — the bottom karaoke captions. `chip` = every word in its own outlined box (active word filled); `inline` = plain line with the active/key word boxed inline |
 | `palette.chat` | chat-UI mockup colours: header gradient, outgoing/incoming bubbles, wallpaper, ink |
 | `palette.surface` / `ink` | card backgrounds and primary text |
 | `typography` | display/UI font family + weight |
@@ -38,6 +38,9 @@ tools/brand/brand_kit.py     # list / show / validate / new / set / export / imp
 | `emerald-navy` | deep emerald + navy/amber problem scene, mint accent, outline captions |
 | `midnight-amber` | deep navy + amber/cyan, cinematic tech |
 | `warm-sand` | cream/sand + terracotta, dark pill captions |
+| `lime-pop` | bright lime gradient + deep green ink, chip-boxed word captions, chapter listicle / mascot explainers (`chapter_listicle_explainer`) |
+| `dark-tech` | deep navy studio, neon-green accents + red stamps, inline boxed-keyword captions, desktop workflow walkthroughs (`desktop_workflow_explainer`) |
+| `sky-road` | pale daytime sky + slate road, grass-green vehicles, inline dark-box captions, flat story stages (`flat_stage_story`) |
 | `berry-rose` | deep plum + rose/pink accents |
 
 Saved kits you create live in `brand-kits/<slug>/brand-kit.json` (optionally with a logo file in the same folder).
@@ -67,4 +70,4 @@ python3 tools/brand/brand_kit.py import acme-brand-kit.json --slug acme-dental
 - `slug` lowercase `[a-z0-9-]` 2–41 chars; `name`, `palette`, `voice`, `defaults` required.
 - `backdrop.stops` + any `scene_overrides` entries: ≥2 `#RRGGBB` colours.
 - Required colours: `primary`, `accent`, `surface`, `ink`, caption `text`/`highlight_bg`/`highlight_text`, chat `header_from`/`header_to`/`bubble_out`/`bubble_in`/`chat_bg`/`ink`.
-- `caption.style` ∈ `pill | outline | highlight`; `voice.provider` ∈ `elevenlabs | edge-tts | auto`; `defaults.aspect_ratio` ∈ `9:16 | 16:9 | 1:1`; `defaults.duration` 5–300 s; `channel_skin` ∈ `whatsapp | instagram | messenger | web | sms | generic`.
+- `caption.style` ∈ `pill | outline | highlight | chip | inline`; `voice.provider` ∈ `elevenlabs | edge-tts | auto`; `defaults.aspect_ratio` ∈ `9:16 | 16:9 | 1:1`; `defaults.duration` 5–300 s; `channel_skin` ∈ `whatsapp | instagram | messenger | web | sms | generic`.

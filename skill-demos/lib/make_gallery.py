@@ -21,10 +21,14 @@ DESCS = {
  "roblox_style_3d": ("9:16 · 60s", "Blocky articulated 3D characters, rich-vs-poor split screen, lock-in twist, bright game-like palette."),
  "zelva_parallax_story": ("9:16 · 60s", "2.5D ink-wash parallax layers, stormy lighthouse, keeper fire, dawn resolution, book-like captions."),
  "chat_flow_explainer": ("9:16 · 60s", "NEW generic chat-UI style: lime brand-kit studio, floating phone mockup, live calendar & deposit flow, karaoke captions, Comment READY CTA."),
+ "chapter_listicle_explainer": ("9:16 · 60s", "NEW lime-studio listicle: giant numbered badges, 2-line headlines, white card scenes with flat mascots, chip-boxed captions, 6-dot progress bar, Comment JOBS CTA."),
+ "desktop_workflow_explainer": ("9:16 · 60s", "NEW dark navy SaaS walkthrough: tilted red NEVER stamp, 5-chip stepper, laptop window with maps, audits, role-play score, price calculator & proposal, inline boxed captions."),
+ "flat_stage_story": ("9:16 · 60s", "NEW flat-vector sky-and-road story: drifting clouds, looping moving truck, pop-up comic cards (house, calendar, movers, 4-node map, quote), inline boxed captions, Comment MOVING CTA."),
 }
 POSTER_T = {"zackd_films_explainer": 7.0, "vox_style_explainer": 37.0, "cgp-grey-style": 15.0, "3d-map-explainer": 16.0, "all_answers_science": 33.0,
  "engineered_within_3d": 18.0, "fern_3d_documentary": 31.0, "minutephysics_explainer": 34.0, "paint_explainer": 22.0,
- "rick_clips_3d_explainer": 42.0, "roblox_style_3d": 33.0, "zelva_parallax_story": 44.0, "chat_flow_explainer": 30.5}
+ "rick_clips_3d_explainer": 42.0, "roblox_style_3d": 33.0, "zelva_parallax_story": 44.0, "chat_flow_explainer": 30.5,
+ "chapter_listicle_explainer": 23.0, "desktop_workflow_explainer": 27.0, "flat_stage_story": 34.5}
 
 def main():
     manifest = []
@@ -57,7 +61,7 @@ def main():
     </article>''')
     doc = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Skill Demos — 13 styles, 60 seconds each</title>
+<title>Skill Demos — 16 styles, 60 seconds each</title>
 <style>
 :root{{--bg:#07110d;--card:#0e1b16;--ink:#eaf6f0;--mut:#8fab9e;--acc:#2be3a4;}}
 *{{box-sizing:border-box}} body{{margin:0;background:radial-gradient(90% 60% at 50% 0%,#0f3a2d,#07110d 60%);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;padding:40px 28px 80px}}
@@ -73,7 +77,7 @@ details p{{margin:8px 0 0;line-height:1.5}} .sid{{display:inline-block;backgroun
 .dl{{display:inline-block;color:#04261c;background:var(--acc);font-weight:700;font-size:12.5px;text-decoration:none;padding:8px 12px;border-radius:9px}}
 footer{{max-width:1220px;margin:38px auto 0;color:var(--mut);font-size:12.5px;line-height:1.6}}
 </style></head><body>
-<header><div class="kicker">SKILL SHOWCASE · 13 STYLES</div><h1>13 skills. 13 videos. 60 seconds each.</h1>
+<header><div class="kicker">SKILL SHOWCASE · 16 STYLES</div><h1>16 skills. 16 videos. 60 seconds each.</h1>
 <p>One demo per video-production skill in this repo — titles and scripts generated for each style, voiceover by edge-tts, deterministic frame capture and −14 LUFS AAC audio. Watch them side by side to see what each skill produces.</p></header>
 <main class="grid">{''.join(cards)}</main>
 <footer>Generated demos · each MP4: 30 fps, H.264 High + AAC 192k, −14 LUFS · see <code>skill-demos/out/manifest.json</code> for titles &amp; scripts.</footer>
