@@ -6,6 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "out"
 (OUT / "posters").mkdir(parents=True, exist_ok=True)
+(OUT / "previews").mkdir(parents=True, exist_ok=True)
 
 DESCS = {
  "zackd_films_explainer": ("9:16 · 60s", "Clean 3D PBR studio, macro push-ins, pop-in 1–3 word captions, tactile foley."),
@@ -29,6 +30,27 @@ POSTER_T = {"zackd_films_explainer": 7.0, "vox_style_explainer": 37.0, "cgp-grey
  "engineered_within_3d": 18.0, "fern_3d_documentary": 31.0, "minutephysics_explainer": 34.0, "paint_explainer": 22.0,
  "rick_clips_3d_explainer": 42.0, "roblox_style_3d": 33.0, "zelva_parallax_story": 44.0, "chat_flow_explainer": 30.5,
  "chapter_listicle_explainer": 23.0, "desktop_workflow_explainer": 27.0, "flat_stage_story": 34.5}
+# Inline autoplay GIF previews (README-embeddable): per-skill clip start (5 s @ 10 fps).
+PREVIEW_T = {
+ "zackd_films_explainer": 23.5, "vox_style_explainer": 28.0, "cgp-grey-style": 34.5, "3d-map-explainer": 12.0,
+ "all_answers_science": 28.2, "engineered_within_3d": 17.0, "fern_3d_documentary": 26.5, "minutephysics_explainer": 36.0,
+ "paint_explainer": 33.0, "rick_clips_3d_explainer": 25.5, "roblox_style_3d": 28.2, "zelva_parallax_story": 24.5,
+ "chat_flow_explainer": 25.5, "chapter_listicle_explainer": 21.0, "desktop_workflow_explainer": 26.0, "flat_stage_story": 40.2,
+}
+PREVIEW_SEC = 5
+
+def build_preview(skill, mp4, gif):
+    """5 s muted autoplay loop (GIF) for inline README/gallery embeds (kept ~0.1–1.2 MB)."""
+    width = 480 if "16:9" in DESCS.get(skill, ("", ""))[0] else 360
+    def render(fps, colors):
+        vf = (f"fps={fps},scale={width}:-2:flags=lanczos,split[s0][s1];"
+              f"[s0]palettegen=max_colors={colors}:stats_mode=diff[p];"
+              f"[s1][p]paletteuse=dither=bayer:bayer_scale=3:diff_mode=rectangle")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", str(PREVIEW_T.get(skill, 28.0)),
+                        "-t", str(PREVIEW_SEC), "-i", str(mp4), "-vf", vf, "-loop", "0", str(gif)], check=True)
+    render(10, 160)
+    if gif.stat().st_size > 1_200_000:
+        render(8, 96)
 
 def main():
     manifest = []
@@ -38,19 +60,27 @@ def main():
         tl = json.loads((Path(d).parent / "audio" / "timings.json").read_text())
         mp4 = OUT / f"{skill}-60s.mp4"
         poster = OUT / "posters" / f"{skill}.jpg"
-        if mp4.is_file():
+        preview = OUT / "previews" / f"{skill}.gif"
+        has_mp4 = mp4.is_file()
+        if has_mp4:
             subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", str(POSTER_T.get(skill, 30)), "-i", str(mp4), "-frames:v", "1", "-q:v", "3", str(poster)], check=True)
+            build_preview(skill, mp4, preview)
         fmt, desc = DESCS.get(skill, ("", ""))
         manifest.append({"skill": skill, "title": sc["title"], "format": fmt, "description": desc, "duration": tl["duration"],
                          "voice": tl["voice"], "video": f"{skill}-60s.mp4", "poster": f"posters/{skill}.jpg",
+                         "preview": f"previews/{skill}.gif", "has_video": has_mp4,
                          "script": [{"id": s["id"], "text": s["text"]} for s in sc["scenes"]]})
     (OUT / "manifest.json").write_text(json.dumps(manifest, indent=2))
     cards = []
     for m in manifest:
         script_html = "".join(f'<p><span class="sid">{html.escape(s["id"])}</span> {html.escape(s["text"])}</p>' for s in m["script"])
+        if m.get("has_video"):
+            media = f'<video controls preload="metadata" poster="{m["poster"]}" src="{m["video"]}"></video>'
+        else:
+            media = f'<img class="preview" src="{m["preview"]}" alt="{html.escape(m["title"])} preview">'
         cards.append(f'''
     <article class="card">
-      <video controls preload="metadata" poster="{m['poster']}" src="{m['video']}"></video>
+      {media}
       <div class="meta">
         <div class="tag">{html.escape(m['skill'])} <span>{html.escape(m['format'])}</span></div>
         <h2>{html.escape(m['title'])}</h2>
@@ -69,7 +99,7 @@ header{{max-width:1220px;margin:0 auto 34px}} .kicker{{color:var(--acc);font-wei
 h1{{font-size:38px;margin:8px 0 10px;letter-spacing:-1px}} header p{{color:var(--mut);max-width:820px;line-height:1.55;margin:0}}
 .grid{{max-width:1220px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:20px}}
 .card{{background:var(--card);border:1px solid rgba(255,255,255,.09);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 20px 50px rgba(0,0,0,.35)}}
-.card video{{width:100%;aspect-ratio:9/16;object-fit:contain;background:#020706;display:block}}
+.card video,.card img.preview{{width:100%;aspect-ratio:9/16;object-fit:contain;background:#020706;display:block}}
 .meta{{padding:16px 16px 18px}} .tag{{color:var(--acc);font-weight:700;font-size:12px;letter-spacing:.4px}} .tag span{{color:var(--mut);font-weight:500;margin-left:6px}}
 h2{{font-size:19px;line-height:1.25;margin:8px 0 8px}} .desc{{color:#bcd2c7;font-size:13.5px;line-height:1.5;margin:0 0 12px}}
 details{{font-size:12.5px;color:var(--mut);background:rgba(255,255,255,.04);border-radius:10px;padding:10px 12px;margin-bottom:12px}} summary{{cursor:pointer;font-weight:600;color:#cfe4da}}

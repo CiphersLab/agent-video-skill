@@ -8,6 +8,8 @@
     "voice": "en-US-BrianNeural",
     "video": "3d-map-explainer-60s.mp4",
     "poster": "posters/3d-map-explainer.jpg",
+    "preview": "previews/3d-map-explainer.gif",
+    "has_video": true,
     "script": [
       {
         "id": "hook",
@@ -36,6 +38,8 @@
     "voice": "en-US-GuyNeural",
     "video": "all_answers_science-60s.mp4",
     "poster": "posters/all_answers_science.jpg",
+    "preview": "previews/all_answers_science.gif",
+    "has_video": true,
     "script": [
       {
         "id": "hook",
@@ -64,6 +68,8 @@
     "voice": "en-GB-RyanNeural",
     "video": "cgp-grey-style-60s.mp4",
     "poster": "posters/cgp-grey-style.jpg",
+    "preview": "previews/cgp-grey-style.gif",
+    "has_video": true,
     "script": [
       {
         "id": "hook",
@@ -92,6 +98,8 @@
     "voice": "en-US-AndrewNeural",
     "video": "chapter_listicle_explainer-60s.mp4",
     "poster": "posters/chapter_listicle_explainer.jpg",
+    "preview": "previews/chapter_listicle_explainer.gif",
+    "has_video": true,
     "script": [
       {
         "id": "hook",
@@ -136,6 +144,8 @@
     "voice": "en-US-AndrewNeural",
     "video": "chat_flow_explainer-60s.mp4",
     "poster": "posters/chat_flow_explainer.jpg",
+    "preview": "previews/chat_flow_explainer.gif",
+    "has_video": true,
     "script": [
       {
         "id": "hook",
@@ -168,6 +178,8 @@
     "voice": "en-US-AndrewNeural",
     "video": "desktop_workflow_explainer-60s.mp4",
     "poster": "posters/desktop_workflow_explainer.jpg",
+    "preview": "previews/desktop_workflow_explainer.gif",
+    "has_video": true,
     "script": [
       {
         "id": "hook",
@@ -208,6 +220,8 @@
     "voice": "en-US-BrianNeural",
     "video": "engineered_within_3d-60s.mp4",
     "poster": "posters/engineered_within_3d.jpg",
+    "preview": "previews/engineered_within_3d.gif",
+    "has_video": true,
     "script": [
       {
         "id": "hook",
@@ -236,6 +250,8 @@
     "voice": "en-US-AndrewNeural",
     "video": "fern_3d_documentary-60s.mp4",
     "poster": "posters/fern_3d_documentary.jpg",
+    "preview": "previews/fern_3d_documentary.gif",
+    "has_video": true,
     "script": [
       {
         "id": "hook",
@@ -264,6 +280,8 @@
     "voice": "en-US-AndrewNeural",
     "video": "flat_stage_story-60s.mp4",
     "poster": "posters/flat_stage_story.jpg",
+    "preview": "previews/flat_stage_story.gif",
+    "has_video": true,
     "script": [
       {
         "id": "hook",
@@ -300,6 +318,8 @@
     "voice": "en-US-BrianNeural",
     "video": "minutephysics_explainer-60s.mp4",
     "poster": "posters/minutephysics_explainer.jpg",
+    "preview": "previews/minutephysics_explainer.gif",
+    "has_video": true,
     "script": [
       {
         "id": "hook",
@@ -328,6 +348,8 @@
     "voice": "en-US-GuyNeural",
     "video": "paint_explainer-60s.mp4",
     "poster": "posters/paint_explainer.jpg",
+    "preview": "previews/paint_explainer.gif",
+    "has_video": true,
     "script": [
       {
         "id": "hook",
@@ -360,6 +382,8 @@
     "voice": "en-US-AriaNeural",
     "video": "rick_clips_3d_explainer-60s.mp4",
     "poster": "posters/rick_clips_3d_explainer.jpg",
+    "preview": "previews/rick_clips_3d_explainer.gif",
+    "has_video": true,
     "script": [
       {
         "id": "hook",
@@ -388,6 +412,8 @@
     "voice": "en-US-JennyNeural",
     "video": "roblox_style_3d-60s.mp4",
     "poster": "posters/roblox_style_3d.jpg",
+    "preview": "previews/roblox_style_3d.gif",
+    "has_video": true,
     "script": [
       {
         "id": "hook",
@@ -416,6 +442,8 @@
     "voice": "en-US-AriaNeural",
     "video": "vox_style_explainer-60s.mp4",
     "poster": "posters/vox_style_explainer.jpg",
+    "preview": "previews/vox_style_explainer.gif",
+    "has_video": true,
     "script": [
       {
         "id": "hook",
@@ -444,6 +472,8 @@
     "voice": "en-US-AndrewNeural",
     "video": "zackd_films_explainer-60s.mp4",
     "poster": "posters/zackd_films_explainer.jpg",
+    "preview": "previews/zackd_films_explainer.gif",
+    "has_video": true,
     "script": [
       {
         "id": "hook",
@@ -472,6 +502,8 @@
     "voice": "en-GB-SoniaNeural",
     "video": "zelva_parallax_story-60s.mp4",
     "poster": "posters/zelva_parallax_story.jpg",
+    "preview": "previews/zelva_parallax_story.gif",
+    "has_video": true,
     "script": [
       {
         "id": "hook",

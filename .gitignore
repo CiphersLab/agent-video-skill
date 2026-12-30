@@ -38,11 +38,13 @@ templates/skill-project/out/
 templates/skill-project/qa/
 templates/skill-project/approval.json
 
-# Keep demo posters/gallery/manifest in git (small previews)
+# Keep demo posters/previews/gallery/manifest in git (small previews)
 !skill-demos/out/gallery.html
 !skill-demos/out/manifest.json
 !skill-demos/out/posters/
 !skill-demos/out/posters/*.jpg
+!skill-demos/out/previews/
+!skill-demos/out/previews/*.gif
 
 # Per-project generated output (VO WAVs already ignored via *.wav)
 # generated demo audio reports/stems

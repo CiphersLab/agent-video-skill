@@ -10,7 +10,7 @@ A ready-to-clone toolkit for producing short-form animated videos with an AI cod
 - 📝 **Optional text storyboard gate (default No):** at intake the agent asks if the user wants to review the scene visuals as editable text first — cheap wording/prop/camera changes before any graphics are made (`VISUAL_TREATMENT.md`).
 - 📣 **Optional social posting pack:** the agent also asks whether you need a post caption, description and/or hashtags for publishing — drafted, editable and saved as `social-posting.md` alongside the MP4 (`SOCIAL_POSTING.md`).
 - ⚡ **Deterministic rendering:** code-built scenes, word-timed captions, headless-Chrome or native Canvas capture, FFmpeg master at −14 LUFS.
-- 🎬 **16 demo videos (60 s each):** one complete example for 16 explainer/ad/story styles; the `cartoon_story_2d` skill ships with the full workflow + OpenRouter tooling (its demo needs an OpenRouter key).
+- 🎬 **16 demo videos (60 s each):** one complete example for 16 explainer/ad/story styles — see the inline autoplay previews below; the `cartoon_story_2d` skill ships with the full workflow + OpenRouter tooling (its demo needs an OpenRouter key).
 - 🖼 **Real photos in chat flows:** `chat_flow_explainer` can now use user-supplied or AI-generated images (photo stickers, chat image messages, AI-image callouts, problem cards, end-card photo clusters) via a dry-run/approval-gated OpenRouter pipeline and an offline Pillow prep tool.
 
 > **Note:** the `zackd`/`vox`/`cgp-grey`/`fern`/`zelva`/`minutephysics`/`paint`/`rick-clips`/`roblox`/`3d-map`/`all-answers`/`engineered-within` names describe visual styles inspired by popular video formats. This project is not affiliated with or endorsed by those creators.
@@ -40,6 +40,21 @@ Every skill lives in `skills/<name>/SKILL.md` and follows the same 4-step / 6-st
 | [`chapter_listicle_explainer`](skills/chapter_listicle_explainer/SKILL.md) | 9:16 vertical | **NEW.** Lime-studio numbered listicle: giant extruded number badges (`01`–`06`), bold 2-line chapter headlines, white card scenes with flat-vector mascots & outlined phone UI, chip-boxed captions with active-lime fill, uppercase section strips, 6-dot progress bar, "Comment JOBS" end card |
 | [`desktop_workflow_explainer`](skills/desktop_workflow_explainer/SKILL.md) | 9:16 vertical | **NEW.** Dark navy SaaS workflow walkthrough: red tilted NEVER stamp hook, persistent 5-chip stepper (done = neon green), white headline chip + green number square, laptop window staging process maps, website audits, role-play call scoring, price calculators & proposals, inline boxed captions, "Comment STACK" end card |
 | [`flat_stage_story`](skills/flat_stage_story/SKILL.md) | 9:16 vertical | **NEW.** Flat-vector sky-and-road comic story: pale-blue sky, drifting clouds, city silhouette, slate road with looping cartoon moving truck, pop-up white comic cards (house, calendar, movers, 4-node map, quote + approval phone), green step badges, inline boxed captions, "Comment MOVING" end card |
+
+---
+
+## 🎬 Watch the demos (inline previews)
+
+Every tile below is a **5-second looping GIF preview** that autoplays right in this README (no download or click needed). Click a preview to open the full-size clip, or click the skill name for its full style bible. The complete 60 s MP4s are rendered locally (see [Demo gallery](#5-demo-gallery--16-skills--60-s)) and every clip is generated from code — scripts and visuals live in [`skill-demos/demos/`](skill-demos/demos/).
+
+| | | | |
+|---|---|---|---|
+| <a href="skill-demos/out/previews/zackd_films_explainer.gif"><img src="skill-demos/out/previews/zackd_films_explainer.gif" width="210" alt="zackd_films_explainer demo preview"></a><br>**[zackd_films_explainer](skills/zackd_films_explainer/SKILL.md)** · 9:16<br>What Happens If You Never Brush Your Teeth? | <a href="skill-demos/out/previews/vox_style_explainer.gif"><img src="skill-demos/out/previews/vox_style_explainer.gif" width="210" alt="vox_style_explainer demo preview"></a><br>**[vox_style_explainer](skills/vox_style_explainer/SKILL.md)** · 16:9<br>Why Airplane Seats Keep Getting Smaller | <a href="skill-demos/out/previews/cgp-grey-style.gif"><img src="skill-demos/out/previews/cgp-grey-style.gif" width="210" alt="cgp-grey-style demo preview"></a><br>**[cgp-grey-style](skills/cgp-grey-style/SKILL.md)** · 16:9<br>Why Airport Codes Make No Sense | <a href="skill-demos/out/previews/3d-map-explainer.gif"><img src="skill-demos/out/previews/3d-map-explainer.gif" width="210" alt="3d-map-explainer demo preview"></a><br>**[3d-map-explainer](skills/3d-map-explainer/SKILL.md)** · 9:16<br>The Tiny Island That Sold Its Own Ground |
+| <a href="skill-demos/out/previews/all_answers_science.gif"><img src="skill-demos/out/previews/all_answers_science.gif" width="210" alt="all_answers_science demo preview"></a><br>**[all_answers_science](skills/all_answers_science/SKILL.md)** · 9:16<br>The Three-Door Problem (Why Switching Wins) | <a href="skill-demos/out/previews/engineered_within_3d.gif"><img src="skill-demos/out/previews/engineered_within_3d.gif" width="210" alt="engineered_within_3d demo preview"></a><br>**[engineered_within_3d](skills/engineered_within_3d/SKILL.md)** · 9:16<br>How a Ballpoint Pen Actually Works | <a href="skill-demos/out/previews/fern_3d_documentary.gif"><img src="skill-demos/out/previews/fern_3d_documentary.gif" width="210" alt="fern_3d_documentary demo preview"></a><br>**[fern_3d_documentary](skills/fern_3d_documentary/SKILL.md)** · 16:9<br>The $81 Million Heist That Began With a Printer | <a href="skill-demos/out/previews/minutephysics_explainer.gif"><img src="skill-demos/out/previews/minutephysics_explainer.gif" width="210" alt="minutephysics_explainer demo preview"></a><br>**[minutephysics_explainer](skills/minutephysics_explainer/SKILL.md)** · 16:9<br>The Two-Fuse 45-Minute Timer |
+| <a href="skill-demos/out/previews/paint_explainer.gif"><img src="skill-demos/out/previews/paint_explainer.gif" width="210" alt="paint_explainer demo preview"></a><br>**[paint_explainer](skills/paint_explainer/SKILL.md)** · 16:9<br>3 Heists Ruined by Tiny Mistakes | <a href="skill-demos/out/previews/rick_clips_3d_explainer.gif"><img src="skill-demos/out/previews/rick_clips_3d_explainer.gif" width="210" alt="rick_clips_3d_explainer demo preview"></a><br>**[rick_clips_3d_explainer](skills/rick_clips_3d_explainer/SKILL.md)** · 9:16<br>Why Rome Had Traffic Jams 2,000 Years Ago | <a href="skill-demos/out/previews/roblox_style_3d.gif"><img src="skill-demos/out/previews/roblox_style_3d.gif" width="210" alt="roblox_style_3d demo preview"></a><br>**[roblox_style_3d](skills/roblox_style_3d/SKILL.md)** · 9:16<br>Rich Side vs Poor Side: School Lock-In Showdown | <a href="skill-demos/out/previews/zelva_parallax_story.gif"><img src="skill-demos/out/previews/zelva_parallax_story.gif" width="210" alt="zelva_parallax_story demo preview"></a><br>**[zelva_parallax_story](skills/zelva_parallax_story/SKILL.md)** · 9:16<br>The Lighthouse Keeper Who Saved Three Ships Without a Lamp |
+| <a href="skill-demos/out/previews/chat_flow_explainer.gif"><img src="skill-demos/out/previews/chat_flow_explainer.gif" width="210" alt="chat_flow_explainer demo preview"></a><br>**[chat_flow_explainer](skills/chat_flow_explainer/SKILL.md)** · 9:16<br>How Dental Clinics Book Patients on WhatsApp with an AI Agent 🦷🤖 | <a href="skill-demos/out/previews/chapter_listicle_explainer.gif"><img src="skill-demos/out/previews/chapter_listicle_explainer.gif" width="210" alt="chapter_listicle_explainer demo preview"></a><br>**[chapter_listicle_explainer](skills/chapter_listicle_explainer/SKILL.md)** · 9:16<br>6 Jobs an AI Agent Can Do in Your Restaurant | <a href="skill-demos/out/previews/desktop_workflow_explainer.gif"><img src="skill-demos/out/previews/desktop_workflow_explainer.gif" width="210" alt="desktop_workflow_explainer demo preview"></a><br>**[desktop_workflow_explainer](skills/desktop_workflow_explainer/SKILL.md)** · 9:16<br>Never Sell an Automation Until You Add These 5 Free Skills | <a href="skill-demos/out/previews/flat_stage_story.gif"><img src="skill-demos/out/previews/flat_stage_story.gif" width="210" alt="flat_stage_story demo preview"></a><br>**[flat_stage_story](skills/flat_stage_story/SKILL.md)** · 9:16<br>Sell This Move-Out System to a Moving Company for $2,500 |
+
+> Previews are 5 s loops at 10 fps (360–480 px wide) so the README stays light; full videos are 60 s at 1080×1920 / 1920×1080, 30 fps.
 
 ---
 
@@ -212,17 +227,18 @@ Starter art packs in `art-packs/_presets/`: **generic-neutral** (default, no reg
 
 `skill-demos/` contains a fast native-Canvas renderer (`@napi-rs/canvas`) that produced one 60 s demo per skill with **edge-tts** voiceovers, each with an original title + script.
 
-- Open **`skill-demos/out/gallery.html`** in a browser (posters, titles, scripts, and downloadable MP4s when present).
+- **Inline previews in this README:** `skill-demos/out/previews/<skill>.gif` — 5 s autoplay loops (360–480 px, 10 fps) embedded above so demos play directly on GitHub with no download. Generated from the MP4s by `make_gallery.py`.
+- Open **`skill-demos/out/gallery.html`** in a browser (posters/GIF previews, titles, scripts, and downloadable MP4s when present — cards fall back to the GIF preview when the local MP4 is missing).
 - Every project you generate with a skill follows its Stage 5 browser preview + approval contract (play/pause, scrubber, scene jumps, brand-kit/theme picker, Save as brand kit, ✓ Approve → render command).
-- Manifest with titles/scripts: `skill-demos/out/manifest.json`.
-- The MP4s are excluded from git by default (to keep the repo light). Regenerate them locally:
+- Manifest with titles/scripts/preview paths: `skill-demos/out/manifest.json`.
+- The MP4s are excluded from git by default (to keep the repo light); the small **GIF previews, posters, manifest and gallery are committed**. Regenerate everything locally:
 
 ```bash
 cd skill-demos
 npm install                                   # @napi-rs/canvas
 python3 lib/build_audio.py                    # edge-tts VO + procedural mix for all 16 (-14 LUFS)
 python3 lib/render_all.py                     # render 16 × 1800 frames → out/<skill>-60s.mp4
-python3 lib/make_gallery.py                   # rebuild posters + manifest + gallery.html
+python3 lib/make_gallery.py                   # rebuild posters + GIF previews + manifest + gallery.html
 ```
 
 | # | Skill | Title | Format |
@@ -281,7 +297,7 @@ skill-demos/                  native Canvas demo engine + 16 demos (scripts, aud
   lib/                        gen_vo.py, mix.py (wrapper → tools/audio/mix.py), render.mjs, draw/kit helpers, render_all.py
   demos/<skill>/              script.json, visual.mjs, audio/(timings.json, mix.wav, scene wavs)
   assets/fonts/               bundled Inter font + SIL OFL license
-  out/                        gallery.html, manifest.json, posters/, rendered MP4s (git-ignored)
+  out/                        gallery.html, manifest.json, posters/, previews/ (inline GIFs), rendered MP4s (git-ignored)
 TTS_PROVIDERS.md              TTS provider contract, voice ID usage, alignment mapping
 AUDIO.md                      shared audio engine: presets, procedural / licensed music, ducking, stems, audio QA
 VISUAL_TREATMENT.md           optional text scene-visual storyboard step (asked at intake, default No)
