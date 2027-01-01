@@ -25,7 +25,7 @@ A self-contained, end-to-end production lineup built on **Vite + Canvas/SVG flat
 | **Google Chrome / Chromium** | System browser or Playwright/Puppeteer Chromium — headless 1080×1920 capture |
 | **`yt-dlp`** | Pulling reference keyframes/metadata for Step 1 (skip if reference files are already local) |
 
-> 🎙️ **TTS provider policy:** ElevenLabs is the default — see `TTS_PROVIDERS.md` and `tools/tts/vo.py`. Never hard-code keys or invent a voice id; ask for `--voice-id` / `ELEVENLABS_VOICE_ID` and only fall back to `edge-tts` with explicit approval.
+> 🎙️ **TTS provider policy:** ElevenLabs is the default — see `TTS_PROVIDERS.md` and `tools/tts/vo.py`. Never hard-code keys or invent a voice id; ask for `--voice-id` / `ELEVENLABS_VOICE_ID` and only fall back to `edge-tts` with explicit approval. For `edge-tts`, pick a voice from the offline gallery (`python3 tools/tts/voices.py build` → `voice-gallery/index.html`) or catalog (`voices.py list/resolve`); a gallery/`voices.py select` choice is explicit approval — see `VOICES.md`.
 > 🎵 **Music & mix engine:** shared `tools/audio/mix.py` — warm story underscore with VO ducking and `-14 LUFS` mastering (`AUDIO.md`).
 
 ### ✅ 0.4 Install & Readiness Report
@@ -58,7 +58,7 @@ The user can describe their idea in their own words, paste an existing script, o
 1. **Idea / topic:** what service or system is being sold, to whom (the buyer/niche), the price/payoff, and the 3–5 pitch beats (problem → gap → fix → close).
 2. **Video duration:** dynamic by default — measured from TTS speech plus scene holds; this style's default target is **~60s** (valid 30–90s). If the user fixes a runtime and a verbatim script overruns it, report the measured length and ask — never edit silently.
 3. **Aspect ratio & resolution:** `9:16` (`1080×1920`) is the **default**; `16:9` and `1:1` are supported by re-laying out the stage (road stays at the bottom, cards re-flow).
-4. **Voice, language & voice id:** confirm language/accent; ElevenLabs is the default (ask for voice id / `ELEVENLABS_VOICE_ID`; `tools/tts/vo.py --list-voices`). Use `edge-tts` only with approval. Never invent a voice id.
+4. **Voice, language & voice id:** confirm language/accent; ElevenLabs is the default (ask for voice id / `ELEVENLABS_VOICE_ID`; `tools/tts/vo.py --list-voices`). Use `edge-tts` only with approval. Never invent a voice id. For edge-tts, listen in the offline gallery (`voice-gallery/index.html`, built by `python3 tools/tts/voices.py build`) or resolve/list voices with `voices.py`, then save with `voices.py select <voice> --project .` (`--brand <slug>` / `--default` also supported); see `VOICES.md`.
 5. **Brand kit (theme, captions, voice):** offer existing kits in `brand-kits/` plus presets — **`sky-road` (default for this style)**, `lime-pop`, `dark-tech`, `lime-studio`, `emerald-navy`, `midnight-amber`, `warm-sand`, `berry-rose` — or build a custom kit from the user's brand colours. A kit stores sky/road stops, accent/highlight, **caption style + colours**, logo/fonts, voice, audio vibe, CTA keyword. See `BRAND_KITS.md`.
 6. **Text scene-visual preview (optional — default No):** ask “Do you want to review the planned scene visuals as written text before I build graphics? **No (default) / Yes**.” If Yes, produce the treatment (`2.5` + `VISUAL_TREATMENT.md`) after the script and wait for approval before any graphics/voiceover.
 7. **Social posting pack (optional — ask):** post caption / longer description / hashtags (or none) — see `2.6` and `SOCIAL_POSTING.md`. Never invent stats or auto-post.

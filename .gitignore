@@ -29,6 +29,10 @@ __pycache__/
 *.flac
 **/audio/.tts_cache/
 **/.openrouter-cache/
+
+# Edge voice gallery (generated previews + HTML) and local repo-wide default voice
+voice-gallery/
+tools/tts/voice-default.json
 **/imagegen-log.jsonl
 skill-demos/qa/
 skill-demos/out/*.mp4

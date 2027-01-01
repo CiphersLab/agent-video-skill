@@ -40,6 +40,9 @@ npm run qa
 python3 ../../tools/tts/vo.py --input scenes.json --out-dir audio --rate +15% --voice-id <id>
 #    -> audio/timings_raw.json + scene WAVs; the app picks it up automatically
 #    (without it the starter uses clearly-labelled estimated timings)
+#    Edge TTS voice: browse ../../voice-gallery/index.html (voices.py build), then
+#    python3 ../../tools/tts/voices.py select <voice> --project .   # writes project.json edge_voice
+#    and re-run vo.py without --edge-voice; see ../../VOICES.md
 
 # 4. Mix + master the soundtrack with the shared audio engine (procedural bed or licensed track)
 python3 ../../tools/audio/mix.py --dir . --style warm-ambient
@@ -49,7 +52,7 @@ python3 ../../tools/audio/mix.py --dir . --style warm-ambient
 node scripts/render.mjs --brand=<slug> && npm run encode
 ```
 
-Requirements: Node 18+, system Chrome/Chromium (or `CHROME_PATH=/path/to/chrome`), `ffmpeg` + `ffprobe` on PATH. For real voiceover, `tools/tts/vo.py` needs `ELEVENLABS_API_KEY` + a voice id (or user-approved `--provider edge-tts`).
+Requirements: Node 18+, system Chrome/Chromium (or `CHROME_PATH=/path/to/chrome`), `ffmpeg` + `ffprobe` on PATH. For real voiceover, `tools/tts/vo.py` needs `ELEVENLABS_API_KEY` + a voice id (or a user-approved / gallery-selected `edge-tts` voice on `project.json`; see [`VOICES.md`](../../VOICES.md)).
 
 For the full audio master expected by `encode.mjs`, run the shared audio engine: `python3 ../../tools/audio/mix.py --dir . --style warm-ambient` (or `--music audio/music/bed.mp3` to swap in a licensed track, `--stems full` for stems). It writes `audio/mix.wav` (48 kHz stereo, −14 LUFS, TP ≤ −1.5 dBFS), `audio/audio_report.json` and optional stems. Without `audio/mix.wav`, `encode.mjs` produces a verified **silent** MP4 and says so. See [`AUDIO.md`](../../AUDIO.md) for presets, the external-music path and the audio QA thresholds.
 

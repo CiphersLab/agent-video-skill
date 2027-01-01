@@ -8,6 +8,7 @@
   "language": "en",
   "tts_provider": "elevenlabs",
   "elevenlabs_voice_id": null,
+  "edge_voice": null,
   "brand_kit": "lime-studio",
   "cta_keyword": "READY",
   "visual_text_preview": false,

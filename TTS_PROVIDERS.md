@@ -1,11 +1,20 @@
 # TTS Providers — ElevenLabs (default) + edge-tts fallback
 
-All 12 video-production skills in `skills/` share one voiceover toolkit:
+All 17 video-production skills in `skills/` share one voiceover toolkit:
 
 ```
 tools/tts/vo.py            # unified CLI + Python API
-tools/tts/test_tts.py      # offline tests (mock ElevenLabs API + alignment mapping)
+tools/tts/voices.py        # edge-tts catalog, preview builder, offline gallery + selection
+tools/tts/edge_voices.json # committed catalog snapshot (309 voices)
+tools/tts/test_tts.py      # offline tests (mock ElevenLabs API + precedence + alignment)
+tools/tts/test_voices.py   # offline tests (catalog, previews, gallery, selection)
 ```
+
+**Choosing an edge-tts voice:** open `voice-gallery/index.html` (built by
+`python3 tools/tts/voices.py build`) to listen to every voice, or use
+`voices.py resolve` / `list`. See [`VOICES.md`](VOICES.md) for the gallery,
+aliases, previews and every persistence option. A voice chosen there (or saved
+via `voices.py select`) counts as explicit user approval of edge-tts.
 
 It replaces the old project-specific `edge-tts` scripts and outputs the **same `timings_raw.json` contract** every skill's Stage 2/3 pipeline already consumes, so no visual timeline changes are needed.
 
@@ -16,10 +25,12 @@ It replaces the old project-specific `edge-tts` scripts and outputs the **same `
    - CLI `--voice-id <id>` (highest priority)
    - or per-project env var `ELEVENLABS_VOICE_ID`
    - or `"voice_id"` inside the project's `scenes.json`
+   - or `elevenlabs_voice_id` in the sibling `project.json` / `voice.voice_id` in its brand kit
    - if none is set, the tool stops and tells you to set `ELEVENLABS_VOICE_ID`, pass `--voice-id`, or run `--list-voices`.
 3. **API key:** `ELEVENLABS_API_KEY` (environment variable or git-ignored `.env`). Never write the key into a skill, project file, log or commit.
-4. **If `ELEVENLABS_API_KEY` is missing:** ask the user whether to export the key, or approve the free fallback `--provider edge-tts` / `--fallback`. Do not silently switch providers.
+4. **If `ELEVENLABS_API_KEY` is missing:** ask the user whether to export the key, or approve the free fallback `--provider edge-tts` / `--fallback`. Do not silently switch providers. The user's explicit gallery/`voices.py select` choice of an edge-tts voice is that approval.
 5. **Cost/consent:** ElevenLabs consumes account characters. The CLI prints the character count and caches every scene by hash in `<out-dir>/.tts_cache/`, so re-runs do not re-bill unchanged scenes.
+6. **Edge-tts voices are catalog IDs:** canonical edge-tts ShortName (e.g. `en-US-AndrewNeural`) or a gallery alias (`andrew`) resolved to the canonical ID. See [`VOICES.md`](VOICES.md).
 
 ## Quick start
 
@@ -35,10 +46,15 @@ python3 tools/tts/vo.py --list-voices
 # 3. Synthesize a script (writes <out-dir>/scene*.wav + timings_raw.json)
 python3 tools/tts/vo.py --input scenes.json --out-dir audio --rate +15%
 
+# Browse 309 edge-tts voices by ear, then pick one
+python3 tools/tts/voices.py build                 # all previews + voice-gallery/index.html
+python3 tools/tts/voices.py select andrew --project .
+python3 tools/tts/vo.py --input scenes.json --out-dir audio   # uses the project's edge voice
+
 # Free fallback (edge-tts, needs `pip install edge-tts`)
-python3 tools/tts/vo.py --input scenes.json --out-dir audio --provider edge-tts --rate +15%
+python3 tools/tts/vo.py --input scenes.json --out-dir audio --provider edge-tts --edge-voice swara --rate +15%
 # Or: ElevenLabs first, automatic edge-tts fallback on missing key / API failure
-python3 tools/tts/vo.py --input scenes.json --out-dir audio --fallback
+python3 tools/tts/vo.py --input scenes.json --out-dir audio --fallback --edge-voice andrew
 ```
 
 ### `scenes.json` input
@@ -48,6 +64,8 @@ python3 tools/tts/vo.py --input scenes.json --out-dir audio --fallback
   "voice_id": "21m00Tcm4TlvDq8ikWAM",
   "model_id": "eleven_multilingual_v2",
   "rate": "+15%",
+  "provider": "edge-tts",
+  "edge_voice": "en-US-AndrewNeural",
   "scenes": [
     { "id": "hook",    "text": "Imagine your dental clinic is losing A E D one thousand every single week." },
     { "id": "problem", "text": "Let's say a routine teeth scaling and polishing appointment brings in ..." }
@@ -76,15 +94,29 @@ A plain list `[{ "id": "hook", "text": "..." }, ...]` is also accepted. Any scen
 --stability 0.5 --similarity 0.75 --style 0.0 [--no-speaker-boost]
 --speed 1.15           explicit ElevenLabs speed; otherwise derived from --rate
 --rate +15%            edge-tts rate / ElevenLabs speed mapping
---edge-voice NAME      edge-tts voice (default $EDGE_VOICE or en-US-AndrewNeural)
+--edge-voice NAME      edge-tts voice ID or gallery alias (default resolved from
+                       scenes.json › project.json › brand kit › repo default › $EDGE_VOICE › en-US-AndrewNeural)
 --gap 0.18             silence gap inserted between scenes (seconds)
---fallback             allow edge-tts fallback if ElevenLabs fails
---provider elevenlabs|edge-tts|auto
+--fallback             allow edge-tts fallback if ElevenLabs fails (keeps ElevenLabs primary)
+--provider elevenlabs|edge-tts|auto   (default resolved from scenes.json › project.json › brand kit › repo default › $TTS_PROVIDER › elevenlabs)
 --no-cache             disable <out-dir>/.tts_cache
 --env-file PATH        load KEY=VALUE pairs (default: ./.env and input-dir/.env)
 ```
 
-Env vars: `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID`, `ELEVENLABS_MODEL_ID`, `ELEVENLABS_OUTPUT_FORMAT`, `ELEVENLABS_API_BASE`, `EDGE_VOICE`.
+Env vars: `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID`, `ELEVENLABS_MODEL_ID`, `ELEVENLABS_OUTPUT_FORMAT`, `ELEVENLABS_API_BASE`, `EDGE_VOICE`, `TTS_PROVIDER`.
+
+**Persistence / precedence:** `voices.py select <voice> --project DIR` writes
+`tts_provider` + `edge_voice` to `project.json` and `provider` + `edge_voice` to
+`scenes.json`; `--brand SLUG` writes `voice.edge_voice` (and mirrors `voice_id`)
+into the brand kit; `--default` writes the git-ignored repo default
+`tools/tts/voice-default.json`. `vo.py` reads the sibling `project.json`, the
+brand kit it references, and the repo default automatically. Precedence and all
+targets are documented in [`VOICES.md`](VOICES.md#persistence--precedence).
+
+If an explicit edge voice is present in CLI/`scenes.json`/`project.json`,
+provider defaults to `edge-tts` unless `--fallback` or an explicit `--provider`
+says otherwise. `--provider auto` still chooses ElevenLabs when
+`ELEVENLABS_API_KEY` is present, else edge-tts.
 
 ## Output contract (`<out-dir>/timings_raw.json`)
 
@@ -120,7 +152,9 @@ This is byte-for-byte compatible with what skills expect from the old `gen_vo.py
 ## Tests
 
 ```bash
-python3 tools/tts/test_tts.py
+python3 tools/tts/test_tts.py      # provider/voice precedence, canonicalization, alignment, mock ElevenLabs E2E
+python3 tools/tts/voices.py build  # rebuild all previews + gallery (network, ~3 min)
+python3 tools/tts/test_voices.py   # catalog, aliases, preview cache, gallery escaping, selection
 ```
 
-Covers exact & whitespace-omitted alignment mapping, concatenated/number token gaps, missing alignment fallback, `--list-voices`, full ElevenLabs mock end-to-end (wav 48 kHz stereo + timings + cache hit), missing key, missing voice id, and HTTP 422 speed fallback.
+`test_tts.py` covers exact & whitespace-omitted alignment mapping, concatenated/number token gaps, missing alignment fallback, `--list-voices`, full ElevenLabs mock end-to-end (wav 48 kHz stereo + timings + cache hit), missing key, missing voice id, HTTP 422 speed fallback, provider/voice precedence (CLI, scenes, project, brand kit, repo default, env), and edge-tts canonicalization + cache keys. `test_voices.py` runs fully offline with injected preview synthesis.

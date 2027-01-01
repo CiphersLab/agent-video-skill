@@ -105,10 +105,22 @@ def validate_kit(kit: dict) -> list[str]:
         if not _hex_ok(chat.get(key)):
             errs.append(f"palette.chat.{key} must be #RRGGBB")
     voice = kit.get("voice") or {}
-    if voice.get("provider") not in ("elevenlabs", "edge-tts", "auto"):
+    provider = voice.get("provider")
+    if provider not in ("elevenlabs", "edge-tts", "auto"):
         errs.append("voice.provider must be elevenlabs | edge-tts | auto")
-    if voice.get("provider") == "elevenlabs" and voice.get("voice_id") is not None and not isinstance(voice.get("voice_id"), str):
+    voice_id = voice.get("voice_id")
+    edge_voice = voice.get("edge_voice")
+    if provider == "elevenlabs" and voice_id is not None and not isinstance(voice_id, str):
         errs.append("voice.voice_id must be a string or null")
+    if edge_voice is not None and not isinstance(edge_voice, str):
+        errs.append("voice.edge_voice must be a string or null")
+    if provider == "edge-tts":
+        # `edge_voice` is canonical. Older kits stored the edge voice in `voice_id`;
+        # accept that only when it looks like an edge-tts ShortName.
+        has_edge = isinstance(edge_voice, str) and bool(edge_voice.strip())
+        legacy_edge = isinstance(voice_id, str) and voice_id.strip().endswith("Neural")
+        if not (has_edge or legacy_edge):
+            errs.append("voice.edge_voice is required when voice.provider is edge-tts (e.g. en-US-AndrewNeural)")
     defaults = kit.get("defaults") or {}
     if defaults.get("aspect_ratio") not in ("9:16", "16:9", "1:1"):
         errs.append("defaults.aspect_ratio must be 9:16 | 16:9 | 1:1")

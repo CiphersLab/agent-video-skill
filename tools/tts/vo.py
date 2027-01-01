@@ -28,7 +28,15 @@ Env vars
   ELEVENLABS_MODEL_ID      default eleven_multilingual_v2
   ELEVENLABS_OUTPUT_FORMAT default mp3_44100_128
   ELEVENLABS_API_BASE      default https://api.elevenlabs.io/v1
-  EDGE_VOICE               default en-US-AndrewNeural (edge-tts only)
+  EDGE_VOICE               edge-tts voice fallback when no catalog/project voice is set
+  TTS_PROVIDER             elevenlabs | edge-tts | auto (lowest-priority default)
+
+Edge voice selection can also be stored in a scenes.json top-level `edge_voice`
+and `provider`, in a sibling project.json (`tts_provider`, `edge_voice`), in the
+brand kit referenced by project.json (`voice.edge_voice` / `voice.provider`), or
+as a repo-wide default (`voices.py select <voice> --default`). The voice may be
+a canonical edge-tts ID or a gallery alias from voices.py.
+See VOICES.md for the full gallery, selection and precedence contract.
 """
 from __future__ import annotations
 
@@ -51,6 +59,11 @@ import urllib.request
 import wave
 from pathlib import Path
 
+try:  # imported as a top-level script (python3 tools/tts/vo.py) or via tests
+    import voices as voice_catalog
+except ImportError:  # pragma: no cover - package-style import fallback
+    from . import voices as voice_catalog
+
 DEFAULT_MODEL_ID = "eleven_multilingual_v2"
 DEFAULT_OUTPUT_FORMAT = "mp3_44100_128"
 DEFAULT_API_BASE = "https://api.elevenlabs.io/v1"
@@ -69,6 +82,10 @@ class TTSProviderError(RuntimeError):
         super().__init__(message)
         self.status = status
         self.body = body
+
+
+class TTSConfigError(ValueError):
+    """Invalid TTS provider/voice configuration."""
 
 
 # --------------------------------------------------------------------------- helpers
@@ -380,11 +397,136 @@ def _resolve_scenes(data) -> list:
     return out
 
 
+def canonicalize_edge_voice(name: str | None) -> str:
+    """Resolve an edge voice ID/alias to its canonical ShortName.
+
+    Full ShortNames that are newer than the local catalog snapshot are accepted
+    as-is; unknown aliases raise a representative lookup error.
+    """
+    raw = str(name or "").strip() or DEFAULT_EDGE_VOICE
+    try:
+        return voice_catalog.resolve_voice(raw)["id"]
+    except voice_catalog.VoiceLookupError:
+        if voice_catalog.looks_like_edge_voice_id(raw):
+            return raw
+        raise
+
+
+def _first_value(*values):
+    for v in values:
+        if v is not None and str(v).strip() != "":
+            return v
+    return None
+
+
+def resolve_run_config(args, scenes_data=None, project_data=None, *, env=None, default_cfg="__load__",
+                       kit_data="__load__") -> dict:
+    """Merge CLI args with scenes.json, sibling project.json, brand kit, repo default and env.
+
+    Precedence (highest first):
+      provider:  --provider › scenes.json › project.json › explicit edge voice
+                 (unless --fallback) › brand-kit voice.provider › brand-kit edge_voice
+                 › repo default › $TTS_PROVIDER › elevenlabs
+      edge voice: --edge-voice › scenes.json › project.json › brand kit ›
+                  repo default › $EDGE_VOICE › en-US-AndrewNeural
+      ElevenLabs voice: --voice-id › $ELEVENLABS_VOICE_ID › scenes.json ›
+                        project.elevenlabs_voice_id › brand kit
+    """
+    env = os.environ if env is None else env
+    if default_cfg == "__load__":
+        default_cfg = voice_catalog.read_default_voice(strict=False) or {}
+    default_cfg = default_cfg or {}
+    scene_dict = scenes_data if isinstance(scenes_data, dict) else {}
+    project_dict = project_data if isinstance(project_data, dict) else {}
+    if kit_data == "__load__":
+        slug = project_dict.get("brand_kit")
+        kit_data = voice_catalog.load_brand_kit(slug) if isinstance(slug, str) and slug else None
+    kit_voice = voice_catalog.brand_kit_voice_fields(kit_data)
+
+    scene_provider = _first_value(scene_dict.get("provider"), scene_dict.get("tts_provider"))
+    project_provider = _first_value(project_dict.get("tts_provider"), project_dict.get("provider"))
+    kit_provider = _first_value(kit_voice.get("provider"))
+    scene_edge = _first_value(scene_dict.get("edge_voice"))
+    project_edge = _first_value(project_dict.get("edge_voice"))
+    kit_edge = _first_value(kit_voice.get("edge_voice"))
+    default_provider = _first_value(default_cfg.get("provider"))
+    default_edge = _first_value(default_cfg.get("edge_voice"))
+    cli_provider = _first_value(getattr(args, "provider", None))
+    cli_edge = _first_value(getattr(args, "edge_voice", None))
+    allow_fallback = bool(getattr(args, "fallback", False))
+
+    edge_source = _first_value(cli_edge, scene_edge, project_edge)
+    provider = _first_value(cli_provider, scene_provider, project_provider)
+    if provider is None and edge_source is not None and not allow_fallback:
+        provider = "edge-tts"
+    if provider is None:
+        provider = kit_provider
+    if provider is None and kit_edge is not None and not allow_fallback:
+        provider = "edge-tts"
+    if provider is None:
+        provider = default_provider
+    if provider is None:
+        provider = _first_value(env.get("TTS_PROVIDER"))
+    provider = str(provider or "elevenlabs").strip().lower()
+    if provider not in ("elevenlabs", "edge-tts", "auto"):
+        raise TTSConfigError(f"Unknown provider '{provider}' (use elevenlabs | edge-tts | auto)")
+
+    edge_voice_raw = _first_value(
+        cli_edge, scene_edge, project_edge, kit_edge, default_edge, env.get("EDGE_VOICE"), DEFAULT_EDGE_VOICE
+    )
+    try:
+        edge_voice = canonicalize_edge_voice(str(edge_voice_raw))
+    except voice_catalog.VoiceLookupError as e:
+        raise TTSConfigError(str(e)) from e
+
+    voice_id = _first_value(
+        getattr(args, "voice_id", None),
+        env.get("ELEVENLABS_VOICE_ID"),
+        scene_dict.get("voice_id"),
+        project_dict.get("elevenlabs_voice_id"),
+        kit_voice.get("voice_id"),
+    )
+    model_id = _first_value(
+        getattr(args, "model_id", None),
+        env.get("ELEVENLABS_MODEL_ID"),
+        scene_dict.get("model_id"),
+        project_dict.get("model_id"),
+        kit_voice.get("model_id"),
+        DEFAULT_MODEL_ID,
+    )
+    output_format = _first_value(
+        getattr(args, "output_format", None),
+        env.get("ELEVENLABS_OUTPUT_FORMAT"),
+        DEFAULT_OUTPUT_FORMAT,
+    )
+    api_base = _first_value(getattr(args, "api_base", None), env.get("ELEVENLABS_API_BASE"))
+
+    rate = getattr(args, "rate", "+0%") or "+0%"
+    if rate == "+0%" and _first_value(scene_dict.get("rate")):
+        rate = str(scene_dict["rate"])
+    if rate == "+0%" and _first_value(project_dict.get("voice_rate")):
+        rate = str(project_dict["voice_rate"])
+    speed = getattr(args, "speed", None)
+    if speed is None and scene_dict.get("speed") is not None:
+        speed = float(scene_dict["speed"])
+
+    return {
+        "provider": provider,
+        "edge_voice": edge_voice,
+        "voice_id": voice_id,
+        "model_id": model_id,
+        "output_format": output_format,
+        "api_base": api_base,
+        "rate": rate,
+        "speed": speed,
+    }
+
+
 def synthesize_scenes(
     scenes: list,
     out_dir,
     *,
-    provider: str = "elevenlabs",
+    provider: str | None = None,
     allow_fallback: bool = False,
     api_key: str | None = None,
     voice_id: str | None = None,
@@ -416,11 +558,22 @@ def synthesize_scenes(
     cache_dir = out_dir / ".tts_cache"
     cache_dir.mkdir(exist_ok=True)
 
+    default_cfg = voice_catalog.read_default_voice(strict=False) or {}
+    if provider is None:
+        provider = default_cfg.get("provider") or os.environ.get("TTS_PROVIDER") or "elevenlabs"
+    provider = str(provider).strip().lower()
+    if provider not in ("elevenlabs", "edge-tts", "auto"):
+        raise TTSProviderError(f"Unknown provider '{provider}' (use elevenlabs | edge-tts | auto)")
+
     api_key = api_key or os.environ.get("ELEVENLABS_API_KEY") or ""
     voice_id = voice_id or os.environ.get("ELEVENLABS_VOICE_ID") or ""
     model_id = model_id or os.environ.get("ELEVENLABS_MODEL_ID") or DEFAULT_MODEL_ID
     output_format = output_format or os.environ.get("ELEVENLABS_OUTPUT_FORMAT") or DEFAULT_OUTPUT_FORMAT
-    edge_voice = edge_voice or os.environ.get("EDGE_VOICE") or DEFAULT_EDGE_VOICE
+    edge_voice_raw = edge_voice or default_cfg.get("edge_voice") or os.environ.get("EDGE_VOICE") or DEFAULT_EDGE_VOICE
+    try:
+        edge_voice = canonicalize_edge_voice(edge_voice_raw)
+    except voice_catalog.VoiceLookupError as e:
+        raise TTSProviderError(str(e)) from e
     base_speed = speed if speed is not None else parse_rate_percent(rate)
     base_speed = max(0.7, min(1.2, base_speed)) if provider in ("elevenlabs", "auto") else base_speed
 
@@ -432,7 +585,7 @@ def synthesize_scenes(
     if chosen == "auto":
         chosen = "elevenlabs" if api_key else "edge-tts"
     if chosen not in ("elevenlabs", "edge-tts"):
-        raise SystemExit(f"Unknown provider '{provider}' (use elevenlabs | edge-tts | auto)")
+        raise TTSProviderError(f"Unknown provider '{provider}' (use elevenlabs | edge-tts | auto)")
 
     def check_elevenlabs_ready():
         if not api_key:
@@ -586,8 +739,9 @@ def build_parser():
     p = argparse.ArgumentParser(description="Unified voiceover generator (ElevenLabs default, edge-tts fallback)")
     p.add_argument("--input", "-i", help="JSON file: list of {id,text} or {'scenes':[{id,text}]}")
     p.add_argument("--out-dir", default="audio", help="output directory (default: audio)")
-    p.add_argument("--provider", choices=["elevenlabs", "edge-tts", "auto"], default="elevenlabs",
-                   help="default: elevenlabs (auto = ElevenLabs if key present else edge-tts)")
+    p.add_argument("--provider", choices=["elevenlabs", "edge-tts", "auto"], default=None,
+                   help="default: scenes.json › sibling project.json › repo default › $TTS_PROVIDER › elevenlabs "
+                        "(auto = ElevenLabs if key present else edge-tts)")
     p.add_argument("--fallback", action="store_true", help="if ElevenLabs fails, fall back to edge-tts")
     p.add_argument("--voice-id", default=None, help="ElevenLabs voice id (default: $ELEVENLABS_VOICE_ID)")
     p.add_argument("--model-id", default=None, help=f"ElevenLabs model (default: ${'ELEVENLABS_MODEL_ID'} or {DEFAULT_MODEL_ID})")
@@ -597,7 +751,9 @@ def build_parser():
     p.add_argument("--speed", type=float, default=None, help="ElevenLabs voice speed 0.7..1.2 (overrides --rate mapping)")
     p.add_argument("--rate", default="+0%", help="pacing percent: edge-tts rate / mapped to ElevenLabs speed (e.g. +15%%)")
     p.add_argument("--pitch", default="+0Hz", help="pitch (edge-tts only)")
-    p.add_argument("--edge-voice", default=None, help=f"edge-tts voice (default: $EDGE_VOICE or {DEFAULT_EDGE_VOICE})")
+    p.add_argument("--edge-voice", default=None,
+                   help="edge-tts voice ID or gallery alias (e.g. andrew); default: scenes.json › project.json › "
+                        "repo default › $EDGE_VOICE › " + DEFAULT_EDGE_VOICE)
     p.add_argument("--gap", type=float, default=0.18, help="silence gap between scenes in seconds")
     p.add_argument("--stability", type=float, default=0.5)
     p.add_argument("--similarity", type=float, default=0.75, help="ElevenLabs similarity_boost")
@@ -638,24 +794,26 @@ def main(argv=None):
         parser.error("--input is required (or use --list-voices)")
     data = json.loads(Path(args.input).read_text(encoding="utf-8"))
     scenes = _resolve_scenes(data)
-    if isinstance(data, dict):
-        # allow per-project defaults in the scenes file
-        env_fallbacks = {"voice_id": "ELEVENLABS_VOICE_ID", "model_id": "ELEVENLABS_MODEL_ID", "edge_voice": "EDGE_VOICE"}
-        for k_args, k_json in (("voice_id", "voice_id"), ("model_id", "model_id"), ("edge_voice", "edge_voice")):
-            if getattr(args, k_args) is None and not os.environ.get(env_fallbacks[k_args]) and data.get(k_json):
-                setattr(args, k_args, data[k_json])
-        if args.speed is None and data.get("speed") is not None:
-            args.speed = float(data["speed"])
-        if data.get("rate") and args.rate == "+0%":
-            args.rate = str(data["rate"])
+    project_data = None
+    project_json = Path(args.input).resolve().parent / "project.json"
+    if project_json.is_file():
+        try:
+            project_data = json.loads(project_json.read_text(encoding="utf-8"))
+        except Exception:
+            project_data = None
+    try:
+        cfg = resolve_run_config(args, data, project_data)
+    except (TTSConfigError, voice_catalog.VoiceLookupError) as e:
+        print(f"ERROR: {e}", file=sys.stderr)
+        return 1
     try:
         synthesize_scenes(
             scenes, args.out_dir,
-            provider=args.provider, allow_fallback=args.fallback,
-            voice_id=args.voice_id, model_id=args.model_id,
-            output_format=args.output_format, api_base=args.api_base,
-            speed=args.speed, rate=args.rate, pitch=args.pitch,
-            edge_voice=args.edge_voice, gap=args.gap,
+            provider=cfg["provider"], allow_fallback=args.fallback,
+            voice_id=cfg["voice_id"], model_id=cfg["model_id"],
+            output_format=cfg["output_format"], api_base=cfg["api_base"],
+            speed=cfg["speed"], rate=cfg["rate"], pitch=args.pitch,
+            edge_voice=cfg["edge_voice"], gap=args.gap,
             stability=args.stability, similarity=args.similarity,
             style=args.style, speaker_boost=not args.no_speaker_boost,
             use_cache=not args.no_cache, verbose=not args.quiet,

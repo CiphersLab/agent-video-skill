@@ -244,5 +244,166 @@ class EndToEndTests(unittest.TestCase):
         self.assertTrue(all(a["start"] <= a["end"] for a in words))
 
 
+class ConfigResolutionTests(unittest.TestCase):
+    def setUp(self):
+        import argparse
+        self.argparse = argparse
+        self.td = Path(tempfile.mkdtemp(prefix="tts_cfg_"))
+        self._old = {k: os.environ.get(k) for k in ("VOICE_DEFAULT_FILE", "TTS_PROVIDER", "EDGE_VOICE", "ELEVENLABS_VOICE_ID")}
+        self.default_file = self.td / "voice-default.json"
+        os.environ["VOICE_DEFAULT_FILE"] = str(self.default_file)
+        for k in ("TTS_PROVIDER", "EDGE_VOICE", "ELEVENLABS_VOICE_ID"):
+            os.environ.pop(k, None)
+
+    def tearDown(self):
+        for k, v in self._old.items():
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+        shutil.rmtree(self.td, ignore_errors=True)
+
+    def args(self, **kw):
+        base = dict(provider=None, edge_voice=None, voice_id=None, model_id=None, output_format=None,
+                    api_base=None, rate="+0%", speed=None, fallback=False)
+        base.update(kw)
+        return self.argparse.Namespace(**base)
+
+    def test_default_resolution_is_elevenlabs_and_default_edge_voice(self):
+        cfg = vo.resolve_run_config(self.args(), env={})
+        self.assertEqual(cfg["provider"], "elevenlabs")
+        self.assertEqual(cfg["edge_voice"], "en-US-AndrewNeural")
+
+    def test_scene_and_project_precedence(self):
+        scene = {"provider": "edge-tts", "edge_voice": "andrew", "rate": "+5%"}
+        project = {"tts_provider": "elevenlabs", "edge_voice": "ava"}
+        cfg = vo.resolve_run_config(self.args(), scene, project, env={})
+        self.assertEqual(cfg["provider"], "edge-tts")
+        self.assertEqual(cfg["edge_voice"], "en-US-AndrewNeural")
+        self.assertEqual(cfg["rate"], "+5%")
+        # project.json used when scenes.json has none
+        cfg2 = vo.resolve_run_config(self.args(), {}, project, env={})
+        self.assertEqual(cfg2["provider"], "elevenlabs")
+        self.assertEqual(cfg2["edge_voice"], "en-US-AvaNeural")
+        # CLI beats both and canonicalizes aliases
+        cfg3 = vo.resolve_run_config(self.args(provider="edge-tts", edge_voice="en-in-neerja-expressive"),
+                                     scene, project, env={})
+        self.assertEqual(cfg3["provider"], "edge-tts")
+        self.assertEqual(cfg3["edge_voice"], "en-IN-NeerjaExpressiveNeural")
+
+    def test_explicit_edge_voice_implies_edge_provider(self):
+        cfg = vo.resolve_run_config(self.args(), {"edge_voice": "swara"}, {}, env={})
+        self.assertEqual(cfg["provider"], "edge-tts")
+        self.assertEqual(cfg["edge_voice"], "hi-IN-SwaraNeural")
+        # --provider still overrides
+        cfg = vo.resolve_run_config(self.args(provider="elevenlabs"), {"edge_voice": "swara"}, {}, env={})
+        self.assertEqual(cfg["provider"], "elevenlabs")
+        # --fallback keeps the provider default (ElevenLabs with fallback)
+        cfg = vo.resolve_run_config(self.args(fallback=True), {"edge_voice": "swara"}, {}, env={})
+        self.assertEqual(cfg["provider"], "elevenlabs")
+
+    def test_repo_default_and_env_precedence(self):
+        voices = vo.voice_catalog
+        voices.write_default_voice("en-US-BrianNeural", "brian", self.default_file)
+        cfg = vo.resolve_run_config(self.args(), {}, {}, env={"EDGE_VOICE": "Ava", "TTS_PROVIDER": "elevenlabs"})
+        self.assertEqual(cfg["provider"], "edge-tts")  # from repo default file
+        self.assertEqual(cfg["edge_voice"], "en-US-BrianNeural")
+        # CLI beats repo default
+        cfg = vo.resolve_run_config(self.args(edge_voice="andrew"), {}, {}, env={})
+        self.assertEqual(cfg["edge_voice"], "en-US-AndrewNeural")
+        # no default: env used
+        self.default_file.unlink()
+        cfg = vo.resolve_run_config(self.args(), {}, {}, env={"EDGE_VOICE": "Ava", "TTS_PROVIDER": "edge-tts"})
+        self.assertEqual(cfg["provider"], "edge-tts")
+        self.assertEqual(cfg["edge_voice"], "en-US-AvaNeural")
+
+    def test_unknown_alias_is_config_error_but_new_full_id_passes(self):
+        with self.assertRaises(vo.TTSConfigError):
+            vo.resolve_run_config(self.args(edge_voice="no-such-voice"), {}, {}, env={})
+        cfg = vo.resolve_run_config(self.args(edge_voice="en-US-FutureVoiceNeural"), {}, {}, env={})
+        self.assertEqual(cfg["edge_voice"], "en-US-FutureVoiceNeural")
+
+    def test_brand_kit_voice_fills_gaps_but_scene_and_project_win(self):
+        root = self.td / "brand-kits"
+        (root / "acme").mkdir(parents=True)
+        kit = {
+            "slug": "acme", "name": "Acme",
+            "voice": {"provider": "edge-tts", "edge_voice": "en-US-ChristopherNeural",
+                      "model_id": "eleven_turbo_v2_5"},
+        }
+        (root / "acme" / "brand-kit.json").write_text(json.dumps(kit))
+        os.environ["BRAND_KITS_DIR"] = str(root)
+        try:
+            project = {"brand_kit": "acme"}
+            cfg = vo.resolve_run_config(self.args(), {}, project, env={})
+            self.assertEqual(cfg["provider"], "edge-tts")
+            self.assertEqual(cfg["edge_voice"], "en-US-ChristopherNeural")
+            self.assertEqual(cfg["model_id"], "eleven_turbo_v2_5")
+            # explicit project voice wins over the kit
+            project2 = {"brand_kit": "acme", "tts_provider": "elevenlabs",
+                        "elevenlabs_voice_id": "proj_voice"}
+            cfg2 = vo.resolve_run_config(self.args(), {"edge_voice": "andrew"}, project2, env={})
+            self.assertEqual(cfg2["provider"], "elevenlabs")
+            self.assertEqual(cfg2["edge_voice"], "en-US-AndrewNeural")
+            self.assertEqual(cfg2["voice_id"], "proj_voice")
+            # legacy edge kits store the edge voice in voice_id
+            legacy = {"slug": "old", "voice": {"provider": "edge-tts", "voice_id": "en-US-GuyNeural"}}
+            cfg3 = vo.resolve_run_config(self.args(), {}, {}, env={}, kit_data=legacy)
+            self.assertEqual(cfg3["provider"], "edge-tts")
+            self.assertEqual(cfg3["edge_voice"], "en-US-GuyNeural")
+            self.assertIsNone(cfg3["voice_id"])
+        finally:
+            os.environ.pop("BRAND_KITS_DIR", None)
+
+    def test_elevenlabs_voice_cli_env_scene_order(self):
+        cfg = vo.resolve_run_config(self.args(voice_id="cli_v"), {"voice_id": "scene_v"}, {}, env={"ELEVENLABS_VOICE_ID": "env_v"})
+        self.assertEqual(cfg["voice_id"], "cli_v")
+        cfg = vo.resolve_run_config(self.args(), {"voice_id": "scene_v"}, {}, env={"ELEVENLABS_VOICE_ID": "env_v"})
+        self.assertEqual(cfg["voice_id"], "env_v")
+
+
+class EdgeSynthesizeTests(unittest.TestCase):
+    def setUp(self):
+        self.td = Path(tempfile.mkdtemp(prefix="tts_edge_"))
+        self.mp3 = self.td / "tone.mp3"
+        subprocess.check_call(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "sine=frequency=330:duration=0.4",
+                               "-ar", "44100", "-ac", "1", "-b:a", "64k", str(self.mp3)])
+
+    def tearDown(self):
+        shutil.rmtree(self.td, ignore_errors=True)
+
+    def test_edge_alias_canonicalized_in_timings_and_cache(self):
+        from unittest import mock
+        calls = []
+
+        def fake_edge(text, *, voice, rate, pitch, mp3_path):
+            calls.append(voice)
+            Path(mp3_path).write_bytes(self.mp3.read_bytes())
+            return [{"text": "Hello", "start": 0.0, "end": 0.15},
+                    {"text": "world.", "start": 0.16, "end": 0.32}]
+
+        out = self.td / "audio"
+        with mock.patch.object(vo, "edge_synthesize_scene", side_effect=fake_edge):
+            timings = vo.synthesize_scenes(
+                [{"id": "a", "text": "Hello world."}], out,
+                provider="edge-tts", edge_voice="andrew", verbose=False,
+            )
+        self.assertEqual(timings["provider"], "edge-tts")
+        self.assertEqual(timings["voice"], "en-US-AndrewNeural")
+        self.assertEqual(timings["model"], "edge-tts")
+        self.assertEqual(calls, ["en-US-AndrewNeural"])
+        self.assertEqual([w["text"] for w in timings["scenes"][0]["words"]], ["Hello", "world."])
+        saved = json.loads((out / "timings_raw.json").read_text())
+        self.assertEqual(saved["voice"], "en-US-AndrewNeural")
+        # cache hit on second run -> no new synth call
+        with mock.patch.object(vo, "edge_synthesize_scene", side_effect=fake_edge):
+            timings2 = vo.synthesize_scenes(
+                [{"id": "a", "text": "Hello world."}], out,
+                provider="edge-tts", edge_voice="en-US-AndrewNeural", verbose=False,
+            )
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(timings2["voice"], "en-US-AndrewNeural")
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

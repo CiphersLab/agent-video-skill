@@ -10,7 +10,7 @@ Every skill in `skills/` now starts with a mandatory **Step 2 — Idea Intake** 
 | **Script or master prompt** | Paste a script / master prompt and it is **locked verbatim** — do not rewrite, trim, reorder or expand it (dynamic runtime follows the measured TTS). Rough notes / no script → draft a script in the skill's style. If a verbatim script conflicts with a requested fixed duration, show the measured length and ask whether to change the duration or edit the script — never edit silently. |
 | **Video duration** | **Dynamic by default** — measured from the TTS speech plus scene gaps/holds (the word estimate `≈ 2.4–2.6 spoken words/sec` is only a planning guide: 15 s ≈ 38 words, 45 s ≈ 110, 60 s ≈ 150, 90 s ≈ 225, 120 s ≈ 300). If the user asks for a fixed runtime, treat it as a target inside the skill's range; for a verbatim script ask before changing anything if speech overruns. |
 | **Aspect ratio & resolution** | `9:16` `1080×1920` (Shorts/Reels/TikTok), `16:9` `1920×1080`, `1:1` `1080×1080` — the skill's default pre-selected |
-| **Language / accent / voice** | Language + ElevenLabs voice id (or per-project env `ELEVENLABS_VOICE_ID`; `python3 tools/tts/vo.py --list-voices` lists account voices). `edge-tts` only with user approval |
+| **Language / accent / voice** | Language + ElevenLabs voice id (or per-project env `ELEVENLABS_VOICE_ID`; `python3 tools/tts/vo.py --list-voices` lists account voices). If the user wants edge-tts (or has no ElevenLabs key), open `voice-gallery/index.html` (built by `python3 tools/tts/voices.py build`) or use `voices.py list/resolve`; a gallery/`voices.py select` choice is explicit approval. `edge-tts` is never chosen silently. See [`VOICES.md`](VOICES.md) |
 | **Theme / brand palette (optional)** | Skill's default style palette, or a theme preset / custom accent colours applied live in the browser preview |
 | **Art pack (2D cartoon story)** | `generic-neutral` (default, no region) · user's own region/origin styling · saved art pack · user-uploaded references — see [`ART_PACKS.md`](ART_PACKS.md) |
 | **Text scene-visual preview?** | **No (default)** / **Yes** — if Yes, review the scene-by-scene visuals as editable text (storyboard/treatment) before any graphics are built. See [`VISUAL_TREATMENT.md`](VISUAL_TREATMENT.md) |
@@ -38,8 +38,9 @@ Save to the project folder:
   "duration": 59.8,
   "fps": 30,
   "language": "en",
-  "tts_provider": "elevenlabs",
+  "tts_provider": "elevenlabs",            // or "edge-tts" after an explicit gallery selection
   "elevenlabs_voice_id": "<voice_id>",
+  "edge_voice": null,                       // canonical edge-tts ShortName, e.g. "en-US-AndrewNeural"
   "brand_kit": "lime-studio",
   "art_pack": "generic-neutral",
   "image_model": "google/gemini-3.1-flash-image",
@@ -54,6 +55,8 @@ Save to the project folder:
 {
   "voice_id": "<voice_id>",
   "model_id": "eleven_multilingual_v2",
+  "provider": "elevenlabs",                // omitted = resolve from project.json / brand kit
+  "edge_voice": "en-US-AndrewNeural",      // only when provider is edge-tts; alias accepted
   "rate": "+15%",
   "scenes": [
     { "id": "hook", "text": "…spoken narration for scene 1…" },
@@ -85,4 +88,5 @@ Then continue with the skill's **Step 3 → 6-Stage Production**:
 - `cartoon_story_2d` uses art packs (`tools/artpack/art_pack.py`), OpenRouter image generation (`tools/imagegen/openrouter.py`, dry-run + approval gated) and cutout assets (`tools/imagegen/cutout.py`) — see [`ART_PACKS.md`](ART_PACKS.md) and [`IMAGE_GENERATION.md`](IMAGE_GENERATION.md).
 - Each production project built with a skill implements the Stage 5 browser preview/approval panel: play/pause, scrubber, scene jump buttons, brand-kit/theme colour picker, **💾 Save as brand kit**, and **✓ Approve this cut** → render command.
 - Voiceover tooling: `tools/tts/vo.py` (ElevenLabs default + voice id, edge-tts fallback); see `TTS_PROVIDERS.md`.
+- Edge voice library: `tools/tts/voices.py` (309 voices, previews, offline gallery, selection persistence); see [`VOICES.md`](VOICES.md). `voices.py select <voice> --project DIR [--brand SLUG] [--default]` writes the chosen canonical ID into `project.json`/`scenes.json`, the brand kit, and/or the git-ignored repo default.
 - Brand kit tooling: `tools/brand/brand_kit.py`; see `BRAND_KITS.md`.

@@ -26,7 +26,7 @@ tools/brand/brand_kit.py     # list / show / validate / new / set / export / imp
 | `palette.chat` | chat-UI mockup colours: header gradient, outgoing/incoming bubbles, wallpaper, ink |
 | `palette.surface` / `ink` | card backgrounds and primary text |
 | `typography` | display/UI font family + weight |
-| `voice` | default TTS provider (`elevenlabs` default), ElevenLabs `voice_id` (per-project; can be null and set via `ELEVENLABS_VOICE_ID`), `model_id`, `speed` |
+| `voice` | default TTS provider (`elevenlabs` default; `edge-tts` with explicit choice), ElevenLabs `voice_id` (can be null and set via `ELEVENLABS_VOICE_ID`), edge-tts `edge_voice` (canonical ShortName, e.g. `en-US-AndrewNeural`; legacy edge kits may keep it in `voice_id`), `model_id`, `speed`. `vo.py` reads the kit referenced by `project.json → brand_kit`; see [`VOICES.md`](VOICES.md). |
 | `audio` | underscore bed mood (mapped to `tools/audio/mix.py` presets — `premium-corporate-tech` → `warm-ambient`, `playful-synth` → `whimsical`, …; see [`AUDIO.md`](AUDIO.md)) + SFX flavour |
 | `defaults` | default `aspect_ratio`, `resolution`, `duration`, `channel_skin` (`whatsapp` \| `instagram` \| `messenger` \| `web` \| `sms` \| `generic`), `cta_keyword`, `tone` |
 | `logo` | path to brand logo (optional) |
@@ -54,6 +54,9 @@ python3 tools/brand/brand_kit.py new acme-dental --from emerald-navy --name "Acm
 python3 tools/brand/brand_kit.py set acme-dental palette.primary '"#12b886"'
 python3 tools/brand/brand_kit.py set acme-dental palette.caption.highlight_bg '"#ffd166"'
 python3 tools/brand/brand_kit.py set acme-dental voice.voice_id '"21m00Tcm4TlvDq8ikWAM"'
+# Edge TTS voice: use the gallery/selection helper (writes edge_voice + provider)
+python3 tools/tts/voices.py select andrew --brand acme-dental
+python3 tools/tts/voices.py select neerja-expressive --brand acme-dental
 python3 tools/brand/brand_kit.py apply --project ./my-video --brand acme-dental
 python3 tools/brand/brand_kit.py export acme-dental --out acme-brand-kit.json
 python3 tools/brand/brand_kit.py import acme-brand-kit.json --slug acme-dental
@@ -71,3 +74,5 @@ python3 tools/brand/brand_kit.py import acme-brand-kit.json --slug acme-dental
 - `backdrop.stops` + any `scene_overrides` entries: ≥2 `#RRGGBB` colours.
 - Required colours: `primary`, `accent`, `surface`, `ink`, caption `text`/`highlight_bg`/`highlight_text`, chat `header_from`/`header_to`/`bubble_out`/`bubble_in`/`chat_bg`/`ink`.
 - `caption.style` ∈ `pill | outline | highlight | chip | inline`; `voice.provider` ∈ `elevenlabs | edge-tts | auto`; `defaults.aspect_ratio` ∈ `9:16 | 16:9 | 1:1`; `defaults.duration` 5–300 s; `channel_skin` ∈ `whatsapp | instagram | messenger | web | sms | generic`.
+- `voice.provider == "edge-tts"` requires `voice.edge_voice` (canonical edge-tts ShortName, e.g. `en-US-AndrewNeural`) or, for legacy kits, a `voice.voice_id` ending in `Neural`. `voice.edge_voice` must be a string or null. Aliases are accepted by `voices.py select` and stored canonicalized; see [`VOICES.md`](VOICES.md).
+- Never store API keys in a brand kit. ElevenLabs keys stay in the environment / git-ignored `.env`.

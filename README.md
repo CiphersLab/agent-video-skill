@@ -2,7 +2,7 @@
 
 A ready-to-clone toolkit for producing short-form animated videos with an AI coding agent. It ships **17 production skills** — each a complete "style bible + workflow" for a recognizable explainer/ad/story format — plus the shared tooling that makes them practical:
 
-- 🎙 **Voiceover:** ElevenLabs first-class support (word-level timestamps via `with-timestamps`, per-project voice ID, `--list-voices`), with `edge-tts` as a free fallback.
+- 🎙 **Voiceover:** ElevenLabs first-class support (word-level timestamps via `with-timestamps`, per-project voice ID, `--list-voices`), with `edge-tts` as a free fallback. **Voice gallery:** `voices.py build` generates previews for every edge-tts voice (309 voices / 75 languages) into an offline listen-and-pick page with search, filters, shortlist and copy helpers — then save the choice to a project, brand kit or repo default (`VOICES.md`).
 - 🎨 **Brand Kits:** save a palette, caption style, chat skin, logo and voice once; reuse it on every video.
 - 🌍 **Art-Direction Packs + OpenRouter image generation:** for 2D cartoon stories, save a region/origin or generic-neutral world (characters, backgrounds, props, fonts, music) once and generate consistent 2D art via OpenRouter (dry-run → approve → generate, cached + cost-logged).
 - 🖥 **Browser preview & approval gate:** play/pause, scrubber, scene jumps, live theme/brand-kit colour picker, and an **Approve** button that can trigger the real render automatically.
@@ -174,11 +174,17 @@ python3 tools/tts/vo.py --input scenes.json --out-dir audio --rate +15%
 
 # Free fallback (or --fallback for automatic fallback if ElevenLabs fails):
 python3 tools/tts/vo.py --input scenes.json --out-dir audio --provider edge-tts --rate +15%
+
+# Edge TTS voice gallery — listen to every voice, pick one, persist it:
+python3 tools/tts/voices.py build                # all previews + voice-gallery/index.html
+xdg-open voice-gallery/index.html                # or open
+python3 tools/tts/voices.py select andrew --project .   # or --brand <slug> / --default
+python3 tools/tts/voices.py list --lang hi --gender Female
 ```
 
 - ElevenLabs uses the `with-timestamps` endpoint and converts character alignment → the same word-level `timings_raw.json` schema as edge-tts, so all visual code is provider-agnostic.
-- Voice ID precedence: `--voice-id` › `ELEVENLABS_VOICE_ID` › `scenes.json → voice_id`. Keys are read only from the environment / `.env` — never written into project files.
-- See [`TTS_PROVIDERS.md`](TTS_PROVIDERS.md) for the full contract, caching, error handling and voice settings. Tests: `python3 tools/tts/test_tts.py` (9 tests, offline mock ElevenLabs server).
+- Voice ID precedence (ElevenLabs): `--voice-id` › `ELEVENLABS_VOICE_ID` › `scenes.json → voice_id` › `project.json → elevenlabs_voice_id` › brand kit `voice.voice_id`. Edge TTS voice: `--edge-voice` › `scenes.json` › `project.json` › brand kit › repo default › `EDGE_VOICE` › `en-US-AndrewNeural`; provider: CLI › scenes › project › explicit edge voice › brand kit › repo default › `TTS_PROVIDER` › `elevenlabs`. Keys are read only from the environment / `.env` — never written into project files.
+- A voice picked in the gallery / saved via `voices.py select` is explicit approval for edge-tts. See [`VOICES.md`](VOICES.md) for the catalog, aliases, previews, gallery, persistence and precedence; [`TTS_PROVIDERS.md`](TTS_PROVIDERS.md) for the provider contract, caching, error handling and voice settings. Tests: `python3 tools/tts/test_tts.py` (18 tests, offline) and `python3 tools/tts/test_voices.py` (18 tests, offline).
 
 ### 2. Brand Kits — save your look once
 
@@ -271,8 +277,13 @@ skills/                       17 SKILL.md style bibles + workflows
 brand-kits/                   starter presets + saved kits (JSON + logo)
 art-packs/                    art-direction presets (generic-neutral + regional starting points) + saved packs
 tools/
-  tts/vo.py                   unified VO generator (ElevenLabs default, edge-tts fallback) + tests
-  tts/test_tts.py             offline tests (mock ElevenLabs API + alignment mapping)
+  tts/vo.py                   unified VO generator (ElevenLabs default, edge-tts fallback)
+  tts/voices.py               edge-tts catalog, preview builder, offline gallery + selection
+  tts/edge_voices.json        committed edge-tts voice catalog snapshot (309 voices)
+  tts/sample_texts.json       native-language preview sentences per language/locale
+  tts/test_tts.py             offline tests (mock ElevenLabs API + config precedence + alignment)
+  tts/test_voices.py          offline tests (catalog, aliases, preview cache, gallery, selection)
+  tts/voice-default.json      local repo-wide default voice (git-ignored)
   brand/brand_kit.py          brand-kit CLI (list/show/validate/new/set/apply/export/import)
   artpack/art_pack.py         art-pack CLI (list/show/validate/new/set/apply/export/import/prompt)
   imagegen/openrouter.py      OpenRouter image generation (list-models/generate/batch, dry-run, cache, log)
@@ -299,6 +310,7 @@ skill-demos/                  native Canvas demo engine + 16 demos (scripts, aud
   assets/fonts/               bundled Inter font + SIL OFL license
   out/                        gallery.html, manifest.json, posters/, previews/ (inline GIFs), rendered MP4s (git-ignored)
 TTS_PROVIDERS.md              TTS provider contract, voice ID usage, alignment mapping
+VOICES.md                     edge-tts voice gallery, catalog, aliases, previews, persistence
 AUDIO.md                      shared audio engine: presets, procedural / licensed music, ducking, stems, audio QA
 VISUAL_TREATMENT.md           optional text scene-visual storyboard step (asked at intake, default No)
 SOCIAL_POSTING.md             optional post caption / description / hashtags pack + platform guidance

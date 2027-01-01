@@ -148,6 +148,7 @@ Other helpers: `sfx_make(kind, rng)`, `find_music(root, option)`, `read_audio(pa
 ```bash
 python3 tools/audio/test_mix.py
 python3 tools/tts/test_tts.py
+python3 tools/tts/test_voices.py
 ```
 
 Covers presets/aliases, all chord references, SFX kinds, procedural mix + report thresholds, deterministic output, external music loop/duck path, music auto-detection, CLI on a temp project, and spectral metrics.
