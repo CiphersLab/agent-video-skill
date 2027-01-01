@@ -186,6 +186,31 @@ python3 tools/tts/voices.py list --lang hi --gender Female
 - Voice ID precedence (ElevenLabs): `--voice-id` › `ELEVENLABS_VOICE_ID` › `scenes.json → voice_id` › `project.json → elevenlabs_voice_id` › brand kit `voice.voice_id`. Edge TTS voice: `--edge-voice` › `scenes.json` › `project.json` › brand kit › repo default › `EDGE_VOICE` › `en-US-AndrewNeural`; provider: CLI › scenes › project › explicit edge voice › brand kit › repo default › `TTS_PROVIDER` › `elevenlabs`. Keys are read only from the environment / `.env` — never written into project files.
 - A voice picked in the gallery / saved via `voices.py select` is explicit approval for edge-tts. See [`VOICES.md`](VOICES.md) for the catalog, aliases, previews, gallery, persistence and precedence; [`TTS_PROVIDERS.md`](TTS_PROVIDERS.md) for the provider contract, caching, error handling and voice settings. Tests: `python3 tools/tts/test_tts.py` (18 tests, offline) and `python3 tools/tts/test_voices.py` (18 tests, offline).
 
+### 1b. Edge TTS Voice Gallery — hear every voice, pick by ear
+
+`tools/tts/voices.py` covers **all 309 edge-tts voices across 75 languages** and builds a self-contained offline gallery (`voice-gallery/index.html`) with a native-language preview for every voice:
+
+- **Browse & compare:** search by name, ID, alias, locale, language, tags or sample text; filter by language, locale, gender, tag, shortlist or “With preview”; one fixed bottom audio player; star voices into a shortlist (persisted in `localStorage`).
+- **Copy helpers:** copy the canonical ID (`en-US-AndrewNeural`), friendly alias (`andrew`), or a ready-to-paste request phrase.
+- **Aliases + IDs:** every voice has a unique alias (`neerja-expressive`, `andrew-multilingual`, `iu-latn-ca-siqiniq`); `voices.py resolve`, `list`, `select` and `vo.py --edge-voice` accept either form.
+- **Persist anywhere:**
+  - `--project DIR` → `project.json` (`tts_provider: "edge-tts"`, `edge_voice`) + `scenes.json` (`provider`, `edge_voice`) if present
+  - `--brand SLUG` → brand kit `voice.provider = "edge-tts"`, `voice.edge_voice`, `voice.voice_id` mirrored
+  - `--default` → git-ignored local repo default `tools/tts/voice-default.json` (`voices.py default` to inspect/clear)
+- **Local-only artifacts:** previews in `voice-gallery/samples/<Voice-Id>.mp3` and the generated HTML are git-ignored; the catalog snapshot `tools/tts/edge_voices.json` and editable native sentences in `tools/tts/sample_texts.json` are committed.
+
+```bash
+python3 tools/tts/voices.py sync                 # refresh catalog snapshot (network)
+python3 tools/tts/voices.py build                # all previews + gallery (network; --lang/--locale/--ids for subsets)
+python3 tools/tts/voices.py build --gallery-only # rebuild HTML offline from cached previews
+python3 tools/tts/voices.py list --search warm --json
+python3 tools/tts/voices.py resolve neerja-expressive
+python3 tools/tts/voices.py select andrew --project projects/my-video --brand acme-dental --default
+python3 tools/tts/voices.py default --clear
+```
+
+Precedence when `vo.py` runs: CLI `--provider` › `scenes.json` › sibling `project.json` › explicit edge voice (implies edge-tts unless `--fallback`) › brand kit › repo default › `TTS_PROVIDER` › `elevenlabs`; edge voice: `--edge-voice` › scenes › project › brand kit › repo default › `EDGE_VOICE` › `en-US-AndrewNeural`. The canonical ShortName is stored in configs, cache keys and `timings_raw.json`. Full contract: [`VOICES.md`](VOICES.md).
+
 ### 2. Brand Kits — save your look once
 
 ```bash
@@ -196,7 +221,7 @@ python3 tools/brand/brand_kit.py set acme-dental palette.caption.highlight_bg '"
 python3 tools/brand/brand_kit.py apply --project ./my-video --brand acme-dental
 ```
 
-Starter presets in `brand-kits/_presets/`: **lime-studio** (the chat-case-study look), **lime-pop** (chapter-listicle lime studio, `chip` captions), **dark-tech** (desktop-workflow navy + neon green, `inline` captions), **sky-road** (flat-stage sky/road, `inline` captions), **emerald-navy**, **midnight-amber**, **warm-sand**, **berry-rose**. Kits you create are saved in `brand-kits/<slug>/brand-kit.json` (with optional logo) and reused across videos. A kit controls backdrop gradients (incl. per-scene overrides), primary/accent/highlight, **caption pill/outline + active-word colours**, chat-UI colours, logo/fonts, ElevenLabs voice/model/speed, CTA keyword and default runtime/ratio/channel. See [`BRAND_KITS.md`](BRAND_KITS.md).
+Starter presets in `brand-kits/_presets/`: **lime-studio** (the chat-case-study look), **lime-pop** (chapter-listicle lime studio, `chip` captions), **dark-tech** (desktop-workflow navy + neon green, `inline` captions), **sky-road** (flat-stage sky/road, `inline` captions), **emerald-navy**, **midnight-amber**, **warm-sand**, **berry-rose**. Kits you create are saved in `brand-kits/<slug>/brand-kit.json` (with optional logo) and reused across videos. A kit controls backdrop gradients (incl. per-scene overrides), primary/accent/highlight, **caption pill/outline + active-word colours**, chat-UI colours, logo/fonts, voice settings (ElevenLabs `voice_id`/model/speed, or an edge-tts `edge_voice` + provider), CTA keyword and default runtime/ratio/channel. See [`BRAND_KITS.md`](BRAND_KITS.md).
 
 ### 3. Music, SFX & audio master — shared engine
 
